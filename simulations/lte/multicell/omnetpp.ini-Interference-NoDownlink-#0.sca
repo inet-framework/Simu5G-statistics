@@ -1,8 +1,8 @@
 version 3
-run Interference-NoDownlink-0-20261123-08:33:31-2776
+run Interference-NoDownlink-0-20261209-18:18:16-2480984
 attr configname Interference-NoDownlink
-attr datetime 20261123-08:33:31
-attr datetimef 20261123-083331
+attr datetime 20261209-18:18:16
+attr datetimef 20261209-181816
 attr experiment Interference-NoDownlink
 attr inifile omnetpp.ini
 attr iterationvars ""
@@ -10,7 +10,7 @@ attr iterationvarsd ""
 attr iterationvarsf ""
 attr measurement ""
 attr network simu5g.simulations.lte.networks.MultiCell
-attr processid 2776
+attr processid 2480984
 attr repetition 0
 attr replication #0
 attr resultdir results
@@ -100,7 +100,7 @@ config *.radioMedium.channelModel[0].downlinkInterference true
 config **.mobility.constraintAreaMinZ 0m
 config **.mobility.constraintAreaMaxZ 0m
 config **.mobility.initFromDisplayString true
-config **.numBands 6
+config **.numResourceBlocks 6
 config **.ueTxPower 26dBm
 config **.eNodeBTxPower 40dBm
 config *.configurator.config "xmldoc(\"./demo.xml\")"
@@ -119,21 +119,21 @@ scalar MultiCell.server.ppp[0].queue queueLength:timeavg 0
 scalar MultiCell.server.ppp[0].queue queueBitLength:last 0
 scalar MultiCell.server.ppp[0].queue queueBitLength:max 0
 scalar MultiCell.server.ppp[0].queue queueBitLength:timeavg 0
-scalar MultiCell.server.ppp[0].queue outgoingPackets:count 2663
-scalar MultiCell.server.ppp[0].queue outgoingPacketLengths:sum 1448672
-scalar MultiCell.server.ppp[0].queue incomingPackets:count 2663
-scalar MultiCell.server.ppp[0].queue incomingPacketLengths:sum 1448672
+scalar MultiCell.server.ppp[0].queue outgoingPackets:count 3016
+scalar MultiCell.server.ppp[0].queue outgoingPacketLengths:sum 1640704
+scalar MultiCell.server.ppp[0].queue incomingPackets:count 3016
+scalar MultiCell.server.ppp[0].queue incomingPacketLengths:sum 1640704
 scalar MultiCell.server.ppp[0].queue droppedPacketsQueueOverflow:count 0
 scalar MultiCell.server.ppp[0].queue droppedPacketLengthsQueueOverflow:sum 0
-scalar MultiCell.server.ppp[0].ppp transmissionState:timeavg 7.989e-06
-scalar MultiCell.server.ppp[0].ppp rxPkOk:count 2472
-scalar MultiCell.server.ppp[0].ppp rxPkOk:sum(packetBytes) 185400
-scalar MultiCell.server.ppp[0].ppp txPk:count 2663
-scalar MultiCell.server.ppp[0].ppp txPk:sum(packetBytes) 199725
-scalar MultiCell.server.ppp[0].ppp rcvdPkFromHl:count 2663
-scalar MultiCell.server.ppp[0].ppp rcvdPkFromHl:sum(packetBytes) 181084
-scalar MultiCell.server.ppp[0].ppp passedUpPk:count 2472
-scalar MultiCell.server.ppp[0].ppp passedUpPk:sum(packetBytes) 168096
+scalar MultiCell.server.ppp[0].ppp transmissionState:timeavg 9.047999999999999e-06
+scalar MultiCell.server.ppp[0].ppp rxPkOk:count 2849
+scalar MultiCell.server.ppp[0].ppp rxPkOk:sum(packetBytes) 213675
+scalar MultiCell.server.ppp[0].ppp txPk:count 3016
+scalar MultiCell.server.ppp[0].ppp txPk:sum(packetBytes) 226200
+scalar MultiCell.server.ppp[0].ppp rcvdPkFromHl:count 3016
+scalar MultiCell.server.ppp[0].ppp rcvdPkFromHl:sum(packetBytes) 205088
+scalar MultiCell.server.ppp[0].ppp passedUpPk:count 2849
+scalar MultiCell.server.ppp[0].ppp passedUpPk:sum(packetBytes) 193732
 scalar MultiCell.server.ppp[0].ppp packetDropIncorrectlyReceived:count 0
 scalar MultiCell.server.ppp[0].ppp packetDropIncorrectlyReceived:sum(packetBytes) 0
 scalar MultiCell.server.ppp[0].ppp packetDropInterfaceDown:count 0
@@ -163,25 +163,25 @@ scalar MultiCell.server.ipv4.arp arpReplySent:count 0
 scalar MultiCell.server.ipv4.arp arpReplySent:sum(packetBytes) 0
 scalar MultiCell.server.ipv4.arp arpRequestSent:count 0
 scalar MultiCell.server.ipv4.arp arpRequestSent:sum(packetBytes) 0
-scalar MultiCell.server.udp packetReceived:count 2472
-scalar MultiCell.server.udp packetReceived:sum(packetBytes) 118656
-scalar MultiCell.server.udp packetSent:count 2663
-scalar MultiCell.server.udp packetSent:sum(packetBytes) 127824
-scalar MultiCell.server.udp passedUpPk:count 2472
+scalar MultiCell.server.udp packetReceived:count 2849
+scalar MultiCell.server.udp packetReceived:sum(packetBytes) 136752
+scalar MultiCell.server.udp packetSent:count 3016
+scalar MultiCell.server.udp packetSent:sum(packetBytes) 144768
+scalar MultiCell.server.udp passedUpPk:count 2849
 scalar MultiCell.server.udp droppedPkWrongPort:count 0
 scalar MultiCell.server.udp droppedPkBadChecksum:count 0
-scalar MultiCell.server.app[0] voipGeneratedThroughput:simu5g_rateavg 1249.4060336164814
-scalar MultiCell.server.app[1] voipGeneratedThroughput:simu5g_rateavg 1207.2115506290575
-scalar MultiCell.server.app[2] voipGeneratedThroughput:simu5g_rateavg 1238.6134443766327
-scalar MultiCell.server.app[3] voipGeneratedThroughput:simu5g_rateavg 1413.9309081861109
-scalar MultiCell.server.app[4] voipReceivedThroughput:simu5g_rateavg 5582.109079346697
-scalar MultiCell.server.app[4] voipPlayoutLoss:mean 0.00023466870911086768
-scalar MultiCell.server.app[4] voipJitter:mean 0.21381481481481485
-scalar MultiCell.server.app[4] voipTaildropLoss:mean 0.01390676188923522
-scalar MultiCell.server.app[4] voipMos:mean 1.0557038964788032
-scalar MultiCell.server.app[4] voipFrameDelay:mean 0.011940619435124594
-scalar MultiCell.server.app[4] voipFrameLoss:mean 243728.5504311608
-scalar MultiCell.server.app[4] voipPlayoutDelay:mean 0.00015934627170582227
+scalar MultiCell.server.app[0] voipGeneratedThroughput:simu5g_rateavg 1378.6388836999304
+scalar MultiCell.server.app[1] voipGeneratedThroughput:simu5g_rateavg 1321.9458195829689
+scalar MultiCell.server.app[2] voipGeneratedThroughput:simu5g_rateavg 1527.1727801272377
+scalar MultiCell.server.app[3] voipGeneratedThroughput:simu5g_rateavg 1470.03018951572
+scalar MultiCell.server.app[4] voipReceivedThroughput:simu5g_rateavg 6060.40853310669
+scalar MultiCell.server.app[4] voipPlayoutLoss:mean 0.0005510440633625997
+scalar MultiCell.server.app[4] voipJitter:mean 0.06866666666666667
+scalar MultiCell.server.app[4] voipTaildropLoss:mean 0.015725541501886136
+scalar MultiCell.server.app[4] voipMos:mean 1.0553808159483986
+scalar MultiCell.server.app[4] voipFrameDelay:mean 0.010054404689361179
+scalar MultiCell.server.app[4] voipFrameLoss:mean 792520.3448688453
+scalar MultiCell.server.app[4] voipPlayoutDelay:mean 0.00011139499233520695
 scalar MultiCell.pgw.lo[0].lo rcvdPkFromHl:count 0
 scalar MultiCell.pgw.lo[0].lo rcvdPkFromHl:sum(packetBytes) 0
 scalar MultiCell.pgw.lo[0].lo passedUpPk:count 0
@@ -196,21 +196,21 @@ scalar MultiCell.pgw.ppp[0].queue queueLength:timeavg 0
 scalar MultiCell.pgw.ppp[0].queue queueBitLength:last 0
 scalar MultiCell.pgw.ppp[0].queue queueBitLength:max 0
 scalar MultiCell.pgw.ppp[0].queue queueBitLength:timeavg 0
-scalar MultiCell.pgw.ppp[0].queue outgoingPackets:count 1290
-scalar MultiCell.pgw.ppp[0].queue outgoingPacketLengths:sum 1073280
-scalar MultiCell.pgw.ppp[0].queue incomingPackets:count 1290
-scalar MultiCell.pgw.ppp[0].queue incomingPacketLengths:sum 1073280
+scalar MultiCell.pgw.ppp[0].queue outgoingPackets:count 1396
+scalar MultiCell.pgw.ppp[0].queue outgoingPacketLengths:sum 1161472
+scalar MultiCell.pgw.ppp[0].queue incomingPackets:count 1396
+scalar MultiCell.pgw.ppp[0].queue incomingPacketLengths:sum 1161472
 scalar MultiCell.pgw.ppp[0].queue droppedPacketsQueueOverflow:count 0
 scalar MultiCell.pgw.ppp[0].queue droppedPacketLengthsQueueOverflow:sum 0
-scalar MultiCell.pgw.ppp[0].ppp transmissionState:timeavg 5.7276e-06
-scalar MultiCell.pgw.ppp[0].ppp rxPkOk:count 1446
-scalar MultiCell.pgw.ppp[0].ppp rxPkOk:sum(packetBytes) 160506
-scalar MultiCell.pgw.ppp[0].ppp txPk:count 1290
-scalar MultiCell.pgw.ppp[0].ppp txPk:sum(packetBytes) 143190
-scalar MultiCell.pgw.ppp[0].ppp rcvdPkFromHl:count 1290
-scalar MultiCell.pgw.ppp[0].ppp rcvdPkFromHl:sum(packetBytes) 134160
-scalar MultiCell.pgw.ppp[0].ppp passedUpPk:count 1446
-scalar MultiCell.pgw.ppp[0].ppp passedUpPk:sum(packetBytes) 150384
+scalar MultiCell.pgw.ppp[0].ppp transmissionState:timeavg 6.1982400000000005e-06
+scalar MultiCell.pgw.ppp[0].ppp rxPkOk:count 1396
+scalar MultiCell.pgw.ppp[0].ppp rxPkOk:sum(packetBytes) 154956
+scalar MultiCell.pgw.ppp[0].ppp txPk:count 1396
+scalar MultiCell.pgw.ppp[0].ppp txPk:sum(packetBytes) 154956
+scalar MultiCell.pgw.ppp[0].ppp rcvdPkFromHl:count 1396
+scalar MultiCell.pgw.ppp[0].ppp rcvdPkFromHl:sum(packetBytes) 145184
+scalar MultiCell.pgw.ppp[0].ppp passedUpPk:count 1396
+scalar MultiCell.pgw.ppp[0].ppp passedUpPk:sum(packetBytes) 145184
 scalar MultiCell.pgw.ppp[0].ppp packetDropIncorrectlyReceived:count 0
 scalar MultiCell.pgw.ppp[0].ppp packetDropIncorrectlyReceived:sum(packetBytes) 0
 scalar MultiCell.pgw.ppp[0].ppp packetDropInterfaceDown:count 0
@@ -225,21 +225,21 @@ scalar MultiCell.pgw.ppp[1].queue queueLength:timeavg 0
 scalar MultiCell.pgw.ppp[1].queue queueBitLength:last 0
 scalar MultiCell.pgw.ppp[1].queue queueBitLength:max 0
 scalar MultiCell.pgw.ppp[1].queue queueBitLength:timeavg 0
-scalar MultiCell.pgw.ppp[1].queue outgoingPackets:count 1373
-scalar MultiCell.pgw.ppp[1].queue outgoingPacketLengths:sum 1142336
-scalar MultiCell.pgw.ppp[1].queue incomingPackets:count 1373
-scalar MultiCell.pgw.ppp[1].queue incomingPacketLengths:sum 1142336
+scalar MultiCell.pgw.ppp[1].queue outgoingPackets:count 1620
+scalar MultiCell.pgw.ppp[1].queue outgoingPacketLengths:sum 1347840
+scalar MultiCell.pgw.ppp[1].queue incomingPackets:count 1620
+scalar MultiCell.pgw.ppp[1].queue incomingPacketLengths:sum 1347840
 scalar MultiCell.pgw.ppp[1].queue droppedPacketsQueueOverflow:count 0
 scalar MultiCell.pgw.ppp[1].queue droppedPacketLengthsQueueOverflow:sum 0
-scalar MultiCell.pgw.ppp[1].ppp transmissionState:timeavg 6.0961200000000005e-06
-scalar MultiCell.pgw.ppp[1].ppp rxPkOk:count 1026
-scalar MultiCell.pgw.ppp[1].ppp rxPkOk:sum(packetBytes) 113886
-scalar MultiCell.pgw.ppp[1].ppp txPk:count 1373
-scalar MultiCell.pgw.ppp[1].ppp txPk:sum(packetBytes) 152403
-scalar MultiCell.pgw.ppp[1].ppp rcvdPkFromHl:count 1373
-scalar MultiCell.pgw.ppp[1].ppp rcvdPkFromHl:sum(packetBytes) 142792
-scalar MultiCell.pgw.ppp[1].ppp passedUpPk:count 1026
-scalar MultiCell.pgw.ppp[1].ppp passedUpPk:sum(packetBytes) 106704
+scalar MultiCell.pgw.ppp[1].ppp transmissionState:timeavg 7.192800000000001e-06
+scalar MultiCell.pgw.ppp[1].ppp rxPkOk:count 1453
+scalar MultiCell.pgw.ppp[1].ppp rxPkOk:sum(packetBytes) 161283
+scalar MultiCell.pgw.ppp[1].ppp txPk:count 1620
+scalar MultiCell.pgw.ppp[1].ppp txPk:sum(packetBytes) 179820
+scalar MultiCell.pgw.ppp[1].ppp rcvdPkFromHl:count 1620
+scalar MultiCell.pgw.ppp[1].ppp rcvdPkFromHl:sum(packetBytes) 168480
+scalar MultiCell.pgw.ppp[1].ppp passedUpPk:count 1453
+scalar MultiCell.pgw.ppp[1].ppp passedUpPk:sum(packetBytes) 151112
 scalar MultiCell.pgw.ppp[1].ppp packetDropIncorrectlyReceived:count 0
 scalar MultiCell.pgw.ppp[1].ppp packetDropIncorrectlyReceived:sum(packetBytes) 0
 scalar MultiCell.pgw.ppp[1].ppp packetDropInterfaceDown:count 0
@@ -269,34 +269,34 @@ scalar MultiCell.pgw.ipv4.arp arpReplySent:count 0
 scalar MultiCell.pgw.ipv4.arp arpReplySent:sum(packetBytes) 0
 scalar MultiCell.pgw.ipv4.arp arpRequestSent:count 0
 scalar MultiCell.pgw.ipv4.arp arpRequestSent:sum(packetBytes) 0
-scalar MultiCell.pgw.udp packetReceived:count 2472
-scalar MultiCell.pgw.udp packetReceived:sum(packetBytes) 207648
-scalar MultiCell.pgw.udp packetSent:count 2663
-scalar MultiCell.pgw.udp packetSent:sum(packetBytes) 223692
-scalar MultiCell.pgw.udp passedUpPk:count 2472
+scalar MultiCell.pgw.udp packetReceived:count 2849
+scalar MultiCell.pgw.udp packetReceived:sum(packetBytes) 239316
+scalar MultiCell.pgw.udp packetSent:count 3016
+scalar MultiCell.pgw.udp packetSent:sum(packetBytes) 253344
+scalar MultiCell.pgw.udp passedUpPk:count 2849
 scalar MultiCell.pgw.udp droppedPkWrongPort:count 0
 scalar MultiCell.pgw.udp droppedPkBadChecksum:count 0
 scalar MultiCell.pgw.dnPpp.queue queueLength:last 0
 scalar MultiCell.pgw.dnPpp.queue queueLength:max 1
-scalar MultiCell.pgw.dnPpp.queue queueLength:timeavg 5.1239999999999994e-08
+scalar MultiCell.pgw.dnPpp.queue queueLength:timeavg 1.7999999999999996e-08
 scalar MultiCell.pgw.dnPpp.queue queueBitLength:last 0
 scalar MultiCell.pgw.dnPpp.queue queueBitLength:max 544
-scalar MultiCell.pgw.dnPpp.queue queueBitLength:timeavg 2.787456e-05
-scalar MultiCell.pgw.dnPpp.queue outgoingPackets:count 2472
-scalar MultiCell.pgw.dnPpp.queue outgoingPacketLengths:sum 1344768
-scalar MultiCell.pgw.dnPpp.queue incomingPackets:count 2472
-scalar MultiCell.pgw.dnPpp.queue incomingPacketLengths:sum 1344768
+scalar MultiCell.pgw.dnPpp.queue queueBitLength:timeavg 9.792e-06
+scalar MultiCell.pgw.dnPpp.queue outgoingPackets:count 2849
+scalar MultiCell.pgw.dnPpp.queue outgoingPacketLengths:sum 1549856
+scalar MultiCell.pgw.dnPpp.queue incomingPackets:count 2849
+scalar MultiCell.pgw.dnPpp.queue incomingPacketLengths:sum 1549856
 scalar MultiCell.pgw.dnPpp.queue droppedPacketsQueueOverflow:count 0
 scalar MultiCell.pgw.dnPpp.queue droppedPacketLengthsQueueOverflow:sum 0
-scalar MultiCell.pgw.dnPpp.ppp transmissionState:timeavg 7.416e-06
-scalar MultiCell.pgw.dnPpp.ppp rxPkOk:count 2663
-scalar MultiCell.pgw.dnPpp.ppp rxPkOk:sum(packetBytes) 199725
-scalar MultiCell.pgw.dnPpp.ppp txPk:count 2472
-scalar MultiCell.pgw.dnPpp.ppp txPk:sum(packetBytes) 185400
-scalar MultiCell.pgw.dnPpp.ppp rcvdPkFromHl:count 2472
-scalar MultiCell.pgw.dnPpp.ppp rcvdPkFromHl:sum(packetBytes) 168096
-scalar MultiCell.pgw.dnPpp.ppp passedUpPk:count 2663
-scalar MultiCell.pgw.dnPpp.ppp passedUpPk:sum(packetBytes) 181084
+scalar MultiCell.pgw.dnPpp.ppp transmissionState:timeavg 8.547e-06
+scalar MultiCell.pgw.dnPpp.ppp rxPkOk:count 3016
+scalar MultiCell.pgw.dnPpp.ppp rxPkOk:sum(packetBytes) 226200
+scalar MultiCell.pgw.dnPpp.ppp txPk:count 2849
+scalar MultiCell.pgw.dnPpp.ppp txPk:sum(packetBytes) 213675
+scalar MultiCell.pgw.dnPpp.ppp rcvdPkFromHl:count 2849
+scalar MultiCell.pgw.dnPpp.ppp rcvdPkFromHl:sum(packetBytes) 193732
+scalar MultiCell.pgw.dnPpp.ppp passedUpPk:count 3016
+scalar MultiCell.pgw.dnPpp.ppp passedUpPk:sum(packetBytes) 205088
 scalar MultiCell.pgw.dnPpp.ppp packetDropIncorrectlyReceived:count 0
 scalar MultiCell.pgw.dnPpp.ppp packetDropIncorrectlyReceived:sum(packetBytes) 0
 scalar MultiCell.pgw.dnPpp.ppp packetDropInterfaceDown:count 0
@@ -319,21 +319,21 @@ scalar MultiCell.router.ppp[0].queue queueLength:timeavg 0
 scalar MultiCell.router.ppp[0].queue queueBitLength:last 0
 scalar MultiCell.router.ppp[0].queue queueBitLength:max 0
 scalar MultiCell.router.ppp[0].queue queueBitLength:timeavg 0
-scalar MultiCell.router.ppp[0].queue outgoingPackets:count 2472
-scalar MultiCell.router.ppp[0].queue outgoingPacketLengths:sum 1344768
-scalar MultiCell.router.ppp[0].queue incomingPackets:count 2472
-scalar MultiCell.router.ppp[0].queue incomingPacketLengths:sum 1344768
+scalar MultiCell.router.ppp[0].queue outgoingPackets:count 2849
+scalar MultiCell.router.ppp[0].queue outgoingPacketLengths:sum 1549856
+scalar MultiCell.router.ppp[0].queue incomingPackets:count 2849
+scalar MultiCell.router.ppp[0].queue incomingPacketLengths:sum 1549856
 scalar MultiCell.router.ppp[0].queue droppedPacketsQueueOverflow:count 0
 scalar MultiCell.router.ppp[0].queue droppedPacketLengthsQueueOverflow:sum 0
-scalar MultiCell.router.ppp[0].ppp transmissionState:timeavg 7.416e-06
-scalar MultiCell.router.ppp[0].ppp rxPkOk:count 2663
-scalar MultiCell.router.ppp[0].ppp rxPkOk:sum(packetBytes) 199725
-scalar MultiCell.router.ppp[0].ppp txPk:count 2472
-scalar MultiCell.router.ppp[0].ppp txPk:sum(packetBytes) 185400
-scalar MultiCell.router.ppp[0].ppp rcvdPkFromHl:count 2472
-scalar MultiCell.router.ppp[0].ppp rcvdPkFromHl:sum(packetBytes) 168096
-scalar MultiCell.router.ppp[0].ppp passedUpPk:count 2663
-scalar MultiCell.router.ppp[0].ppp passedUpPk:sum(packetBytes) 181084
+scalar MultiCell.router.ppp[0].ppp transmissionState:timeavg 8.547e-06
+scalar MultiCell.router.ppp[0].ppp rxPkOk:count 3016
+scalar MultiCell.router.ppp[0].ppp rxPkOk:sum(packetBytes) 226200
+scalar MultiCell.router.ppp[0].ppp txPk:count 2849
+scalar MultiCell.router.ppp[0].ppp txPk:sum(packetBytes) 213675
+scalar MultiCell.router.ppp[0].ppp rcvdPkFromHl:count 2849
+scalar MultiCell.router.ppp[0].ppp rcvdPkFromHl:sum(packetBytes) 193732
+scalar MultiCell.router.ppp[0].ppp passedUpPk:count 3016
+scalar MultiCell.router.ppp[0].ppp passedUpPk:sum(packetBytes) 205088
 scalar MultiCell.router.ppp[0].ppp packetDropIncorrectlyReceived:count 0
 scalar MultiCell.router.ppp[0].ppp packetDropIncorrectlyReceived:sum(packetBytes) 0
 scalar MultiCell.router.ppp[0].ppp packetDropInterfaceDown:count 0
@@ -348,21 +348,21 @@ scalar MultiCell.router.ppp[1].queue queueLength:timeavg 0
 scalar MultiCell.router.ppp[1].queue queueBitLength:last 0
 scalar MultiCell.router.ppp[1].queue queueBitLength:max 0
 scalar MultiCell.router.ppp[1].queue queueBitLength:timeavg 0
-scalar MultiCell.router.ppp[1].queue outgoingPackets:count 2663
-scalar MultiCell.router.ppp[1].queue outgoingPacketLengths:sum 1448672
-scalar MultiCell.router.ppp[1].queue incomingPackets:count 2663
-scalar MultiCell.router.ppp[1].queue incomingPacketLengths:sum 1448672
+scalar MultiCell.router.ppp[1].queue outgoingPackets:count 3016
+scalar MultiCell.router.ppp[1].queue outgoingPacketLengths:sum 1640704
+scalar MultiCell.router.ppp[1].queue incomingPackets:count 3016
+scalar MultiCell.router.ppp[1].queue incomingPacketLengths:sum 1640704
 scalar MultiCell.router.ppp[1].queue droppedPacketsQueueOverflow:count 0
 scalar MultiCell.router.ppp[1].queue droppedPacketLengthsQueueOverflow:sum 0
-scalar MultiCell.router.ppp[1].ppp transmissionState:timeavg 7.989e-06
-scalar MultiCell.router.ppp[1].ppp rxPkOk:count 2472
-scalar MultiCell.router.ppp[1].ppp rxPkOk:sum(packetBytes) 185400
-scalar MultiCell.router.ppp[1].ppp txPk:count 2663
-scalar MultiCell.router.ppp[1].ppp txPk:sum(packetBytes) 199725
-scalar MultiCell.router.ppp[1].ppp rcvdPkFromHl:count 2663
-scalar MultiCell.router.ppp[1].ppp rcvdPkFromHl:sum(packetBytes) 181084
-scalar MultiCell.router.ppp[1].ppp passedUpPk:count 2472
-scalar MultiCell.router.ppp[1].ppp passedUpPk:sum(packetBytes) 168096
+scalar MultiCell.router.ppp[1].ppp transmissionState:timeavg 9.047999999999999e-06
+scalar MultiCell.router.ppp[1].ppp rxPkOk:count 2849
+scalar MultiCell.router.ppp[1].ppp rxPkOk:sum(packetBytes) 213675
+scalar MultiCell.router.ppp[1].ppp txPk:count 3016
+scalar MultiCell.router.ppp[1].ppp txPk:sum(packetBytes) 226200
+scalar MultiCell.router.ppp[1].ppp rcvdPkFromHl:count 3016
+scalar MultiCell.router.ppp[1].ppp rcvdPkFromHl:sum(packetBytes) 205088
+scalar MultiCell.router.ppp[1].ppp passedUpPk:count 2849
+scalar MultiCell.router.ppp[1].ppp passedUpPk:sum(packetBytes) 193732
 scalar MultiCell.router.ppp[1].ppp packetDropIncorrectlyReceived:count 0
 scalar MultiCell.router.ppp[1].ppp packetDropIncorrectlyReceived:sum(packetBytes) 0
 scalar MultiCell.router.ppp[1].ppp packetDropInterfaceDown:count 0
@@ -400,12 +400,12 @@ scalar MultiCell.eNodeB1.cellularNic.rlcMux rlcThroughputUl:simu5g_rateavg nan
 scalar MultiCell.eNodeB1.cellularNic.rlcMux rlcThroughputDl:simu5g_rateavg nan
 scalar MultiCell.eNodeB1.cellularNic.rlcMux rlcDelayUl:mean nan
 scalar MultiCell.eNodeB1.cellularNic.rlcMux rlcDelayDl:mean nan
-scalar MultiCell.eNodeB1.cellularNic.rlcMux sentPacketToLowerLayer:count 2580
-scalar MultiCell.eNodeB1.cellularNic.rlcMux sentPacketToLowerLayer:sum(packetBytes) 180600
-scalar MultiCell.eNodeB1.cellularNic.rlcMux receivedPacketFromLowerLayer:count 2229
-scalar MultiCell.eNodeB1.cellularNic.rlcMux receivedPacketFromLowerLayer:sum(packetBytes) 104301
-scalar MultiCell.eNodeB1.cellularNic.mac avgServedBlocksUl:mean 0.1118
-scalar MultiCell.eNodeB1.cellularNic.mac avgServedBlocksDl:mean 0.09655
+scalar MultiCell.eNodeB1.cellularNic.rlcMux sentPacketToLowerLayer:count 2792
+scalar MultiCell.eNodeB1.cellularNic.rlcMux sentPacketToLowerLayer:sum(packetBytes) 195440
+scalar MultiCell.eNodeB1.cellularNic.rlcMux receivedPacketFromLowerLayer:count 2010
+scalar MultiCell.eNodeB1.cellularNic.rlcMux receivedPacketFromLowerLayer:sum(packetBytes) 100409
+scalar MultiCell.eNodeB1.cellularNic.mac avgServedBlocksUl:mean 0.10415
+scalar MultiCell.eNodeB1.cellularNic.mac avgServedBlocksDl:mean 0.1045
 scalar MultiCell.eNodeB1.cellularNic.mac harqTxAttemptsUl:mean nan
 scalar MultiCell.eNodeB1.cellularNic.mac harqTxAttemptsDl:mean nan
 scalar MultiCell.eNodeB1.cellularNic.mac harqErrorRate_4th_Ul:mean nan
@@ -426,14 +426,14 @@ scalar MultiCell.eNodeB1.cellularNic.mac macThroughputUl:simu5g_rateavg nan
 scalar MultiCell.eNodeB1.cellularNic.mac macThroughputDl:simu5g_rateavg nan
 scalar MultiCell.eNodeB1.cellularNic.mac macDelayUl:mean nan
 scalar MultiCell.eNodeB1.cellularNic.mac macDelayDl:mean nan
-scalar MultiCell.eNodeB1.cellularNic.mac sentPacketToLowerLayer:count 7203
-scalar MultiCell.eNodeB1.cellularNic.mac sentPacketToLowerLayer:sum(packetBytes) 100083
-scalar MultiCell.eNodeB1.cellularNic.mac sentPacketToUpperLayer:count 3519
-scalar MultiCell.eNodeB1.cellularNic.mac sentPacketToUpperLayer:sum(packetBytes) 105591
-scalar MultiCell.eNodeB1.cellularNic.mac receivedPacketFromLowerLayer:count 11638
-scalar MultiCell.eNodeB1.cellularNic.mac receivedPacketFromLowerLayer:sum(packetBytes) 118372
-scalar MultiCell.eNodeB1.cellularNic.mac receivedPacketFromUpperLayer:count 2580
-scalar MultiCell.eNodeB1.cellularNic.mac receivedPacketFromUpperLayer:sum(packetBytes) 180600
+scalar MultiCell.eNodeB1.cellularNic.mac sentPacketToLowerLayer:count 6864
+scalar MultiCell.eNodeB1.cellularNic.mac sentPacketToLowerLayer:sum(packetBytes) 107376
+scalar MultiCell.eNodeB1.cellularNic.mac sentPacketToUpperLayer:count 3406
+scalar MultiCell.eNodeB1.cellularNic.mac sentPacketToUpperLayer:sum(packetBytes) 101805
+scalar MultiCell.eNodeB1.cellularNic.mac receivedPacketFromLowerLayer:count 11497
+scalar MultiCell.eNodeB1.cellularNic.mac receivedPacketFromLowerLayer:sum(packetBytes) 115639
+scalar MultiCell.eNodeB1.cellularNic.mac receivedPacketFromUpperLayer:count 2792
+scalar MultiCell.eNodeB1.cellularNic.mac receivedPacketFromUpperLayer:sum(packetBytes) 195440
 scalar MultiCell.eNodeB1.cellularNic.mac macBufferOverFlowUl:mean nan
 scalar MultiCell.eNodeB1.cellularNic.mac macBufferOverFlowDl:mean nan
 scalar MultiCell.eNodeB1.cellularNic.radio.receiver measuredSinrUl:mean nan
@@ -442,45 +442,45 @@ scalar MultiCell.eNodeB1.cellularNic.radio.receiver rcvdSinrUl:mean nan
 scalar MultiCell.eNodeB1.cellularNic.radio.receiver rcvdSinrDl:mean nan
 scalar MultiCell.eNodeB1.cellularNic.rlc-um-1025-1.rx rlcPduThroughputUl:simu5g_rateavg 0
 scalar MultiCell.eNodeB1.cellularNic.rlc-um-1025-1.rx rlcPduThroughputDl:simu5g_rateavg nan
-scalar MultiCell.eNodeB1.cellularNic.rlc-um-1025-1.rx rlcPduDelayUl:mean 0.004
+scalar MultiCell.eNodeB1.cellularNic.rlc-um-1025-1.rx rlcPduDelayUl:mean 0.004212483399734396
 scalar MultiCell.eNodeB1.cellularNic.rlc-um-1025-1.rx rlcPduDelayDl:mean nan
-scalar MultiCell.eNodeB1.cellularNic.rlc-um-1025-1.rx rlcThroughputUl:simu5g_rateavg 2700.2527113596493
+scalar MultiCell.eNodeB1.cellularNic.rlc-um-1025-1.rx rlcThroughputUl:simu5g_rateavg 2647.9915614452934
 scalar MultiCell.eNodeB1.cellularNic.rlc-um-1025-1.rx rlcThroughputDl:simu5g_rateavg nan
-scalar MultiCell.eNodeB1.cellularNic.rlc-um-1025-1.rx rlcDelayUl:mean 0.008559042421462822
+scalar MultiCell.eNodeB1.cellularNic.rlc-um-1025-1.rx rlcDelayUl:mean 0.009010500698621476
 scalar MultiCell.eNodeB1.cellularNic.rlc-um-1025-1.rx rlcDelayDl:mean nan
 scalar MultiCell.eNodeB1.cellularNic.rlc-um-1026-1.rx rlcPduThroughputUl:simu5g_rateavg 0
 scalar MultiCell.eNodeB1.cellularNic.rlc-um-1026-1.rx rlcPduThroughputDl:simu5g_rateavg nan
-scalar MultiCell.eNodeB1.cellularNic.rlc-um-1026-1.rx rlcPduDelayUl:mean 0.004050987890376036
+scalar MultiCell.eNodeB1.cellularNic.rlc-um-1026-1.rx rlcPduDelayUl:mean 0.00401909307875895
 scalar MultiCell.eNodeB1.cellularNic.rlc-um-1026-1.rx rlcPduDelayDl:mean nan
-scalar MultiCell.eNodeB1.cellularNic.rlc-um-1026-1.rx rlcThroughputUl:simu5g_rateavg 2485.225949047204
+scalar MultiCell.eNodeB1.cellularNic.rlc-um-1026-1.rx rlcThroughputUl:simu5g_rateavg 2175.631245434324
 scalar MultiCell.eNodeB1.cellularNic.rlc-um-1026-1.rx rlcThroughputDl:simu5g_rateavg nan
-scalar MultiCell.eNodeB1.cellularNic.rlc-um-1026-1.rx rlcDelayUl:mean 0.015835405177637863
+scalar MultiCell.eNodeB1.cellularNic.rlc-um-1026-1.rx rlcDelayUl:mean 0.014316364762161289
 scalar MultiCell.eNodeB1.cellularNic.rlc-um-1026-1.rx rlcDelayDl:mean nan
 scalar MultiCell.eNodeB1.cellularNic packetDropInterfaceDown:count 0
 scalar MultiCell.eNodeB1.cellularNic packetDropInterfaceDown:sum(packetBytes) 0
 scalar MultiCell.eNodeB1.cellularNic packetDropNoCarrier:count 0
 scalar MultiCell.eNodeB1.cellularNic packetDropNoCarrier:sum(packetBytes) 0
 scalar MultiCell.eNodeB1.pppIf.queue queueLength:last 0
-scalar MultiCell.eNodeB1.pppIf.queue queueLength:max 8
-scalar MultiCell.eNodeB1.pppIf.queue queueLength:timeavg 9.5904e-07
+scalar MultiCell.eNodeB1.pppIf.queue queueLength:max 0
+scalar MultiCell.eNodeB1.pppIf.queue queueLength:timeavg 0
 scalar MultiCell.eNodeB1.pppIf.queue queueBitLength:last 0
-scalar MultiCell.eNodeB1.pppIf.queue queueBitLength:max 6656
-scalar MultiCell.eNodeB1.pppIf.queue queueBitLength:timeavg 0.00079792128
-scalar MultiCell.eNodeB1.pppIf.queue outgoingPackets:count 1446
-scalar MultiCell.eNodeB1.pppIf.queue outgoingPacketLengths:sum 1203072
-scalar MultiCell.eNodeB1.pppIf.queue incomingPackets:count 1446
-scalar MultiCell.eNodeB1.pppIf.queue incomingPacketLengths:sum 1203072
+scalar MultiCell.eNodeB1.pppIf.queue queueBitLength:max 0
+scalar MultiCell.eNodeB1.pppIf.queue queueBitLength:timeavg 0
+scalar MultiCell.eNodeB1.pppIf.queue outgoingPackets:count 1396
+scalar MultiCell.eNodeB1.pppIf.queue outgoingPacketLengths:sum 1161472
+scalar MultiCell.eNodeB1.pppIf.queue incomingPackets:count 1396
+scalar MultiCell.eNodeB1.pppIf.queue incomingPacketLengths:sum 1161472
 scalar MultiCell.eNodeB1.pppIf.queue droppedPacketsQueueOverflow:count 0
 scalar MultiCell.eNodeB1.pppIf.queue droppedPacketLengthsQueueOverflow:sum 0
-scalar MultiCell.eNodeB1.pppIf.ppp transmissionState:timeavg 6.420240000000001e-06
-scalar MultiCell.eNodeB1.pppIf.ppp rxPkOk:count 1290
-scalar MultiCell.eNodeB1.pppIf.ppp rxPkOk:sum(packetBytes) 143190
-scalar MultiCell.eNodeB1.pppIf.ppp txPk:count 1446
-scalar MultiCell.eNodeB1.pppIf.ppp txPk:sum(packetBytes) 160506
-scalar MultiCell.eNodeB1.pppIf.ppp rcvdPkFromHl:count 1446
-scalar MultiCell.eNodeB1.pppIf.ppp rcvdPkFromHl:sum(packetBytes) 150384
-scalar MultiCell.eNodeB1.pppIf.ppp passedUpPk:count 1290
-scalar MultiCell.eNodeB1.pppIf.ppp passedUpPk:sum(packetBytes) 134160
+scalar MultiCell.eNodeB1.pppIf.ppp transmissionState:timeavg 6.1982400000000005e-06
+scalar MultiCell.eNodeB1.pppIf.ppp rxPkOk:count 1396
+scalar MultiCell.eNodeB1.pppIf.ppp rxPkOk:sum(packetBytes) 154956
+scalar MultiCell.eNodeB1.pppIf.ppp txPk:count 1396
+scalar MultiCell.eNodeB1.pppIf.ppp txPk:sum(packetBytes) 154956
+scalar MultiCell.eNodeB1.pppIf.ppp rcvdPkFromHl:count 1396
+scalar MultiCell.eNodeB1.pppIf.ppp rcvdPkFromHl:sum(packetBytes) 145184
+scalar MultiCell.eNodeB1.pppIf.ppp passedUpPk:count 1396
+scalar MultiCell.eNodeB1.pppIf.ppp passedUpPk:sum(packetBytes) 145184
 scalar MultiCell.eNodeB1.pppIf.ppp packetDropIncorrectlyReceived:count 0
 scalar MultiCell.eNodeB1.pppIf.ppp packetDropIncorrectlyReceived:sum(packetBytes) 0
 scalar MultiCell.eNodeB1.pppIf.ppp packetDropInterfaceDown:count 0
@@ -568,11 +568,11 @@ scalar MultiCell.eNodeB1.ipv4.arp arpReplySent:count 0
 scalar MultiCell.eNodeB1.ipv4.arp arpReplySent:sum(packetBytes) 0
 scalar MultiCell.eNodeB1.ipv4.arp arpRequestSent:count 0
 scalar MultiCell.eNodeB1.ipv4.arp arpRequestSent:sum(packetBytes) 0
-scalar MultiCell.eNodeB1.udp packetReceived:count 1290
-scalar MultiCell.eNodeB1.udp packetReceived:sum(packetBytes) 108360
-scalar MultiCell.eNodeB1.udp packetSent:count 1446
-scalar MultiCell.eNodeB1.udp packetSent:sum(packetBytes) 121464
-scalar MultiCell.eNodeB1.udp passedUpPk:count 1290
+scalar MultiCell.eNodeB1.udp packetReceived:count 1396
+scalar MultiCell.eNodeB1.udp packetReceived:sum(packetBytes) 117264
+scalar MultiCell.eNodeB1.udp packetSent:count 1396
+scalar MultiCell.eNodeB1.udp packetSent:sum(packetBytes) 117264
+scalar MultiCell.eNodeB1.udp passedUpPk:count 1396
 scalar MultiCell.eNodeB1.udp droppedPkWrongPort:count 0
 scalar MultiCell.eNodeB1.udp droppedPkBadChecksum:count 0
 scalar MultiCell.eNodeB1.sctp "Packets Received" 0
@@ -587,12 +587,12 @@ scalar MultiCell.eNodeB2.cellularNic.rlcMux rlcThroughputUl:simu5g_rateavg nan
 scalar MultiCell.eNodeB2.cellularNic.rlcMux rlcThroughputDl:simu5g_rateavg nan
 scalar MultiCell.eNodeB2.cellularNic.rlcMux rlcDelayUl:mean nan
 scalar MultiCell.eNodeB2.cellularNic.rlcMux rlcDelayDl:mean nan
-scalar MultiCell.eNodeB2.cellularNic.rlcMux sentPacketToLowerLayer:count 2746
-scalar MultiCell.eNodeB2.cellularNic.rlcMux sentPacketToLowerLayer:sum(packetBytes) 192220
-scalar MultiCell.eNodeB2.cellularNic.rlcMux receivedPacketFromLowerLayer:count 1029
-scalar MultiCell.eNodeB2.cellularNic.rlcMux receivedPacketFromLowerLayer:sum(packetBytes) 72917
-scalar MultiCell.eNodeB2.cellularNic.mac avgServedBlocksUl:mean 0.052
-scalar MultiCell.eNodeB2.cellularNic.mac avgServedBlocksDl:mean 0.06865
+scalar MultiCell.eNodeB2.cellularNic.rlcMux sentPacketToLowerLayer:count 3240
+scalar MultiCell.eNodeB2.cellularNic.rlcMux sentPacketToLowerLayer:sum(packetBytes) 226800
+scalar MultiCell.eNodeB2.cellularNic.rlcMux receivedPacketFromLowerLayer:count 1453
+scalar MultiCell.eNodeB2.cellularNic.rlcMux receivedPacketFromLowerLayer:sum(packetBytes) 103163
+scalar MultiCell.eNodeB2.cellularNic.mac avgServedBlocksUl:mean 0.0735
+scalar MultiCell.eNodeB2.cellularNic.mac avgServedBlocksDl:mean 0.081
 scalar MultiCell.eNodeB2.cellularNic.mac harqTxAttemptsUl:mean nan
 scalar MultiCell.eNodeB2.cellularNic.mac harqTxAttemptsDl:mean nan
 scalar MultiCell.eNodeB2.cellularNic.mac harqErrorRate_4th_Ul:mean nan
@@ -613,14 +613,14 @@ scalar MultiCell.eNodeB2.cellularNic.mac macThroughputUl:simu5g_rateavg nan
 scalar MultiCell.eNodeB2.cellularNic.mac macThroughputDl:simu5g_rateavg nan
 scalar MultiCell.eNodeB2.cellularNic.mac macDelayUl:mean nan
 scalar MultiCell.eNodeB2.cellularNic.mac macDelayDl:mean nan
-scalar MultiCell.eNodeB2.cellularNic.mac sentPacketToLowerLayer:count 4490
-scalar MultiCell.eNodeB2.cellularNic.mac sentPacketToLowerLayer:sum(packetBytes) 103346
-scalar MultiCell.eNodeB2.cellularNic.mac sentPacketToUpperLayer:count 2402
-scalar MultiCell.eNodeB2.cellularNic.mac sentPacketToUpperLayer:sum(packetBytes) 74290
-scalar MultiCell.eNodeB2.cellularNic.mac receivedPacketFromLowerLayer:count 10118
-scalar MultiCell.eNodeB2.cellularNic.mac receivedPacketFromLowerLayer:sum(packetBytes) 84726
-scalar MultiCell.eNodeB2.cellularNic.mac receivedPacketFromUpperLayer:count 2746
-scalar MultiCell.eNodeB2.cellularNic.mac receivedPacketFromUpperLayer:sum(packetBytes) 192220
+scalar MultiCell.eNodeB2.cellularNic.mac sentPacketToLowerLayer:count 6013
+scalar MultiCell.eNodeB2.cellularNic.mac sentPacketToLowerLayer:sum(packetBytes) 122653
+scalar MultiCell.eNodeB2.cellularNic.mac sentPacketToUpperLayer:count 3073
+scalar MultiCell.eNodeB2.cellularNic.mac sentPacketToUpperLayer:sum(packetBytes) 104783
+scalar MultiCell.eNodeB2.cellularNic.mac receivedPacketFromLowerLayer:count 11211
+scalar MultiCell.eNodeB2.cellularNic.mac receivedPacketFromLowerLayer:sum(packetBytes) 117051
+scalar MultiCell.eNodeB2.cellularNic.mac receivedPacketFromUpperLayer:count 3240
+scalar MultiCell.eNodeB2.cellularNic.mac receivedPacketFromUpperLayer:sum(packetBytes) 226800
 scalar MultiCell.eNodeB2.cellularNic.mac macBufferOverFlowUl:mean nan
 scalar MultiCell.eNodeB2.cellularNic.mac macBufferOverFlowDl:mean nan
 scalar MultiCell.eNodeB2.cellularNic.radio.receiver measuredSinrUl:mean nan
@@ -629,45 +629,45 @@ scalar MultiCell.eNodeB2.cellularNic.radio.receiver rcvdSinrUl:mean nan
 scalar MultiCell.eNodeB2.cellularNic.radio.receiver rcvdSinrDl:mean nan
 scalar MultiCell.eNodeB2.cellularNic.rlc-um-1028-1.rx rlcPduThroughputUl:simu5g_rateavg 0
 scalar MultiCell.eNodeB2.cellularNic.rlc-um-1028-1.rx rlcPduThroughputDl:simu5g_rateavg nan
-scalar MultiCell.eNodeB2.cellularNic.rlc-um-1028-1.rx rlcPduDelayUl:mean 0.004233009708737865
+scalar MultiCell.eNodeB2.cellularNic.rlc-um-1028-1.rx rlcPduDelayUl:mean 0.004117130307467057
 scalar MultiCell.eNodeB2.cellularNic.rlc-um-1028-1.rx rlcPduDelayDl:mean nan
-scalar MultiCell.eNodeB2.cellularNic.rlc-um-1028-1.rx rlcThroughputUl:simu5g_rateavg 1764.654031627816
+scalar MultiCell.eNodeB2.cellularNic.rlc-um-1028-1.rx rlcThroughputUl:simu5g_rateavg 2402.683643436299
 scalar MultiCell.eNodeB2.cellularNic.rlc-um-1028-1.rx rlcThroughputDl:simu5g_rateavg nan
-scalar MultiCell.eNodeB2.cellularNic.rlc-um-1028-1.rx rlcDelayUl:mean 0.012612119374316406
+scalar MultiCell.eNodeB2.cellularNic.rlc-um-1028-1.rx rlcDelayUl:mean 0.008637810381696925
 scalar MultiCell.eNodeB2.cellularNic.rlc-um-1028-1.rx rlcDelayDl:mean nan
 scalar MultiCell.eNodeB2.cellularNic.rlc-um-1027-1.rx rlcPduThroughputUl:simu5g_rateavg 0
 scalar MultiCell.eNodeB2.cellularNic.rlc-um-1027-1.rx rlcPduThroughputDl:simu5g_rateavg nan
-scalar MultiCell.eNodeB2.cellularNic.rlc-um-1027-1.rx rlcPduDelayUl:mean 0.004622568093385214
+scalar MultiCell.eNodeB2.cellularNic.rlc-um-1027-1.rx rlcPduDelayUl:mean 0.004072727272727273
 scalar MultiCell.eNodeB2.cellularNic.rlc-um-1027-1.rx rlcPduDelayDl:mean nan
-scalar MultiCell.eNodeB2.cellularNic.rlc-um-1027-1.rx rlcThroughputUl:simu5g_rateavg 2454.2375516035772
+scalar MultiCell.eNodeB2.cellularNic.rlc-um-1027-1.rx rlcThroughputUl:simu5g_rateavg 3087.7468381953845
 scalar MultiCell.eNodeB2.cellularNic.rlc-um-1027-1.rx rlcThroughputDl:simu5g_rateavg nan
-scalar MultiCell.eNodeB2.cellularNic.rlc-um-1027-1.rx rlcDelayUl:mean 0.00964204741290467
+scalar MultiCell.eNodeB2.cellularNic.rlc-um-1027-1.rx rlcDelayUl:mean 0.008716331697988312
 scalar MultiCell.eNodeB2.cellularNic.rlc-um-1027-1.rx rlcDelayDl:mean nan
 scalar MultiCell.eNodeB2.cellularNic packetDropInterfaceDown:count 0
 scalar MultiCell.eNodeB2.cellularNic packetDropInterfaceDown:sum(packetBytes) 0
 scalar MultiCell.eNodeB2.cellularNic packetDropNoCarrier:count 0
 scalar MultiCell.eNodeB2.cellularNic packetDropNoCarrier:sum(packetBytes) 0
 scalar MultiCell.eNodeB2.pppIf.queue queueLength:last 0
-scalar MultiCell.eNodeB2.pppIf.queue queueLength:max 14
-scalar MultiCell.eNodeB2.pppIf.queue queueLength:timeavg 6.882e-07
+scalar MultiCell.eNodeB2.pppIf.queue queueLength:max 0
+scalar MultiCell.eNodeB2.pppIf.queue queueLength:timeavg 0
 scalar MultiCell.eNodeB2.pppIf.queue queueBitLength:last 0
-scalar MultiCell.eNodeB2.pppIf.queue queueBitLength:max 11648
-scalar MultiCell.eNodeB2.pppIf.queue queueBitLength:timeavg 0.0005725824
-scalar MultiCell.eNodeB2.pppIf.queue outgoingPackets:count 1026
-scalar MultiCell.eNodeB2.pppIf.queue outgoingPacketLengths:sum 853632
-scalar MultiCell.eNodeB2.pppIf.queue incomingPackets:count 1026
-scalar MultiCell.eNodeB2.pppIf.queue incomingPacketLengths:sum 853632
+scalar MultiCell.eNodeB2.pppIf.queue queueBitLength:max 0
+scalar MultiCell.eNodeB2.pppIf.queue queueBitLength:timeavg 0
+scalar MultiCell.eNodeB2.pppIf.queue outgoingPackets:count 1453
+scalar MultiCell.eNodeB2.pppIf.queue outgoingPacketLengths:sum 1208896
+scalar MultiCell.eNodeB2.pppIf.queue incomingPackets:count 1453
+scalar MultiCell.eNodeB2.pppIf.queue incomingPacketLengths:sum 1208896
 scalar MultiCell.eNodeB2.pppIf.queue droppedPacketsQueueOverflow:count 0
 scalar MultiCell.eNodeB2.pppIf.queue droppedPacketLengthsQueueOverflow:sum 0
-scalar MultiCell.eNodeB2.pppIf.ppp transmissionState:timeavg 4.55544e-06
-scalar MultiCell.eNodeB2.pppIf.ppp rxPkOk:count 1373
-scalar MultiCell.eNodeB2.pppIf.ppp rxPkOk:sum(packetBytes) 152403
-scalar MultiCell.eNodeB2.pppIf.ppp txPk:count 1026
-scalar MultiCell.eNodeB2.pppIf.ppp txPk:sum(packetBytes) 113886
-scalar MultiCell.eNodeB2.pppIf.ppp rcvdPkFromHl:count 1026
-scalar MultiCell.eNodeB2.pppIf.ppp rcvdPkFromHl:sum(packetBytes) 106704
-scalar MultiCell.eNodeB2.pppIf.ppp passedUpPk:count 1373
-scalar MultiCell.eNodeB2.pppIf.ppp passedUpPk:sum(packetBytes) 142792
+scalar MultiCell.eNodeB2.pppIf.ppp transmissionState:timeavg 6.45132e-06
+scalar MultiCell.eNodeB2.pppIf.ppp rxPkOk:count 1620
+scalar MultiCell.eNodeB2.pppIf.ppp rxPkOk:sum(packetBytes) 179820
+scalar MultiCell.eNodeB2.pppIf.ppp txPk:count 1453
+scalar MultiCell.eNodeB2.pppIf.ppp txPk:sum(packetBytes) 161283
+scalar MultiCell.eNodeB2.pppIf.ppp rcvdPkFromHl:count 1453
+scalar MultiCell.eNodeB2.pppIf.ppp rcvdPkFromHl:sum(packetBytes) 151112
+scalar MultiCell.eNodeB2.pppIf.ppp passedUpPk:count 1620
+scalar MultiCell.eNodeB2.pppIf.ppp passedUpPk:sum(packetBytes) 168480
 scalar MultiCell.eNodeB2.pppIf.ppp packetDropIncorrectlyReceived:count 0
 scalar MultiCell.eNodeB2.pppIf.ppp packetDropIncorrectlyReceived:sum(packetBytes) 0
 scalar MultiCell.eNodeB2.pppIf.ppp packetDropInterfaceDown:count 0
@@ -755,11 +755,11 @@ scalar MultiCell.eNodeB2.ipv4.arp arpReplySent:count 0
 scalar MultiCell.eNodeB2.ipv4.arp arpReplySent:sum(packetBytes) 0
 scalar MultiCell.eNodeB2.ipv4.arp arpRequestSent:count 0
 scalar MultiCell.eNodeB2.ipv4.arp arpRequestSent:sum(packetBytes) 0
-scalar MultiCell.eNodeB2.udp packetReceived:count 1373
-scalar MultiCell.eNodeB2.udp packetReceived:sum(packetBytes) 115332
-scalar MultiCell.eNodeB2.udp packetSent:count 1026
-scalar MultiCell.eNodeB2.udp packetSent:sum(packetBytes) 86184
-scalar MultiCell.eNodeB2.udp passedUpPk:count 1373
+scalar MultiCell.eNodeB2.udp packetReceived:count 1620
+scalar MultiCell.eNodeB2.udp packetReceived:sum(packetBytes) 136080
+scalar MultiCell.eNodeB2.udp packetSent:count 1453
+scalar MultiCell.eNodeB2.udp packetSent:sum(packetBytes) 122052
+scalar MultiCell.eNodeB2.udp passedUpPk:count 1620
 scalar MultiCell.eNodeB2.udp droppedPkWrongPort:count 0
 scalar MultiCell.eNodeB2.udp droppedPkBadChecksum:count 0
 scalar MultiCell.eNodeB2.sctp "Packets Received" 0
@@ -795,22 +795,22 @@ scalar MultiCell.ue11.ipv4.arp arpReplySent:count 0
 scalar MultiCell.ue11.ipv4.arp arpReplySent:sum(packetBytes) 0
 scalar MultiCell.ue11.ipv4.arp arpRequestSent:count 0
 scalar MultiCell.ue11.ipv4.arp arpRequestSent:sum(packetBytes) 0
-scalar MultiCell.ue11.udp packetReceived:count 649
-scalar MultiCell.ue11.udp packetReceived:sum(packetBytes) 31152
-scalar MultiCell.ue11.udp packetSent:count 660
-scalar MultiCell.ue11.udp packetSent:sum(packetBytes) 31680
-scalar MultiCell.ue11.udp passedUpPk:count 649
+scalar MultiCell.ue11.udp packetReceived:count 702
+scalar MultiCell.ue11.udp packetReceived:sum(packetBytes) 33696
+scalar MultiCell.ue11.udp packetSent:count 746
+scalar MultiCell.ue11.udp packetSent:sum(packetBytes) 35808
+scalar MultiCell.ue11.udp passedUpPk:count 702
 scalar MultiCell.ue11.udp droppedPkWrongPort:count 0
 scalar MultiCell.ue11.udp droppedPkBadChecksum:count 0
-scalar MultiCell.ue11.app[0] voipReceivedThroughput:simu5g_rateavg 1247.3195287847157
+scalar MultiCell.ue11.app[0] voipReceivedThroughput:simu5g_rateavg 1376.3896965968527
 scalar MultiCell.ue11.app[0] voipPlayoutLoss:mean 0
 scalar MultiCell.ue11.app[0] voipJitter:mean nan
 scalar MultiCell.ue11.app[0] voipTaildropLoss:mean 0
 scalar MultiCell.ue11.app[0] voipMos:mean 4.409285824
-scalar MultiCell.ue11.app[0] voipFrameDelay:mean 0.004412710470560863
+scalar MultiCell.ue11.app[0] voipFrameDelay:mean 0.004639449760850427
 scalar MultiCell.ue11.app[0] voipFrameLoss:mean 0
 scalar MultiCell.ue11.app[0] voipPlayoutDelay:mean 0
-scalar MultiCell.ue11.app[1] voipGeneratedThroughput:simu5g_rateavg 1571.992461340214
+scalar MultiCell.ue11.app[1] voipGeneratedThroughput:simu5g_rateavg 1541.696638719902
 scalar MultiCell.ue11.cellularNic.rlcMux rlcPduThroughputUl:simu5g_rateavg nan
 scalar MultiCell.ue11.cellularNic.rlcMux rlcPduThroughputDl:simu5g_rateavg nan
 scalar MultiCell.ue11.cellularNic.rlcMux rlcPduDelayUl:mean nan
@@ -819,57 +819,57 @@ scalar MultiCell.ue11.cellularNic.rlcMux rlcThroughputUl:simu5g_rateavg nan
 scalar MultiCell.ue11.cellularNic.rlcMux rlcThroughputDl:simu5g_rateavg nan
 scalar MultiCell.ue11.cellularNic.rlcMux rlcDelayUl:mean nan
 scalar MultiCell.ue11.cellularNic.rlcMux rlcDelayDl:mean nan
-scalar MultiCell.ue11.cellularNic.rlcMux sentPacketToLowerLayer:count 1319
-scalar MultiCell.ue11.cellularNic.rlcMux sentPacketToLowerLayer:sum(packetBytes) 92329
-scalar MultiCell.ue11.cellularNic.rlcMux receivedPacketFromLowerLayer:count 649
-scalar MultiCell.ue11.cellularNic.rlcMux receivedPacketFromLowerLayer:sum(packetBytes) 46079
-scalar MultiCell.ue11.cellularNic.mac harqTxAttemptsUl:mean 1
+scalar MultiCell.ue11.cellularNic.rlcMux sentPacketToLowerLayer:count 1500
+scalar MultiCell.ue11.cellularNic.rlcMux sentPacketToLowerLayer:sum(packetBytes) 104456
+scalar MultiCell.ue11.cellularNic.rlcMux receivedPacketFromLowerLayer:count 702
+scalar MultiCell.ue11.cellularNic.rlcMux receivedPacketFromLowerLayer:sum(packetBytes) 49842
+scalar MultiCell.ue11.cellularNic.mac harqTxAttemptsUl:mean 1.0265604249667994
 scalar MultiCell.ue11.cellularNic.mac harqTxAttemptsDl:mean 1
 scalar MultiCell.ue11.cellularNic.mac harqErrorRate_4th_Ul:mean nan
 scalar MultiCell.ue11.cellularNic.mac harqErrorRate_4th_Dl:mean nan
-scalar MultiCell.ue11.cellularNic.mac harqErrorRate_3rd_Ul:mean nan
+scalar MultiCell.ue11.cellularNic.mac harqErrorRate_3rd_Ul:mean 0
 scalar MultiCell.ue11.cellularNic.mac harqErrorRate_3rd_Dl:mean nan
-scalar MultiCell.ue11.cellularNic.mac harqErrorRate_2nd_Ul:mean nan
+scalar MultiCell.ue11.cellularNic.mac harqErrorRate_2nd_Ul:mean 0.05263157894736842
 scalar MultiCell.ue11.cellularNic.mac harqErrorRate_2nd_Dl:mean nan
-scalar MultiCell.ue11.cellularNic.mac harqErrorRate_1st_Ul:mean 0
+scalar MultiCell.ue11.cellularNic.mac harqErrorRate_1st_Ul:mean 0.026525198938992044
 scalar MultiCell.ue11.cellularNic.mac harqErrorRate_1st_Dl:mean 0
-scalar MultiCell.ue11.cellularNic.mac harqErrorRateUl:mean 0
+scalar MultiCell.ue11.cellularNic.mac harqErrorRateUl:mean 0.027131782945736434
 scalar MultiCell.ue11.cellularNic.mac harqErrorRateDl:mean 0
 scalar MultiCell.ue11.cellularNic.mac macCellPacketLossUl:mean nan
 scalar MultiCell.ue11.cellularNic.mac macCellPacketLossDl:mean nan
 scalar MultiCell.ue11.cellularNic.mac macPacketLossUl:mean 0
 scalar MultiCell.ue11.cellularNic.mac macPacketLossDl:mean 0
-scalar MultiCell.ue11.cellularNic.mac macThroughputUl:simu5g_rateavg 2856.789100423975
-scalar MultiCell.ue11.cellularNic.mac macThroughputDl:simu5g_rateavg 2276.3581400321023
-scalar MultiCell.ue11.cellularNic.mac macDelayUl:mean 0.004
+scalar MultiCell.ue11.cellularNic.mac macThroughputUl:simu5g_rateavg 2804.764163733733
+scalar MultiCell.ue11.cellularNic.mac macThroughputDl:simu5g_rateavg 2511.911196289255
+scalar MultiCell.ue11.cellularNic.mac macDelayUl:mean 0.004212483399734396
 scalar MultiCell.ue11.cellularNic.mac macDelayDl:mean 0.004
-scalar MultiCell.ue11.cellularNic.mac sentPacketToLowerLayer:count 1968
-scalar MultiCell.ue11.cellularNic.mac sentPacketToLowerLayer:sum(packetBytes) 49416
-scalar MultiCell.ue11.cellularNic.mac sentPacketToUpperLayer:count 1308
-scalar MultiCell.ue11.cellularNic.mac sentPacketToUpperLayer:sum(packetBytes) 46738
-scalar MultiCell.ue11.cellularNic.mac receivedPacketFromLowerLayer:count 2626
-scalar MultiCell.ue11.cellularNic.mac receivedPacketFromLowerLayer:sum(packetBytes) 49354
-scalar MultiCell.ue11.cellularNic.mac receivedPacketFromUpperLayer:count 1319
-scalar MultiCell.ue11.cellularNic.mac receivedPacketFromUpperLayer:sum(packetBytes) 92329
+scalar MultiCell.ue11.cellularNic.mac sentPacketToLowerLayer:count 2223
+scalar MultiCell.ue11.cellularNic.mac sentPacketToLowerLayer:sum(packetBytes) 57471
+scalar MultiCell.ue11.cellularNic.mac sentPacketToUpperLayer:count 1456
+scalar MultiCell.ue11.cellularNic.mac sentPacketToUpperLayer:sum(packetBytes) 50596
+scalar MultiCell.ue11.cellularNic.mac receivedPacketFromLowerLayer:count 2997
+scalar MultiCell.ue11.cellularNic.mac receivedPacketFromLowerLayer:sum(packetBytes) 53541
+scalar MultiCell.ue11.cellularNic.mac receivedPacketFromUpperLayer:count 1500
+scalar MultiCell.ue11.cellularNic.mac receivedPacketFromUpperLayer:sum(packetBytes) 104456
 scalar MultiCell.ue11.cellularNic.mac macBufferOverFlowUl:mean nan
 scalar MultiCell.ue11.cellularNic.mac macBufferOverFlowDl:mean nan
 scalar MultiCell.ue11.cellularNic.phy distance:mean nan
-scalar MultiCell.ue11.cellularNic.phy averageCqiUl:mean 14
-scalar MultiCell.ue11.cellularNic.phy averageCqiUl:count 659
+scalar MultiCell.ue11.cellularNic.phy averageCqiUl:mean 13.979354838709677
+scalar MultiCell.ue11.cellularNic.phy averageCqiUl:count 775
 scalar MultiCell.ue11.cellularNic.phy averageCqiDl:mean 14
-scalar MultiCell.ue11.cellularNic.phy averageCqiDl:count 649
-scalar MultiCell.ue11.cellularNic.radio.receiver measuredSinrUl:mean 48.632289053025175
+scalar MultiCell.ue11.cellularNic.phy averageCqiDl:count 702
+scalar MultiCell.ue11.cellularNic.radio.receiver measuredSinrUl:mean 48.505893747355366
 scalar MultiCell.ue11.cellularNic.radio.receiver measuredSinrDl:mean 49.34050305730642
-scalar MultiCell.ue11.cellularNic.radio.receiver rcvdSinrUl:mean 35.61172021557019
+scalar MultiCell.ue11.cellularNic.radio.receiver rcvdSinrUl:mean 33.91965479921886
 scalar MultiCell.ue11.cellularNic.radio.receiver rcvdSinrDl:mean 35.20923421177223
 scalar MultiCell.ue11.cellularNic.rlc-um-1-1.rx rlcPduThroughputUl:simu5g_rateavg nan
 scalar MultiCell.ue11.cellularNic.rlc-um-1-1.rx rlcPduThroughputDl:simu5g_rateavg 0
 scalar MultiCell.ue11.cellularNic.rlc-um-1-1.rx rlcPduDelayUl:mean nan
 scalar MultiCell.ue11.cellularNic.rlc-um-1-1.rx rlcPduDelayDl:mean 0.004
 scalar MultiCell.ue11.cellularNic.rlc-um-1-1.rx rlcThroughputUl:simu5g_rateavg nan
-scalar MultiCell.ue11.cellularNic.rlc-um-1-1.rx rlcThroughputDl:simu5g_rateavg 2151.6261871536344
+scalar MultiCell.ue11.cellularNic.rlc-um-1-1.rx rlcThroughputDl:simu5g_rateavg 2374.2722266295723
 scalar MultiCell.ue11.cellularNic.rlc-um-1-1.rx rlcDelayUl:mean nan
-scalar MultiCell.ue11.cellularNic.rlc-um-1-1.rx rlcDelayDl:mean 0.004412351670560862
+scalar MultiCell.ue11.cellularNic.rlc-um-1-1.rx rlcDelayDl:mean 0.004639090960850427
 scalar MultiCell.ue11.cellularNic packetDropInterfaceDown:count 0
 scalar MultiCell.ue11.cellularNic packetDropInterfaceDown:sum(packetBytes) 0
 scalar MultiCell.ue11.cellularNic packetDropNoCarrier:count 0
@@ -903,22 +903,22 @@ scalar MultiCell.ue12.ipv4.arp arpReplySent:count 0
 scalar MultiCell.ue12.ipv4.arp arpReplySent:sum(packetBytes) 0
 scalar MultiCell.ue12.ipv4.arp arpRequestSent:count 0
 scalar MultiCell.ue12.ipv4.arp arpRequestSent:sum(packetBytes) 0
-scalar MultiCell.ue12.udp packetReceived:count 640
-scalar MultiCell.ue12.udp packetReceived:sum(packetBytes) 30720
-scalar MultiCell.ue12.udp packetSent:count 789
-scalar MultiCell.ue12.udp packetSent:sum(packetBytes) 37872
-scalar MultiCell.ue12.udp passedUpPk:count 640
+scalar MultiCell.ue12.udp packetReceived:count 694
+scalar MultiCell.ue12.udp packetReceived:sum(packetBytes) 33312
+scalar MultiCell.ue12.udp packetSent:count 652
+scalar MultiCell.ue12.udp packetSent:sum(packetBytes) 31296
+scalar MultiCell.ue12.udp passedUpPk:count 694
 scalar MultiCell.ue12.udp droppedPkWrongPort:count 0
 scalar MultiCell.ue12.udp droppedPkBadChecksum:count 0
-scalar MultiCell.ue12.app[0] voipReceivedThroughput:simu5g_rateavg 1204.0956597089755
+scalar MultiCell.ue12.app[0] voipReceivedThroughput:simu5g_rateavg 1318.7886092709873
 scalar MultiCell.ue12.app[0] voipPlayoutLoss:mean 0
 scalar MultiCell.ue12.app[0] voipJitter:mean nan
 scalar MultiCell.ue12.app[0] voipTaildropLoss:mean 0
 scalar MultiCell.ue12.app[0] voipMos:mean 4.409285824
-scalar MultiCell.ue12.app[0] voipFrameDelay:mean 0.004554150520321875
+scalar MultiCell.ue12.app[0] voipFrameDelay:mean 0.004595098827933718
 scalar MultiCell.ue12.app[0] voipFrameLoss:mean 0
 scalar MultiCell.ue12.app[0] voipPlayoutDelay:mean 0
-scalar MultiCell.ue12.app[1] voipGeneratedThroughput:simu5g_rateavg 1450.6283865623436
+scalar MultiCell.ue12.app[1] voipGeneratedThroughput:simu5g_rateavg 1269.075104671062
 scalar MultiCell.ue12.cellularNic.rlcMux rlcPduThroughputUl:simu5g_rateavg nan
 scalar MultiCell.ue12.cellularNic.rlcMux rlcPduThroughputDl:simu5g_rateavg nan
 scalar MultiCell.ue12.cellularNic.rlcMux rlcPduDelayUl:mean nan
@@ -927,57 +927,57 @@ scalar MultiCell.ue12.cellularNic.rlcMux rlcThroughputUl:simu5g_rateavg nan
 scalar MultiCell.ue12.cellularNic.rlcMux rlcThroughputDl:simu5g_rateavg nan
 scalar MultiCell.ue12.cellularNic.rlcMux rlcDelayUl:mean nan
 scalar MultiCell.ue12.cellularNic.rlcMux rlcDelayDl:mean nan
-scalar MultiCell.ue12.cellularNic.rlcMux sentPacketToLowerLayer:count 2360
-scalar MultiCell.ue12.cellularNic.rlcMux sentPacketToLowerLayer:sum(packetBytes) 112020
-scalar MultiCell.ue12.cellularNic.rlcMux receivedPacketFromLowerLayer:count 640
-scalar MultiCell.ue12.cellularNic.rlcMux receivedPacketFromLowerLayer:sum(packetBytes) 45440
-scalar MultiCell.ue12.cellularNic.mac harqTxAttemptsUl:mean 1.0012738853503185
+scalar MultiCell.ue12.cellularNic.rlcMux sentPacketToLowerLayer:count 1910
+scalar MultiCell.ue12.cellularNic.rlcMux sentPacketToLowerLayer:sum(packetBytes) 92492
+scalar MultiCell.ue12.cellularNic.rlcMux receivedPacketFromLowerLayer:count 694
+scalar MultiCell.ue12.cellularNic.rlcMux receivedPacketFromLowerLayer:sum(packetBytes) 49274
+scalar MultiCell.ue12.cellularNic.mac harqTxAttemptsUl:mean 1.0023866348448687
 scalar MultiCell.ue12.cellularNic.mac harqTxAttemptsDl:mean 1
 scalar MultiCell.ue12.cellularNic.mac harqErrorRate_4th_Ul:mean nan
 scalar MultiCell.ue12.cellularNic.mac harqErrorRate_4th_Dl:mean nan
-scalar MultiCell.ue12.cellularNic.mac harqErrorRate_3rd_Ul:mean nan
+scalar MultiCell.ue12.cellularNic.mac harqErrorRate_3rd_Ul:mean 0
 scalar MultiCell.ue12.cellularNic.mac harqErrorRate_3rd_Dl:mean nan
-scalar MultiCell.ue12.cellularNic.mac harqErrorRate_2nd_Ul:mean 0
+scalar MultiCell.ue12.cellularNic.mac harqErrorRate_2nd_Ul:mean 0.5
 scalar MultiCell.ue12.cellularNic.mac harqErrorRate_2nd_Dl:mean nan
-scalar MultiCell.ue12.cellularNic.mac harqErrorRate_1st_Ul:mean 0.0012738853503184713
+scalar MultiCell.ue12.cellularNic.mac harqErrorRate_1st_Ul:mean 0.0015910898965791568
 scalar MultiCell.ue12.cellularNic.mac harqErrorRate_1st_Dl:mean 0
-scalar MultiCell.ue12.cellularNic.mac harqErrorRateUl:mean 0.001272264631043257
+scalar MultiCell.ue12.cellularNic.mac harqErrorRateUl:mean 0.002380952380952381
 scalar MultiCell.ue12.cellularNic.mac harqErrorRateDl:mean 0
 scalar MultiCell.ue12.cellularNic.mac macCellPacketLossUl:mean nan
 scalar MultiCell.ue12.cellularNic.mac macCellPacketLossDl:mean nan
 scalar MultiCell.ue12.cellularNic.mac macPacketLossUl:mean 0
 scalar MultiCell.ue12.cellularNic.mac macPacketLossDl:mean 0
-scalar MultiCell.ue12.cellularNic.mac macThroughputUl:simu5g_rateavg 2777.5791108100175
-scalar MultiCell.ue12.cellularNic.mac macThroughputDl:simu5g_rateavg 2197.474578968881
-scalar MultiCell.ue12.cellularNic.mac macDelayUl:mean 0.004621656050955414
+scalar MultiCell.ue12.cellularNic.mac macThroughputUl:simu5g_rateavg 2417.756842877497
+scalar MultiCell.ue12.cellularNic.mac macThroughputDl:simu5g_rateavg 2406.789211919556
+scalar MultiCell.ue12.cellularNic.mac macDelayUl:mean 0.00401909307875895
 scalar MultiCell.ue12.cellularNic.mac macDelayDl:mean 0.004
-scalar MultiCell.ue12.cellularNic.mac sentPacketToLowerLayer:count 3002
-scalar MultiCell.ue12.cellularNic.mac sentPacketToLowerLayer:sum(packetBytes) 62288
-scalar MultiCell.ue12.cellularNic.mac sentPacketToUpperLayer:count 2211
-scalar MultiCell.ue12.cellularNic.mac sentPacketToUpperLayer:sum(packetBytes) 47011
-scalar MultiCell.ue12.cellularNic.mac receivedPacketFromLowerLayer:count 4577
-scalar MultiCell.ue12.cellularNic.mac receivedPacketFromLowerLayer:sum(packetBytes) 50729
-scalar MultiCell.ue12.cellularNic.mac receivedPacketFromUpperLayer:count 2360
-scalar MultiCell.ue12.cellularNic.mac receivedPacketFromUpperLayer:sum(packetBytes) 112020
+scalar MultiCell.ue12.cellularNic.mac sentPacketToLowerLayer:count 2607
+scalar MultiCell.ue12.cellularNic.mac sentPacketToLowerLayer:sum(packetBytes) 51573
+scalar MultiCell.ue12.cellularNic.mac sentPacketToUpperLayer:count 1952
+scalar MultiCell.ue12.cellularNic.mac sentPacketToUpperLayer:sum(packetBytes) 50532
+scalar MultiCell.ue12.cellularNic.mac receivedPacketFromLowerLayer:count 3867
+scalar MultiCell.ue12.cellularNic.mac receivedPacketFromLowerLayer:sum(packetBytes) 53835
+scalar MultiCell.ue12.cellularNic.mac receivedPacketFromUpperLayer:count 1910
+scalar MultiCell.ue12.cellularNic.mac receivedPacketFromUpperLayer:sum(packetBytes) 92492
 scalar MultiCell.ue12.cellularNic.mac macBufferOverFlowUl:mean nan
 scalar MultiCell.ue12.cellularNic.mac macBufferOverFlowDl:mean nan
 scalar MultiCell.ue12.cellularNic.phy distance:mean nan
-scalar MultiCell.ue12.cellularNic.phy averageCqiUl:mean 11.992371265098537
-scalar MultiCell.ue12.cellularNic.phy averageCqiUl:count 1573
+scalar MultiCell.ue12.cellularNic.phy averageCqiUl:mean 11.90800951625694
+scalar MultiCell.ue12.cellularNic.phy averageCqiUl:count 1261
 scalar MultiCell.ue12.cellularNic.phy averageCqiDl:mean 12
-scalar MultiCell.ue12.cellularNic.phy averageCqiDl:count 641
-scalar MultiCell.ue12.cellularNic.radio.receiver measuredSinrUl:mean 30.04847935228814
+scalar MultiCell.ue12.cellularNic.phy averageCqiDl:count 694
+scalar MultiCell.ue12.cellularNic.radio.receiver measuredSinrUl:mean 29.922084046618327
 scalar MultiCell.ue12.cellularNic.radio.receiver measuredSinrDl:mean 27.930809558136634
-scalar MultiCell.ue12.cellularNic.radio.receiver rcvdSinrUl:mean 31.578096242114267
-scalar MultiCell.ue12.cellularNic.radio.receiver rcvdSinrDl:mean 29.323487448247352
+scalar MultiCell.ue12.cellularNic.radio.receiver rcvdSinrUl:mean 31.56277419854294
+scalar MultiCell.ue12.cellularNic.radio.receiver rcvdSinrDl:mean 29.25887390620689
 scalar MultiCell.ue12.cellularNic.rlc-um-1-1.rx rlcPduThroughputUl:simu5g_rateavg nan
 scalar MultiCell.ue12.cellularNic.rlc-um-1-1.rx rlcPduThroughputDl:simu5g_rateavg 0
 scalar MultiCell.ue12.cellularNic.rlc-um-1-1.rx rlcPduDelayUl:mean nan
 scalar MultiCell.ue12.cellularNic.rlc-um-1-1.rx rlcPduDelayDl:mean 0.004
 scalar MultiCell.ue12.cellularNic.rlc-um-1-1.rx rlcThroughputUl:simu5g_rateavg nan
-scalar MultiCell.ue12.cellularNic.rlc-um-1-1.rx rlcThroughputDl:simu5g_rateavg 2077.0650129979826
+scalar MultiCell.ue12.cellularNic.rlc-um-1-1.rx rlcThroughputDl:simu5g_rateavg 2274.9103509924576
 scalar MultiCell.ue12.cellularNic.rlc-um-1-1.rx rlcDelayUl:mean nan
-scalar MultiCell.ue12.cellularNic.rlc-um-1-1.rx rlcDelayDl:mean 0.004553791720321875
+scalar MultiCell.ue12.cellularNic.rlc-um-1-1.rx rlcDelayDl:mean 0.004594740027933718
 scalar MultiCell.ue12.cellularNic packetDropInterfaceDown:count 0
 scalar MultiCell.ue12.cellularNic packetDropInterfaceDown:sum(packetBytes) 0
 scalar MultiCell.ue12.cellularNic packetDropNoCarrier:count 0
@@ -1011,22 +1011,22 @@ scalar MultiCell.ue21.ipv4.arp arpReplySent:count 0
 scalar MultiCell.ue21.ipv4.arp arpReplySent:sum(packetBytes) 0
 scalar MultiCell.ue21.ipv4.arp arpRequestSent:count 0
 scalar MultiCell.ue21.ipv4.arp arpRequestSent:sum(packetBytes) 0
-scalar MultiCell.ue21.udp packetReceived:count 625
-scalar MultiCell.ue21.udp packetReceived:sum(packetBytes) 30000
-scalar MultiCell.ue21.udp packetSent:count 515
-scalar MultiCell.ue21.udp packetSent:sum(packetBytes) 24720
-scalar MultiCell.ue21.udp passedUpPk:count 625
+scalar MultiCell.ue21.udp packetReceived:count 757
+scalar MultiCell.ue21.udp packetReceived:sum(packetBytes) 36336
+scalar MultiCell.ue21.udp packetSent:count 770
+scalar MultiCell.ue21.udp packetSent:sum(packetBytes) 36960
+scalar MultiCell.ue21.udp passedUpPk:count 757
 scalar MultiCell.ue21.udp droppedPkWrongPort:count 0
 scalar MultiCell.ue21.udp droppedPkBadChecksum:count 0
-scalar MultiCell.ue21.app[0] voipReceivedThroughput:simu5g_rateavg 1235.7172269467692
+scalar MultiCell.ue21.app[0] voipReceivedThroughput:simu5g_rateavg 1524.0791821182054
 scalar MultiCell.ue21.app[0] voipPlayoutLoss:mean 0
 scalar MultiCell.ue21.app[0] voipJitter:mean nan
 scalar MultiCell.ue21.app[0] voipTaildropLoss:mean 0
 scalar MultiCell.ue21.app[0] voipMos:mean 4.409285824
-scalar MultiCell.ue21.app[0] voipFrameDelay:mean 0.004573962799216001
+scalar MultiCell.ue21.app[0] voipFrameDelay:mean 0.004621188980217966
 scalar MultiCell.ue21.app[0] voipFrameLoss:mean 0
 scalar MultiCell.ue21.app[0] voipPlayoutDelay:mean 0
-scalar MultiCell.ue21.app[1] voipGeneratedThroughput:simu5g_rateavg 1429.983346538733
+scalar MultiCell.ue21.app[1] voipGeneratedThroughput:simu5g_rateavg 1796.6795235105017
 scalar MultiCell.ue21.cellularNic.rlcMux rlcPduThroughputUl:simu5g_rateavg nan
 scalar MultiCell.ue21.cellularNic.rlcMux rlcPduThroughputDl:simu5g_rateavg nan
 scalar MultiCell.ue21.cellularNic.rlcMux rlcPduDelayUl:mean nan
@@ -1035,11 +1035,11 @@ scalar MultiCell.ue21.cellularNic.rlcMux rlcThroughputUl:simu5g_rateavg nan
 scalar MultiCell.ue21.cellularNic.rlcMux rlcThroughputDl:simu5g_rateavg nan
 scalar MultiCell.ue21.cellularNic.rlcMux rlcDelayUl:mean nan
 scalar MultiCell.ue21.cellularNic.rlcMux rlcDelayDl:mean nan
-scalar MultiCell.ue21.cellularNic.rlcMux sentPacketToLowerLayer:count 1030
-scalar MultiCell.ue21.cellularNic.rlcMux sentPacketToLowerLayer:sum(packetBytes) 72100
-scalar MultiCell.ue21.cellularNic.rlcMux receivedPacketFromLowerLayer:count 625
-scalar MultiCell.ue21.cellularNic.rlcMux receivedPacketFromLowerLayer:sum(packetBytes) 44375
-scalar MultiCell.ue21.cellularNic.mac harqTxAttemptsUl:mean 1.0155642023346303
+scalar MultiCell.ue21.cellularNic.rlcMux sentPacketToLowerLayer:count 1540
+scalar MultiCell.ue21.cellularNic.rlcMux sentPacketToLowerLayer:sum(packetBytes) 107800
+scalar MultiCell.ue21.cellularNic.rlcMux receivedPacketFromLowerLayer:count 757
+scalar MultiCell.ue21.cellularNic.rlcMux receivedPacketFromLowerLayer:sum(packetBytes) 53747
+scalar MultiCell.ue21.cellularNic.mac harqTxAttemptsUl:mean 1.009090909090909
 scalar MultiCell.ue21.cellularNic.mac harqTxAttemptsDl:mean 1
 scalar MultiCell.ue21.cellularNic.mac harqErrorRate_4th_Ul:mean nan
 scalar MultiCell.ue21.cellularNic.mac harqErrorRate_4th_Dl:mean nan
@@ -1047,45 +1047,45 @@ scalar MultiCell.ue21.cellularNic.mac harqErrorRate_3rd_Ul:mean nan
 scalar MultiCell.ue21.cellularNic.mac harqErrorRate_3rd_Dl:mean nan
 scalar MultiCell.ue21.cellularNic.mac harqErrorRate_2nd_Ul:mean 0
 scalar MultiCell.ue21.cellularNic.mac harqErrorRate_2nd_Dl:mean nan
-scalar MultiCell.ue21.cellularNic.mac harqErrorRate_1st_Ul:mean 0.017475728155339806
+scalar MultiCell.ue21.cellularNic.mac harqErrorRate_1st_Ul:mean 0.00909090909090909
 scalar MultiCell.ue21.cellularNic.mac harqErrorRate_1st_Dl:mean 0
-scalar MultiCell.ue21.cellularNic.mac harqErrorRateUl:mean 0.017208413001912046
+scalar MultiCell.ue21.cellularNic.mac harqErrorRateUl:mean 0.009009009009009009
 scalar MultiCell.ue21.cellularNic.mac harqErrorRateDl:mean 0
 scalar MultiCell.ue21.cellularNic.mac macCellPacketLossUl:mean nan
 scalar MultiCell.ue21.cellularNic.mac macCellPacketLossDl:mean nan
 scalar MultiCell.ue21.cellularNic.mac macPacketLossUl:mean 0
 scalar MultiCell.ue21.cellularNic.mac macPacketLossDl:mean 0
-scalar MultiCell.ue21.cellularNic.mac macThroughputUl:simu5g_rateavg 2596.850836635936
-scalar MultiCell.ue21.cellularNic.mac macThroughputDl:simu5g_rateavg 2255.1839391778576
-scalar MultiCell.ue21.cellularNic.mac macDelayUl:mean 0.004622568093385214
+scalar MultiCell.ue21.cellularNic.mac macThroughputUl:simu5g_rateavg 3266.7466549023625
+scalar MultiCell.ue21.cellularNic.mac macThroughputDl:simu5g_rateavg 2781.444507365724
+scalar MultiCell.ue21.cellularNic.mac macDelayUl:mean 0.004072727272727273
 scalar MultiCell.ue21.cellularNic.mac macDelayDl:mean 0.004
-scalar MultiCell.ue21.cellularNic.mac sentPacketToLowerLayer:count 1672
-scalar MultiCell.ue21.cellularNic.mac sentPacketToLowerLayer:sum(packetBytes) 39328
-scalar MultiCell.ue21.cellularNic.mac sentPacketToUpperLayer:count 1140
-scalar MultiCell.ue21.cellularNic.mac sentPacketToUpperLayer:sum(packetBytes) 44890
-scalar MultiCell.ue21.cellularNic.mac receivedPacketFromLowerLayer:count 2195
-scalar MultiCell.ue21.cellularNic.mac receivedPacketFromLowerLayer:sum(packetBytes) 47195
-scalar MultiCell.ue21.cellularNic.mac receivedPacketFromUpperLayer:count 1030
-scalar MultiCell.ue21.cellularNic.mac receivedPacketFromUpperLayer:sum(packetBytes) 72100
+scalar MultiCell.ue21.cellularNic.mac sentPacketToLowerLayer:count 2304
+scalar MultiCell.ue21.cellularNic.mac sentPacketToLowerLayer:sum(packetBytes) 58248
+scalar MultiCell.ue21.cellularNic.mac sentPacketToUpperLayer:count 1527
+scalar MultiCell.ue21.cellularNic.mac sentPacketToUpperLayer:sum(packetBytes) 54517
+scalar MultiCell.ue21.cellularNic.mac receivedPacketFromLowerLayer:count 3081
+scalar MultiCell.ue21.cellularNic.mac receivedPacketFromLowerLayer:sum(packetBytes) 57585
+scalar MultiCell.ue21.cellularNic.mac receivedPacketFromUpperLayer:count 1540
+scalar MultiCell.ue21.cellularNic.mac receivedPacketFromUpperLayer:sum(packetBytes) 107800
 scalar MultiCell.ue21.cellularNic.mac macBufferOverFlowUl:mean nan
 scalar MultiCell.ue21.cellularNic.mac macBufferOverFlowDl:mean nan
 scalar MultiCell.ue21.cellularNic.phy distance:mean nan
-scalar MultiCell.ue21.cellularNic.phy averageCqiUl:mean 14.892925430210324
-scalar MultiCell.ue21.cellularNic.phy averageCqiUl:count 523
+scalar MultiCell.ue21.cellularNic.phy averageCqiUl:mean 14.877734877734877
+scalar MultiCell.ue21.cellularNic.phy averageCqiUl:count 777
 scalar MultiCell.ue21.cellularNic.phy averageCqiDl:mean 15
-scalar MultiCell.ue21.cellularNic.phy averageCqiDl:count 625
-scalar MultiCell.ue21.cellularNic.radio.receiver measuredSinrUl:mean 49.13597130830742
+scalar MultiCell.ue21.cellularNic.phy averageCqiDl:count 757
+scalar MultiCell.ue21.cellularNic.radio.receiver measuredSinrUl:mean 49.271101493162355
 scalar MultiCell.ue21.cellularNic.radio.receiver measuredSinrDl:mean 52.24472816905671
-scalar MultiCell.ue21.cellularNic.radio.receiver rcvdSinrUl:mean 48.222551291178604
-scalar MultiCell.ue21.cellularNic.radio.receiver rcvdSinrDl:mean 52.194329350370204
+scalar MultiCell.ue21.cellularNic.radio.receiver rcvdSinrUl:mean 48.97001155858776
+scalar MultiCell.ue21.cellularNic.radio.receiver rcvdSinrDl:mean 52.345642071106596
 scalar MultiCell.ue21.cellularNic.rlc-um-2-1.rx rlcPduThroughputUl:simu5g_rateavg nan
 scalar MultiCell.ue21.cellularNic.rlc-um-2-1.rx rlcPduThroughputDl:simu5g_rateavg 0
 scalar MultiCell.ue21.cellularNic.rlc-um-2-1.rx rlcPduDelayUl:mean nan
 scalar MultiCell.ue21.cellularNic.rlc-um-2-1.rx rlcPduDelayDl:mean 0.004
 scalar MultiCell.ue21.cellularNic.rlc-um-2-1.rx rlcThroughputUl:simu5g_rateavg nan
-scalar MultiCell.ue21.cellularNic.rlc-um-2-1.rx rlcThroughputDl:simu5g_rateavg 2131.612216483176
+scalar MultiCell.ue21.cellularNic.rlc-um-2-1.rx rlcThroughputDl:simu5g_rateavg 2629.036589153903
 scalar MultiCell.ue21.cellularNic.rlc-um-2-1.rx rlcDelayUl:mean nan
-scalar MultiCell.ue21.cellularNic.rlc-um-2-1.rx rlcDelayDl:mean 0.004573603999216001
+scalar MultiCell.ue21.cellularNic.rlc-um-2-1.rx rlcDelayDl:mean 0.004620830180217966
 scalar MultiCell.ue21.cellularNic packetDropInterfaceDown:count 0
 scalar MultiCell.ue21.cellularNic packetDropInterfaceDown:sum(packetBytes) 0
 scalar MultiCell.ue21.cellularNic packetDropNoCarrier:count 0
@@ -1119,22 +1119,22 @@ scalar MultiCell.ue22.ipv4.arp arpReplySent:count 0
 scalar MultiCell.ue22.ipv4.arp arpReplySent:sum(packetBytes) 0
 scalar MultiCell.ue22.ipv4.arp arpRequestSent:count 0
 scalar MultiCell.ue22.ipv4.arp arpRequestSent:sum(packetBytes) 0
-scalar MultiCell.ue22.udp packetReceived:count 748
-scalar MultiCell.ue22.udp packetReceived:sum(packetBytes) 35904
-scalar MultiCell.ue22.udp packetSent:count 513
-scalar MultiCell.ue22.udp packetSent:sum(packetBytes) 24624
-scalar MultiCell.ue22.udp passedUpPk:count 748
+scalar MultiCell.ue22.udp packetReceived:count 863
+scalar MultiCell.ue22.udp packetReceived:sum(packetBytes) 41424
+scalar MultiCell.ue22.udp packetSent:count 683
+scalar MultiCell.ue22.udp packetSent:sum(packetBytes) 32784
+scalar MultiCell.ue22.udp passedUpPk:count 863
 scalar MultiCell.ue22.udp droppedPkWrongPort:count 0
 scalar MultiCell.ue22.udp droppedPkBadChecksum:count 0
-scalar MultiCell.ue22.app[0] voipReceivedThroughput:simu5g_rateavg 1412.0470269782045
+scalar MultiCell.ue22.app[0] voipReceivedThroughput:simu5g_rateavg 1468.0928236752982
 scalar MultiCell.ue22.app[0] voipPlayoutLoss:mean 0
 scalar MultiCell.ue22.app[0] voipJitter:mean nan
 scalar MultiCell.ue22.app[0] voipTaildropLoss:mean 0
 scalar MultiCell.ue22.app[0] voipMos:mean 4.409285824
-scalar MultiCell.ue22.app[0] voipFrameDelay:mean 0.00445323332852139
+scalar MultiCell.ue22.app[0] voipFrameDelay:mean 0.004639286645652375
 scalar MultiCell.ue22.app[0] voipFrameLoss:mean 0
 scalar MultiCell.ue22.app[0] voipPlayoutDelay:mean 0
-scalar MultiCell.ue22.app[1] voipGeneratedThroughput:simu5g_rateavg 1029.4641717736608
+scalar MultiCell.ue22.app[1] voipGeneratedThroughput:simu5g_rateavg 1398.3976287321282
 scalar MultiCell.ue22.cellularNic.rlcMux rlcPduThroughputUl:simu5g_rateavg nan
 scalar MultiCell.ue22.cellularNic.rlcMux rlcPduThroughputDl:simu5g_rateavg nan
 scalar MultiCell.ue22.cellularNic.rlcMux rlcPduDelayUl:mean nan
@@ -1143,63 +1143,63 @@ scalar MultiCell.ue22.cellularNic.rlcMux rlcThroughputUl:simu5g_rateavg nan
 scalar MultiCell.ue22.cellularNic.rlcMux rlcThroughputDl:simu5g_rateavg nan
 scalar MultiCell.ue22.cellularNic.rlcMux rlcDelayUl:mean nan
 scalar MultiCell.ue22.cellularNic.rlcMux rlcDelayDl:mean nan
-scalar MultiCell.ue22.cellularNic.rlcMux sentPacketToLowerLayer:count 1029
-scalar MultiCell.ue22.cellularNic.rlcMux sentPacketToLowerLayer:sum(packetBytes) 71826
-scalar MultiCell.ue22.cellularNic.rlcMux receivedPacketFromLowerLayer:count 748
-scalar MultiCell.ue22.cellularNic.rlcMux receivedPacketFromLowerLayer:sum(packetBytes) 53108
-scalar MultiCell.ue22.cellularNic.mac harqTxAttemptsUl:mean 1.0019417475728156
+scalar MultiCell.ue22.cellularNic.rlcMux sentPacketToLowerLayer:count 1366
+scalar MultiCell.ue22.cellularNic.rlcMux sentPacketToLowerLayer:sum(packetBytes) 95620
+scalar MultiCell.ue22.cellularNic.rlcMux receivedPacketFromLowerLayer:count 863
+scalar MultiCell.ue22.cellularNic.rlcMux receivedPacketFromLowerLayer:sum(packetBytes) 61273
+scalar MultiCell.ue22.cellularNic.mac harqTxAttemptsUl:mean 1.0146412884333822
 scalar MultiCell.ue22.cellularNic.mac harqTxAttemptsDl:mean 1
 scalar MultiCell.ue22.cellularNic.mac harqErrorRate_4th_Ul:mean nan
 scalar MultiCell.ue22.cellularNic.mac harqErrorRate_4th_Dl:mean nan
-scalar MultiCell.ue22.cellularNic.mac harqErrorRate_3rd_Ul:mean nan
+scalar MultiCell.ue22.cellularNic.mac harqErrorRate_3rd_Ul:mean 0
 scalar MultiCell.ue22.cellularNic.mac harqErrorRate_3rd_Dl:mean nan
-scalar MultiCell.ue22.cellularNic.mac harqErrorRate_2nd_Ul:mean 0
+scalar MultiCell.ue22.cellularNic.mac harqErrorRate_2nd_Ul:mean 0.25
 scalar MultiCell.ue22.cellularNic.mac harqErrorRate_2nd_Dl:mean nan
-scalar MultiCell.ue22.cellularNic.mac harqErrorRate_1st_Ul:mean 0.003875968992248062
+scalar MultiCell.ue22.cellularNic.mac harqErrorRate_1st_Ul:mean 0.01171303074670571
 scalar MultiCell.ue22.cellularNic.mac harqErrorRate_1st_Dl:mean 0
-scalar MultiCell.ue22.cellularNic.mac harqErrorRateUl:mean 0.0038684719535783366
+scalar MultiCell.ue22.cellularNic.mac harqErrorRateUl:mean 0.01443001443001443
 scalar MultiCell.ue22.cellularNic.mac harqErrorRateDl:mean 0
 scalar MultiCell.ue22.cellularNic.mac macCellPacketLossUl:mean nan
 scalar MultiCell.ue22.cellularNic.mac macCellPacketLossDl:mean nan
 scalar MultiCell.ue22.cellularNic.mac macPacketLossUl:mean 0
 scalar MultiCell.ue22.cellularNic.mac macPacketLossDl:mean 0
-scalar MultiCell.ue22.cellularNic.mac macThroughputUl:simu5g_rateavg 1869.7867500875604
-scalar MultiCell.ue22.cellularNic.mac macThroughputDl:simu5g_rateavg 2576.9858242352243
-scalar MultiCell.ue22.cellularNic.mac macDelayUl:mean 0.004233009708737865
+scalar MultiCell.ue22.cellularNic.mac macThroughputUl:simu5g_rateavg 2541.969651751449
+scalar MultiCell.ue22.cellularNic.mac macThroughputDl:simu5g_rateavg 2679.269403207418
+scalar MultiCell.ue22.cellularNic.mac macDelayUl:mean 0.004117130307467057
 scalar MultiCell.ue22.cellularNic.mac macDelayDl:mean 0.004
-scalar MultiCell.ue22.cellularNic.mac sentPacketToLowerLayer:count 1778
-scalar MultiCell.ue22.cellularNic.mac sentPacketToLowerLayer:sum(packetBytes) 38730
-scalar MultiCell.ue22.cellularNic.mac sentPacketToUpperLayer:count 1264
-scalar MultiCell.ue22.cellularNic.mac sentPacketToUpperLayer:sum(packetBytes) 53624
-scalar MultiCell.ue22.cellularNic.mac receivedPacketFromLowerLayer:count 2295
-scalar MultiCell.ue22.cellularNic.mac receivedPacketFromLowerLayer:sum(packetBytes) 56151
-scalar MultiCell.ue22.cellularNic.mac receivedPacketFromUpperLayer:count 1029
-scalar MultiCell.ue22.cellularNic.mac receivedPacketFromUpperLayer:sum(packetBytes) 71826
+scalar MultiCell.ue22.cellularNic.mac sentPacketToLowerLayer:count 2239
+scalar MultiCell.ue22.cellularNic.mac sentPacketToLowerLayer:sum(packetBytes) 52135
+scalar MultiCell.ue22.cellularNic.mac sentPacketToUpperLayer:count 1546
+scalar MultiCell.ue22.cellularNic.mac sentPacketToUpperLayer:sum(packetBytes) 61956
+scalar MultiCell.ue22.cellularNic.mac receivedPacketFromLowerLayer:count 2932
+scalar MultiCell.ue22.cellularNic.mac receivedPacketFromLowerLayer:sum(packetBytes) 65068
+scalar MultiCell.ue22.cellularNic.mac receivedPacketFromUpperLayer:count 1366
+scalar MultiCell.ue22.cellularNic.mac receivedPacketFromUpperLayer:sum(packetBytes) 95620
 scalar MultiCell.ue22.cellularNic.mac macBufferOverFlowUl:mean nan
 scalar MultiCell.ue22.cellularNic.mac macBufferOverFlowDl:mean nan
 scalar MultiCell.ue22.cellularNic.phy distance:mean nan
-scalar MultiCell.ue22.cellularNic.phy averageCqiUl:mean 13.903288201160542
-scalar MultiCell.ue22.cellularNic.phy averageCqiUl:count 517
+scalar MultiCell.ue22.cellularNic.phy averageCqiUl:mean 13.913419913419913
+scalar MultiCell.ue22.cellularNic.phy averageCqiUl:count 693
 scalar MultiCell.ue22.cellularNic.phy averageCqiDl:mean 14
-scalar MultiCell.ue22.cellularNic.phy averageCqiDl:count 748
-scalar MultiCell.ue22.cellularNic.radio.receiver measuredSinrUl:mean 35.93549598973999
+scalar MultiCell.ue22.cellularNic.phy averageCqiDl:count 863
+scalar MultiCell.ue22.cellularNic.radio.receiver measuredSinrUl:mean 36.070626174594935
 scalar MultiCell.ue22.cellularNic.radio.receiver measuredSinrDl:mean 37.16069267835361
-scalar MultiCell.ue22.cellularNic.radio.receiver rcvdSinrUl:mean 41.3891724410955
-scalar MultiCell.ue22.cellularNic.radio.receiver rcvdSinrDl:mean 42.90169609184834
+scalar MultiCell.ue22.cellularNic.radio.receiver rcvdSinrUl:mean 41.118688641416156
+scalar MultiCell.ue22.cellularNic.radio.receiver rcvdSinrDl:mean 43.13023637046475
 scalar MultiCell.ue22.cellularNic.rlc-um-2-1.rx rlcPduThroughputUl:simu5g_rateavg nan
 scalar MultiCell.ue22.cellularNic.rlc-um-2-1.rx rlcPduThroughputDl:simu5g_rateavg 0
 scalar MultiCell.ue22.cellularNic.rlc-um-2-1.rx rlcPduDelayUl:mean nan
 scalar MultiCell.ue22.cellularNic.rlc-um-2-1.rx rlcPduDelayDl:mean 0.004
 scalar MultiCell.ue22.cellularNic.rlc-um-2-1.rx rlcThroughputUl:simu5g_rateavg nan
-scalar MultiCell.ue22.cellularNic.rlc-um-2-1.rx rlcThroughputDl:simu5g_rateavg 2435.781121537402
+scalar MultiCell.ue22.cellularNic.rlc-um-2-1.rx rlcThroughputDl:simu5g_rateavg 2532.460120839892
 scalar MultiCell.ue22.cellularNic.rlc-um-2-1.rx rlcDelayUl:mean nan
-scalar MultiCell.ue22.cellularNic.rlc-um-2-1.rx rlcDelayDl:mean 0.00445287452852139
+scalar MultiCell.ue22.cellularNic.rlc-um-2-1.rx rlcDelayDl:mean 0.0046389278456523755
 scalar MultiCell.ue22.cellularNic packetDropInterfaceDown:count 0
 scalar MultiCell.ue22.cellularNic packetDropInterfaceDown:sum(packetBytes) 0
 scalar MultiCell.ue22.cellularNic packetDropNoCarrier:count 0
 scalar MultiCell.ue22.cellularNic packetDropNoCarrier:sum(packetBytes) 0
-scalar MultiCell.server.ppp[0].queue queueingTime:histogram:count 2663
-scalar MultiCell.server.ppp[0].queue queueingTime:histogram:sumweights 2663
+scalar MultiCell.server.ppp[0].queue queueingTime:histogram:count 3016
+scalar MultiCell.server.ppp[0].queue queueingTime:histogram:sumweights 3016
 scalar MultiCell.server.ppp[0].queue queueingTime:histogram:mean 0
 scalar MultiCell.server.ppp[0].queue queueingTime:histogram:stddev 0
 scalar MultiCell.server.ppp[0].queue queueingTime:histogram:min 0
@@ -1209,8 +1209,8 @@ scalar MultiCell.server.ppp[0].queue queueingTime:histogram:rangemin -0.5
 scalar MultiCell.server.ppp[0].queue queueingTime:histogram:rangemax 0.5
 scalar MultiCell.server.ppp[0].queue queueingTime:histogram:underflows 0
 scalar MultiCell.server.ppp[0].queue queueingTime:histogram:overflows 0
-scalar MultiCell.server.ppp[0].queue outgoingPacketLengths:histogram:count 2663
-scalar MultiCell.server.ppp[0].queue outgoingPacketLengths:histogram:sumweights 2663
+scalar MultiCell.server.ppp[0].queue outgoingPacketLengths:histogram:count 3016
+scalar MultiCell.server.ppp[0].queue outgoingPacketLengths:histogram:sumweights 3016
 scalar MultiCell.server.ppp[0].queue outgoingPacketLengths:histogram:mean 544
 scalar MultiCell.server.ppp[0].queue outgoingPacketLengths:histogram:stddev 0
 scalar MultiCell.server.ppp[0].queue outgoingPacketLengths:histogram:min 544
@@ -1231,8 +1231,8 @@ scalar MultiCell.server.ppp[0].queue flowQueueingTime:histogram:rangemin 0
 scalar MultiCell.server.ppp[0].queue flowQueueingTime:histogram:rangemax 1
 scalar MultiCell.server.ppp[0].queue flowQueueingTime:histogram:underflows 0
 scalar MultiCell.server.ppp[0].queue flowQueueingTime:histogram:overflows 0
-scalar MultiCell.server.ppp[0].queue incomingPacketLengths:histogram:count 2663
-scalar MultiCell.server.ppp[0].queue incomingPacketLengths:histogram:sumweights 2663
+scalar MultiCell.server.ppp[0].queue incomingPacketLengths:histogram:count 3016
+scalar MultiCell.server.ppp[0].queue incomingPacketLengths:histogram:sumweights 3016
 scalar MultiCell.server.ppp[0].queue incomingPacketLengths:histogram:mean 544
 scalar MultiCell.server.ppp[0].queue incomingPacketLengths:histogram:stddev 0
 scalar MultiCell.server.ppp[0].queue incomingPacketLengths:histogram:min 544
@@ -1242,8 +1242,8 @@ scalar MultiCell.server.ppp[0].queue incomingPacketLengths:histogram:rangemin 54
 scalar MultiCell.server.ppp[0].queue incomingPacketLengths:histogram:rangemax 545
 scalar MultiCell.server.ppp[0].queue incomingPacketLengths:histogram:underflows 0
 scalar MultiCell.server.ppp[0].queue incomingPacketLengths:histogram:overflows 0
-scalar MultiCell.pgw.ppp[0].queue queueingTime:histogram:count 1290
-scalar MultiCell.pgw.ppp[0].queue queueingTime:histogram:sumweights 1290
+scalar MultiCell.pgw.ppp[0].queue queueingTime:histogram:count 1396
+scalar MultiCell.pgw.ppp[0].queue queueingTime:histogram:sumweights 1396
 scalar MultiCell.pgw.ppp[0].queue queueingTime:histogram:mean 0
 scalar MultiCell.pgw.ppp[0].queue queueingTime:histogram:stddev 0
 scalar MultiCell.pgw.ppp[0].queue queueingTime:histogram:min 0
@@ -1253,8 +1253,8 @@ scalar MultiCell.pgw.ppp[0].queue queueingTime:histogram:rangemin -0.5
 scalar MultiCell.pgw.ppp[0].queue queueingTime:histogram:rangemax 0.5
 scalar MultiCell.pgw.ppp[0].queue queueingTime:histogram:underflows 0
 scalar MultiCell.pgw.ppp[0].queue queueingTime:histogram:overflows 0
-scalar MultiCell.pgw.ppp[0].queue outgoingPacketLengths:histogram:count 1290
-scalar MultiCell.pgw.ppp[0].queue outgoingPacketLengths:histogram:sumweights 1290
+scalar MultiCell.pgw.ppp[0].queue outgoingPacketLengths:histogram:count 1396
+scalar MultiCell.pgw.ppp[0].queue outgoingPacketLengths:histogram:sumweights 1396
 scalar MultiCell.pgw.ppp[0].queue outgoingPacketLengths:histogram:mean 832
 scalar MultiCell.pgw.ppp[0].queue outgoingPacketLengths:histogram:stddev 0
 scalar MultiCell.pgw.ppp[0].queue outgoingPacketLengths:histogram:min 832
@@ -1275,8 +1275,8 @@ scalar MultiCell.pgw.ppp[0].queue flowQueueingTime:histogram:rangemin 0
 scalar MultiCell.pgw.ppp[0].queue flowQueueingTime:histogram:rangemax 1
 scalar MultiCell.pgw.ppp[0].queue flowQueueingTime:histogram:underflows 0
 scalar MultiCell.pgw.ppp[0].queue flowQueueingTime:histogram:overflows 0
-scalar MultiCell.pgw.ppp[0].queue incomingPacketLengths:histogram:count 1290
-scalar MultiCell.pgw.ppp[0].queue incomingPacketLengths:histogram:sumweights 1290
+scalar MultiCell.pgw.ppp[0].queue incomingPacketLengths:histogram:count 1396
+scalar MultiCell.pgw.ppp[0].queue incomingPacketLengths:histogram:sumweights 1396
 scalar MultiCell.pgw.ppp[0].queue incomingPacketLengths:histogram:mean 832
 scalar MultiCell.pgw.ppp[0].queue incomingPacketLengths:histogram:stddev 0
 scalar MultiCell.pgw.ppp[0].queue incomingPacketLengths:histogram:min 832
@@ -1286,8 +1286,8 @@ scalar MultiCell.pgw.ppp[0].queue incomingPacketLengths:histogram:rangemin 831
 scalar MultiCell.pgw.ppp[0].queue incomingPacketLengths:histogram:rangemax 833
 scalar MultiCell.pgw.ppp[0].queue incomingPacketLengths:histogram:underflows 0
 scalar MultiCell.pgw.ppp[0].queue incomingPacketLengths:histogram:overflows 0
-scalar MultiCell.pgw.ppp[1].queue queueingTime:histogram:count 1373
-scalar MultiCell.pgw.ppp[1].queue queueingTime:histogram:sumweights 1373
+scalar MultiCell.pgw.ppp[1].queue queueingTime:histogram:count 1620
+scalar MultiCell.pgw.ppp[1].queue queueingTime:histogram:sumweights 1620
 scalar MultiCell.pgw.ppp[1].queue queueingTime:histogram:mean 0
 scalar MultiCell.pgw.ppp[1].queue queueingTime:histogram:stddev 0
 scalar MultiCell.pgw.ppp[1].queue queueingTime:histogram:min 0
@@ -1297,8 +1297,8 @@ scalar MultiCell.pgw.ppp[1].queue queueingTime:histogram:rangemin -0.5
 scalar MultiCell.pgw.ppp[1].queue queueingTime:histogram:rangemax 0.5
 scalar MultiCell.pgw.ppp[1].queue queueingTime:histogram:underflows 0
 scalar MultiCell.pgw.ppp[1].queue queueingTime:histogram:overflows 0
-scalar MultiCell.pgw.ppp[1].queue outgoingPacketLengths:histogram:count 1373
-scalar MultiCell.pgw.ppp[1].queue outgoingPacketLengths:histogram:sumweights 1373
+scalar MultiCell.pgw.ppp[1].queue outgoingPacketLengths:histogram:count 1620
+scalar MultiCell.pgw.ppp[1].queue outgoingPacketLengths:histogram:sumweights 1620
 scalar MultiCell.pgw.ppp[1].queue outgoingPacketLengths:histogram:mean 832
 scalar MultiCell.pgw.ppp[1].queue outgoingPacketLengths:histogram:stddev 0
 scalar MultiCell.pgw.ppp[1].queue outgoingPacketLengths:histogram:min 832
@@ -1319,8 +1319,8 @@ scalar MultiCell.pgw.ppp[1].queue flowQueueingTime:histogram:rangemin 0
 scalar MultiCell.pgw.ppp[1].queue flowQueueingTime:histogram:rangemax 1
 scalar MultiCell.pgw.ppp[1].queue flowQueueingTime:histogram:underflows 0
 scalar MultiCell.pgw.ppp[1].queue flowQueueingTime:histogram:overflows 0
-scalar MultiCell.pgw.ppp[1].queue incomingPacketLengths:histogram:count 1373
-scalar MultiCell.pgw.ppp[1].queue incomingPacketLengths:histogram:sumweights 1373
+scalar MultiCell.pgw.ppp[1].queue incomingPacketLengths:histogram:count 1620
+scalar MultiCell.pgw.ppp[1].queue incomingPacketLengths:histogram:sumweights 1620
 scalar MultiCell.pgw.ppp[1].queue incomingPacketLengths:histogram:mean 832
 scalar MultiCell.pgw.ppp[1].queue incomingPacketLengths:histogram:stddev 0
 scalar MultiCell.pgw.ppp[1].queue incomingPacketLengths:histogram:min 832
@@ -1330,10 +1330,10 @@ scalar MultiCell.pgw.ppp[1].queue incomingPacketLengths:histogram:rangemin 831
 scalar MultiCell.pgw.ppp[1].queue incomingPacketLengths:histogram:rangemax 833
 scalar MultiCell.pgw.ppp[1].queue incomingPacketLengths:histogram:underflows 0
 scalar MultiCell.pgw.ppp[1].queue incomingPacketLengths:histogram:overflows 0
-scalar MultiCell.pgw.dnPpp.queue queueingTime:histogram:count 2472
-scalar MultiCell.pgw.dnPpp.queue queueingTime:histogram:sumweights 2472
-scalar MultiCell.pgw.dnPpp.queue queueingTime:histogram:mean 4.1456310679611645e-10
-scalar MultiCell.pgw.dnPpp.queue queueingTime:histogram:stddev 4.822587642486962e-09
+scalar MultiCell.pgw.dnPpp.queue queueingTime:histogram:count 2849
+scalar MultiCell.pgw.dnPpp.queue queueingTime:histogram:sumweights 2849
+scalar MultiCell.pgw.dnPpp.queue queueingTime:histogram:mean 1.2636012636012634e-10
+scalar MultiCell.pgw.dnPpp.queue queueingTime:histogram:stddev 2.7510538299056868e-09
 scalar MultiCell.pgw.dnPpp.queue queueingTime:histogram:min 0
 scalar MultiCell.pgw.dnPpp.queue queueingTime:histogram:max 6e-08
 scalar MultiCell.pgw.dnPpp.queue queueingTime:histogram:numbins 50
@@ -1341,8 +1341,8 @@ scalar MultiCell.pgw.dnPpp.queue queueingTime:histogram:rangemin -0.5
 scalar MultiCell.pgw.dnPpp.queue queueingTime:histogram:rangemax 0.5
 scalar MultiCell.pgw.dnPpp.queue queueingTime:histogram:underflows 0
 scalar MultiCell.pgw.dnPpp.queue queueingTime:histogram:overflows 0
-scalar MultiCell.pgw.dnPpp.queue outgoingPacketLengths:histogram:count 2472
-scalar MultiCell.pgw.dnPpp.queue outgoingPacketLengths:histogram:sumweights 2472
+scalar MultiCell.pgw.dnPpp.queue outgoingPacketLengths:histogram:count 2849
+scalar MultiCell.pgw.dnPpp.queue outgoingPacketLengths:histogram:sumweights 2849
 scalar MultiCell.pgw.dnPpp.queue outgoingPacketLengths:histogram:mean 544
 scalar MultiCell.pgw.dnPpp.queue outgoingPacketLengths:histogram:stddev 0
 scalar MultiCell.pgw.dnPpp.queue outgoingPacketLengths:histogram:min 544
@@ -1363,8 +1363,8 @@ scalar MultiCell.pgw.dnPpp.queue flowQueueingTime:histogram:rangemin 0
 scalar MultiCell.pgw.dnPpp.queue flowQueueingTime:histogram:rangemax 1
 scalar MultiCell.pgw.dnPpp.queue flowQueueingTime:histogram:underflows 0
 scalar MultiCell.pgw.dnPpp.queue flowQueueingTime:histogram:overflows 0
-scalar MultiCell.pgw.dnPpp.queue incomingPacketLengths:histogram:count 2472
-scalar MultiCell.pgw.dnPpp.queue incomingPacketLengths:histogram:sumweights 2472
+scalar MultiCell.pgw.dnPpp.queue incomingPacketLengths:histogram:count 2849
+scalar MultiCell.pgw.dnPpp.queue incomingPacketLengths:histogram:sumweights 2849
 scalar MultiCell.pgw.dnPpp.queue incomingPacketLengths:histogram:mean 544
 scalar MultiCell.pgw.dnPpp.queue incomingPacketLengths:histogram:stddev 0
 scalar MultiCell.pgw.dnPpp.queue incomingPacketLengths:histogram:min 544
@@ -1374,8 +1374,8 @@ scalar MultiCell.pgw.dnPpp.queue incomingPacketLengths:histogram:rangemin 543
 scalar MultiCell.pgw.dnPpp.queue incomingPacketLengths:histogram:rangemax 545
 scalar MultiCell.pgw.dnPpp.queue incomingPacketLengths:histogram:underflows 0
 scalar MultiCell.pgw.dnPpp.queue incomingPacketLengths:histogram:overflows 0
-scalar MultiCell.router.ppp[0].queue queueingTime:histogram:count 2472
-scalar MultiCell.router.ppp[0].queue queueingTime:histogram:sumweights 2472
+scalar MultiCell.router.ppp[0].queue queueingTime:histogram:count 2849
+scalar MultiCell.router.ppp[0].queue queueingTime:histogram:sumweights 2849
 scalar MultiCell.router.ppp[0].queue queueingTime:histogram:mean 0
 scalar MultiCell.router.ppp[0].queue queueingTime:histogram:stddev 0
 scalar MultiCell.router.ppp[0].queue queueingTime:histogram:min 0
@@ -1385,8 +1385,8 @@ scalar MultiCell.router.ppp[0].queue queueingTime:histogram:rangemin -0.5
 scalar MultiCell.router.ppp[0].queue queueingTime:histogram:rangemax 0.5
 scalar MultiCell.router.ppp[0].queue queueingTime:histogram:underflows 0
 scalar MultiCell.router.ppp[0].queue queueingTime:histogram:overflows 0
-scalar MultiCell.router.ppp[0].queue outgoingPacketLengths:histogram:count 2472
-scalar MultiCell.router.ppp[0].queue outgoingPacketLengths:histogram:sumweights 2472
+scalar MultiCell.router.ppp[0].queue outgoingPacketLengths:histogram:count 2849
+scalar MultiCell.router.ppp[0].queue outgoingPacketLengths:histogram:sumweights 2849
 scalar MultiCell.router.ppp[0].queue outgoingPacketLengths:histogram:mean 544
 scalar MultiCell.router.ppp[0].queue outgoingPacketLengths:histogram:stddev 0
 scalar MultiCell.router.ppp[0].queue outgoingPacketLengths:histogram:min 544
@@ -1407,8 +1407,8 @@ scalar MultiCell.router.ppp[0].queue flowQueueingTime:histogram:rangemin 0
 scalar MultiCell.router.ppp[0].queue flowQueueingTime:histogram:rangemax 1
 scalar MultiCell.router.ppp[0].queue flowQueueingTime:histogram:underflows 0
 scalar MultiCell.router.ppp[0].queue flowQueueingTime:histogram:overflows 0
-scalar MultiCell.router.ppp[0].queue incomingPacketLengths:histogram:count 2472
-scalar MultiCell.router.ppp[0].queue incomingPacketLengths:histogram:sumweights 2472
+scalar MultiCell.router.ppp[0].queue incomingPacketLengths:histogram:count 2849
+scalar MultiCell.router.ppp[0].queue incomingPacketLengths:histogram:sumweights 2849
 scalar MultiCell.router.ppp[0].queue incomingPacketLengths:histogram:mean 544
 scalar MultiCell.router.ppp[0].queue incomingPacketLengths:histogram:stddev 0
 scalar MultiCell.router.ppp[0].queue incomingPacketLengths:histogram:min 544
@@ -1418,8 +1418,8 @@ scalar MultiCell.router.ppp[0].queue incomingPacketLengths:histogram:rangemin 54
 scalar MultiCell.router.ppp[0].queue incomingPacketLengths:histogram:rangemax 545
 scalar MultiCell.router.ppp[0].queue incomingPacketLengths:histogram:underflows 0
 scalar MultiCell.router.ppp[0].queue incomingPacketLengths:histogram:overflows 0
-scalar MultiCell.router.ppp[1].queue queueingTime:histogram:count 2663
-scalar MultiCell.router.ppp[1].queue queueingTime:histogram:sumweights 2663
+scalar MultiCell.router.ppp[1].queue queueingTime:histogram:count 3016
+scalar MultiCell.router.ppp[1].queue queueingTime:histogram:sumweights 3016
 scalar MultiCell.router.ppp[1].queue queueingTime:histogram:mean 0
 scalar MultiCell.router.ppp[1].queue queueingTime:histogram:stddev 0
 scalar MultiCell.router.ppp[1].queue queueingTime:histogram:min 0
@@ -1429,8 +1429,8 @@ scalar MultiCell.router.ppp[1].queue queueingTime:histogram:rangemin -0.5
 scalar MultiCell.router.ppp[1].queue queueingTime:histogram:rangemax 0.5
 scalar MultiCell.router.ppp[1].queue queueingTime:histogram:underflows 0
 scalar MultiCell.router.ppp[1].queue queueingTime:histogram:overflows 0
-scalar MultiCell.router.ppp[1].queue outgoingPacketLengths:histogram:count 2663
-scalar MultiCell.router.ppp[1].queue outgoingPacketLengths:histogram:sumweights 2663
+scalar MultiCell.router.ppp[1].queue outgoingPacketLengths:histogram:count 3016
+scalar MultiCell.router.ppp[1].queue outgoingPacketLengths:histogram:sumweights 3016
 scalar MultiCell.router.ppp[1].queue outgoingPacketLengths:histogram:mean 544
 scalar MultiCell.router.ppp[1].queue outgoingPacketLengths:histogram:stddev 0
 scalar MultiCell.router.ppp[1].queue outgoingPacketLengths:histogram:min 544
@@ -1451,8 +1451,8 @@ scalar MultiCell.router.ppp[1].queue flowQueueingTime:histogram:rangemin 0
 scalar MultiCell.router.ppp[1].queue flowQueueingTime:histogram:rangemax 1
 scalar MultiCell.router.ppp[1].queue flowQueueingTime:histogram:underflows 0
 scalar MultiCell.router.ppp[1].queue flowQueueingTime:histogram:overflows 0
-scalar MultiCell.router.ppp[1].queue incomingPacketLengths:histogram:count 2663
-scalar MultiCell.router.ppp[1].queue incomingPacketLengths:histogram:sumweights 2663
+scalar MultiCell.router.ppp[1].queue incomingPacketLengths:histogram:count 3016
+scalar MultiCell.router.ppp[1].queue incomingPacketLengths:histogram:sumweights 3016
 scalar MultiCell.router.ppp[1].queue incomingPacketLengths:histogram:mean 544
 scalar MultiCell.router.ppp[1].queue incomingPacketLengths:histogram:stddev 0
 scalar MultiCell.router.ppp[1].queue incomingPacketLengths:histogram:min 544
@@ -1462,19 +1462,19 @@ scalar MultiCell.router.ppp[1].queue incomingPacketLengths:histogram:rangemin 54
 scalar MultiCell.router.ppp[1].queue incomingPacketLengths:histogram:rangemax 545
 scalar MultiCell.router.ppp[1].queue incomingPacketLengths:histogram:underflows 0
 scalar MultiCell.router.ppp[1].queue incomingPacketLengths:histogram:overflows 0
-scalar MultiCell.eNodeB1.pppIf.queue queueingTime:histogram:count 1446
-scalar MultiCell.eNodeB1.pppIf.queue queueingTime:histogram:sumweights 1446
-scalar MultiCell.eNodeB1.pppIf.queue queueingTime:histogram:mean 1.3264730290456432e-08
-scalar MultiCell.eNodeB1.pppIf.queue queueingTime:histogram:stddev 4.4306765956363615e-08
+scalar MultiCell.eNodeB1.pppIf.queue queueingTime:histogram:count 1396
+scalar MultiCell.eNodeB1.pppIf.queue queueingTime:histogram:sumweights 1396
+scalar MultiCell.eNodeB1.pppIf.queue queueingTime:histogram:mean 0
+scalar MultiCell.eNodeB1.pppIf.queue queueingTime:histogram:stddev 0
 scalar MultiCell.eNodeB1.pppIf.queue queueingTime:histogram:min 0
-scalar MultiCell.eNodeB1.pppIf.queue queueingTime:histogram:max 7.104e-07
+scalar MultiCell.eNodeB1.pppIf.queue queueingTime:histogram:max 0
 scalar MultiCell.eNodeB1.pppIf.queue queueingTime:histogram:numbins 50
 scalar MultiCell.eNodeB1.pppIf.queue queueingTime:histogram:rangemin -0.5
 scalar MultiCell.eNodeB1.pppIf.queue queueingTime:histogram:rangemax 0.5
 scalar MultiCell.eNodeB1.pppIf.queue queueingTime:histogram:underflows 0
 scalar MultiCell.eNodeB1.pppIf.queue queueingTime:histogram:overflows 0
-scalar MultiCell.eNodeB1.pppIf.queue outgoingPacketLengths:histogram:count 1446
-scalar MultiCell.eNodeB1.pppIf.queue outgoingPacketLengths:histogram:sumweights 1446
+scalar MultiCell.eNodeB1.pppIf.queue outgoingPacketLengths:histogram:count 1396
+scalar MultiCell.eNodeB1.pppIf.queue outgoingPacketLengths:histogram:sumweights 1396
 scalar MultiCell.eNodeB1.pppIf.queue outgoingPacketLengths:histogram:mean 832
 scalar MultiCell.eNodeB1.pppIf.queue outgoingPacketLengths:histogram:stddev 0
 scalar MultiCell.eNodeB1.pppIf.queue outgoingPacketLengths:histogram:min 832
@@ -1495,8 +1495,8 @@ scalar MultiCell.eNodeB1.pppIf.queue flowQueueingTime:histogram:rangemin 0
 scalar MultiCell.eNodeB1.pppIf.queue flowQueueingTime:histogram:rangemax 1
 scalar MultiCell.eNodeB1.pppIf.queue flowQueueingTime:histogram:underflows 0
 scalar MultiCell.eNodeB1.pppIf.queue flowQueueingTime:histogram:overflows 0
-scalar MultiCell.eNodeB1.pppIf.queue incomingPacketLengths:histogram:count 1446
-scalar MultiCell.eNodeB1.pppIf.queue incomingPacketLengths:histogram:sumweights 1446
+scalar MultiCell.eNodeB1.pppIf.queue incomingPacketLengths:histogram:count 1396
+scalar MultiCell.eNodeB1.pppIf.queue incomingPacketLengths:histogram:sumweights 1396
 scalar MultiCell.eNodeB1.pppIf.queue incomingPacketLengths:histogram:mean 832
 scalar MultiCell.eNodeB1.pppIf.queue incomingPacketLengths:histogram:stddev 0
 scalar MultiCell.eNodeB1.pppIf.queue incomingPacketLengths:histogram:min 832
@@ -1594,19 +1594,19 @@ scalar MultiCell.eNodeB1.pppMEHostIf.queue incomingPacketLengths:histogram:range
 scalar MultiCell.eNodeB1.pppMEHostIf.queue incomingPacketLengths:histogram:rangemax 1
 scalar MultiCell.eNodeB1.pppMEHostIf.queue incomingPacketLengths:histogram:underflows 0
 scalar MultiCell.eNodeB1.pppMEHostIf.queue incomingPacketLengths:histogram:overflows 0
-scalar MultiCell.eNodeB2.pppIf.queue queueingTime:histogram:count 1026
-scalar MultiCell.eNodeB2.pppIf.queue queueingTime:histogram:sumweights 1026
-scalar MultiCell.eNodeB2.pppIf.queue queueingTime:histogram:mean 1.3415204678362574e-08
-scalar MultiCell.eNodeB2.pppIf.queue queueingTime:histogram:stddev 8.951548018629211e-08
+scalar MultiCell.eNodeB2.pppIf.queue queueingTime:histogram:count 1453
+scalar MultiCell.eNodeB2.pppIf.queue queueingTime:histogram:sumweights 1453
+scalar MultiCell.eNodeB2.pppIf.queue queueingTime:histogram:mean 0
+scalar MultiCell.eNodeB2.pppIf.queue queueingTime:histogram:stddev 0
 scalar MultiCell.eNodeB2.pppIf.queue queueingTime:histogram:min 0
-scalar MultiCell.eNodeB2.pppIf.queue queueingTime:histogram:max 1.2432e-06
+scalar MultiCell.eNodeB2.pppIf.queue queueingTime:histogram:max 0
 scalar MultiCell.eNodeB2.pppIf.queue queueingTime:histogram:numbins 50
 scalar MultiCell.eNodeB2.pppIf.queue queueingTime:histogram:rangemin -0.5
 scalar MultiCell.eNodeB2.pppIf.queue queueingTime:histogram:rangemax 0.5
 scalar MultiCell.eNodeB2.pppIf.queue queueingTime:histogram:underflows 0
 scalar MultiCell.eNodeB2.pppIf.queue queueingTime:histogram:overflows 0
-scalar MultiCell.eNodeB2.pppIf.queue outgoingPacketLengths:histogram:count 1026
-scalar MultiCell.eNodeB2.pppIf.queue outgoingPacketLengths:histogram:sumweights 1026
+scalar MultiCell.eNodeB2.pppIf.queue outgoingPacketLengths:histogram:count 1453
+scalar MultiCell.eNodeB2.pppIf.queue outgoingPacketLengths:histogram:sumweights 1453
 scalar MultiCell.eNodeB2.pppIf.queue outgoingPacketLengths:histogram:mean 832
 scalar MultiCell.eNodeB2.pppIf.queue outgoingPacketLengths:histogram:stddev 0
 scalar MultiCell.eNodeB2.pppIf.queue outgoingPacketLengths:histogram:min 832
@@ -1627,8 +1627,8 @@ scalar MultiCell.eNodeB2.pppIf.queue flowQueueingTime:histogram:rangemin 0
 scalar MultiCell.eNodeB2.pppIf.queue flowQueueingTime:histogram:rangemax 1
 scalar MultiCell.eNodeB2.pppIf.queue flowQueueingTime:histogram:underflows 0
 scalar MultiCell.eNodeB2.pppIf.queue flowQueueingTime:histogram:overflows 0
-scalar MultiCell.eNodeB2.pppIf.queue incomingPacketLengths:histogram:count 1026
-scalar MultiCell.eNodeB2.pppIf.queue incomingPacketLengths:histogram:sumweights 1026
+scalar MultiCell.eNodeB2.pppIf.queue incomingPacketLengths:histogram:count 1453
+scalar MultiCell.eNodeB2.pppIf.queue incomingPacketLengths:histogram:sumweights 1453
 scalar MultiCell.eNodeB2.pppIf.queue incomingPacketLengths:histogram:mean 832
 scalar MultiCell.eNodeB2.pppIf.queue incomingPacketLengths:histogram:stddev 0
 scalar MultiCell.eNodeB2.pppIf.queue incomingPacketLengths:histogram:min 832
@@ -1727,7 +1727,7 @@ scalar MultiCell.eNodeB2.pppMEHostIf.queue incomingPacketLengths:histogram:range
 scalar MultiCell.eNodeB2.pppMEHostIf.queue incomingPacketLengths:histogram:underflows 0
 scalar MultiCell.eNodeB2.pppMEHostIf.queue incomingPacketLengths:histogram:overflows 0
 statistic MultiCell.server.ppp[0].queue queueingTime:histogram
-field count 2663
+field count 3016
 field mean 0
 field stddev 0
 field min 0
@@ -1760,7 +1760,7 @@ bin	-0.08000000000000002	0
 bin	-0.06	0
 bin	-0.03999999999999998	0
 bin	-0.020000000000000018	0
-bin	0	2663
+bin	0	3016
 bin	0.020000000000000018	0
 bin	0.040000000000000036	0
 bin	0.06000000000000005	0
@@ -1787,16 +1787,16 @@ bin	0.45999999999999996	0
 bin	0.48	0
 bin	0.5	0
 statistic MultiCell.server.ppp[0].queue outgoingPacketLengths:histogram
-field count 2663
+field count 3016
 field mean 544
 field stddev 0
 field min 544
 field max 544
-field sum 1448672
-field sqrsum 788077568
+field sum 1640704
+field sqrsum 892542976
 bin	-inf	0
 bin	543	0
-bin	544	2663
+bin	544	3016
 bin	545	0
 statistic MultiCell.server.ppp[0].queue flowQueueingTime:histogram
 field count 0
@@ -1810,19 +1810,19 @@ bin	-inf	0
 bin	0	0
 bin	1	0
 statistic MultiCell.server.ppp[0].queue incomingPacketLengths:histogram
-field count 2663
+field count 3016
 field mean 544
 field stddev 0
 field min 544
 field max 544
-field sum 1448672
-field sqrsum 788077568
+field sum 1640704
+field sqrsum 892542976
 bin	-inf	0
 bin	543	0
-bin	544	2663
+bin	544	3016
 bin	545	0
 statistic MultiCell.pgw.ppp[0].queue queueingTime:histogram
-field count 1290
+field count 1396
 field mean 0
 field stddev 0
 field min 0
@@ -1855,7 +1855,7 @@ bin	-0.08000000000000002	0
 bin	-0.06	0
 bin	-0.03999999999999998	0
 bin	-0.020000000000000018	0
-bin	0	1290
+bin	0	1396
 bin	0.020000000000000018	0
 bin	0.040000000000000036	0
 bin	0.06000000000000005	0
@@ -1882,16 +1882,16 @@ bin	0.45999999999999996	0
 bin	0.48	0
 bin	0.5	0
 statistic MultiCell.pgw.ppp[0].queue outgoingPacketLengths:histogram
-field count 1290
+field count 1396
 field mean 832
 field stddev 0
 field min 832
 field max 832
-field sum 1073280
-field sqrsum 892968960
+field sum 1161472
+field sqrsum 966344704
 bin	-inf	0
 bin	831	0
-bin	832	1290
+bin	832	1396
 bin	833	0
 statistic MultiCell.pgw.ppp[0].queue flowQueueingTime:histogram
 field count 0
@@ -1905,19 +1905,19 @@ bin	-inf	0
 bin	0	0
 bin	1	0
 statistic MultiCell.pgw.ppp[0].queue incomingPacketLengths:histogram
-field count 1290
+field count 1396
 field mean 832
 field stddev 0
 field min 832
 field max 832
-field sum 1073280
-field sqrsum 892968960
+field sum 1161472
+field sqrsum 966344704
 bin	-inf	0
 bin	831	0
-bin	832	1290
+bin	832	1396
 bin	833	0
 statistic MultiCell.pgw.ppp[1].queue queueingTime:histogram
-field count 1373
+field count 1620
 field mean 0
 field stddev 0
 field min 0
@@ -1950,7 +1950,7 @@ bin	-0.08000000000000002	0
 bin	-0.06	0
 bin	-0.03999999999999998	0
 bin	-0.020000000000000018	0
-bin	0	1373
+bin	0	1620
 bin	0.020000000000000018	0
 bin	0.040000000000000036	0
 bin	0.06000000000000005	0
@@ -1977,16 +1977,16 @@ bin	0.45999999999999996	0
 bin	0.48	0
 bin	0.5	0
 statistic MultiCell.pgw.ppp[1].queue outgoingPacketLengths:histogram
-field count 1373
+field count 1620
 field mean 832
 field stddev 0
 field min 832
 field max 832
-field sum 1142336
-field sqrsum 950423552
+field sum 1347840
+field sqrsum 1121402880
 bin	-inf	0
 bin	831	0
-bin	832	1373
+bin	832	1620
 bin	833	0
 statistic MultiCell.pgw.ppp[1].queue flowQueueingTime:histogram
 field count 0
@@ -2000,25 +2000,25 @@ bin	-inf	0
 bin	0	0
 bin	1	0
 statistic MultiCell.pgw.ppp[1].queue incomingPacketLengths:histogram
-field count 1373
+field count 1620
 field mean 832
 field stddev 0
 field min 832
 field max 832
-field sum 1142336
-field sqrsum 950423552
+field sum 1347840
+field sqrsum 1121402880
 bin	-inf	0
 bin	831	0
-bin	832	1373
+bin	832	1620
 bin	833	0
 statistic MultiCell.pgw.dnPpp.queue queueingTime:histogram
-field count 2472
-field mean 4.1456310679611645e-10
-field stddev 4.822587642486962e-09
+field count 2849
+field mean 1.2636012636012634e-10
+field stddev 2.7510538299056868e-09
 field min 0
 field max 6e-08
-field sum 1.0248e-06
-field sqrsum 5.789375999999999e-14
+field sum 3.5999999999999994e-07
+field sqrsum 2.1599999999999998e-14
 bin	-inf	0
 bin	-0.5	0
 bin	-0.48	0
@@ -2045,7 +2045,7 @@ bin	-0.08000000000000002	0
 bin	-0.06	0
 bin	-0.03999999999999998	0
 bin	-0.020000000000000018	0
-bin	0	2472
+bin	0	2849
 bin	0.020000000000000018	0
 bin	0.040000000000000036	0
 bin	0.06000000000000005	0
@@ -2072,16 +2072,16 @@ bin	0.45999999999999996	0
 bin	0.48	0
 bin	0.5	0
 statistic MultiCell.pgw.dnPpp.queue outgoingPacketLengths:histogram
-field count 2472
+field count 2849
 field mean 544
 field stddev 0
 field min 544
 field max 544
-field sum 1344768
-field sqrsum 731553792
+field sum 1549856
+field sqrsum 843121664
 bin	-inf	0
 bin	543	0
-bin	544	2472
+bin	544	2849
 bin	545	0
 statistic MultiCell.pgw.dnPpp.queue flowQueueingTime:histogram
 field count 0
@@ -2095,19 +2095,19 @@ bin	-inf	0
 bin	0	0
 bin	1	0
 statistic MultiCell.pgw.dnPpp.queue incomingPacketLengths:histogram
-field count 2472
+field count 2849
 field mean 544
 field stddev 0
 field min 544
 field max 544
-field sum 1344768
-field sqrsum 731553792
+field sum 1549856
+field sqrsum 843121664
 bin	-inf	0
 bin	543	0
-bin	544	2472
+bin	544	2849
 bin	545	0
 statistic MultiCell.router.ppp[0].queue queueingTime:histogram
-field count 2472
+field count 2849
 field mean 0
 field stddev 0
 field min 0
@@ -2140,7 +2140,7 @@ bin	-0.08000000000000002	0
 bin	-0.06	0
 bin	-0.03999999999999998	0
 bin	-0.020000000000000018	0
-bin	0	2472
+bin	0	2849
 bin	0.020000000000000018	0
 bin	0.040000000000000036	0
 bin	0.06000000000000005	0
@@ -2167,16 +2167,16 @@ bin	0.45999999999999996	0
 bin	0.48	0
 bin	0.5	0
 statistic MultiCell.router.ppp[0].queue outgoingPacketLengths:histogram
-field count 2472
+field count 2849
 field mean 544
 field stddev 0
 field min 544
 field max 544
-field sum 1344768
-field sqrsum 731553792
+field sum 1549856
+field sqrsum 843121664
 bin	-inf	0
 bin	543	0
-bin	544	2472
+bin	544	2849
 bin	545	0
 statistic MultiCell.router.ppp[0].queue flowQueueingTime:histogram
 field count 0
@@ -2190,19 +2190,19 @@ bin	-inf	0
 bin	0	0
 bin	1	0
 statistic MultiCell.router.ppp[0].queue incomingPacketLengths:histogram
-field count 2472
+field count 2849
 field mean 544
 field stddev 0
 field min 544
 field max 544
-field sum 1344768
-field sqrsum 731553792
+field sum 1549856
+field sqrsum 843121664
 bin	-inf	0
 bin	543	0
-bin	544	2472
+bin	544	2849
 bin	545	0
 statistic MultiCell.router.ppp[1].queue queueingTime:histogram
-field count 2663
+field count 3016
 field mean 0
 field stddev 0
 field min 0
@@ -2235,7 +2235,7 @@ bin	-0.08000000000000002	0
 bin	-0.06	0
 bin	-0.03999999999999998	0
 bin	-0.020000000000000018	0
-bin	0	2663
+bin	0	3016
 bin	0.020000000000000018	0
 bin	0.040000000000000036	0
 bin	0.06000000000000005	0
@@ -2262,16 +2262,16 @@ bin	0.45999999999999996	0
 bin	0.48	0
 bin	0.5	0
 statistic MultiCell.router.ppp[1].queue outgoingPacketLengths:histogram
-field count 2663
+field count 3016
 field mean 544
 field stddev 0
 field min 544
 field max 544
-field sum 1448672
-field sqrsum 788077568
+field sum 1640704
+field sqrsum 892542976
 bin	-inf	0
 bin	543	0
-bin	544	2663
+bin	544	3016
 bin	545	0
 statistic MultiCell.router.ppp[1].queue flowQueueingTime:histogram
 field count 0
@@ -2285,25 +2285,25 @@ bin	-inf	0
 bin	0	0
 bin	1	0
 statistic MultiCell.router.ppp[1].queue incomingPacketLengths:histogram
-field count 2663
+field count 3016
 field mean 544
 field stddev 0
 field min 544
 field max 544
-field sum 1448672
-field sqrsum 788077568
+field sum 1640704
+field sqrsum 892542976
 bin	-inf	0
 bin	543	0
-bin	544	2663
+bin	544	3016
 bin	545	0
 statistic MultiCell.eNodeB1.pppIf.queue queueingTime:histogram
-field count 1446
-field mean 1.3264730290456432e-08
-field stddev 4.4306765956363615e-08
+field count 1396
+field mean 0
+field stddev 0
 field min 0
-field max 7.104e-07
-field sum 1.91808e-05
-field sqrsum 3.09109248e-12
+field max 0
+field sum 0
+field sqrsum 0
 bin	-inf	0
 bin	-0.5	0
 bin	-0.48	0
@@ -2330,7 +2330,7 @@ bin	-0.08000000000000002	0
 bin	-0.06	0
 bin	-0.03999999999999998	0
 bin	-0.020000000000000018	0
-bin	0	1446
+bin	0	1396
 bin	0.020000000000000018	0
 bin	0.040000000000000036	0
 bin	0.06000000000000005	0
@@ -2357,16 +2357,16 @@ bin	0.45999999999999996	0
 bin	0.48	0
 bin	0.5	0
 statistic MultiCell.eNodeB1.pppIf.queue outgoingPacketLengths:histogram
-field count 1446
+field count 1396
 field mean 832
 field stddev 0
 field min 832
 field max 832
-field sum 1203072
-field sqrsum 1000955904
+field sum 1161472
+field sqrsum 966344704
 bin	-inf	0
 bin	831	0
-bin	832	1446
+bin	832	1396
 bin	833	0
 statistic MultiCell.eNodeB1.pppIf.queue flowQueueingTime:histogram
 field count 0
@@ -2380,16 +2380,16 @@ bin	-inf	0
 bin	0	0
 bin	1	0
 statistic MultiCell.eNodeB1.pppIf.queue incomingPacketLengths:histogram
-field count 1446
+field count 1396
 field mean 832
 field stddev 0
 field min 832
 field max 832
-field sum 1203072
-field sqrsum 1000955904
+field sum 1161472
+field sqrsum 966344704
 bin	-inf	0
 bin	831	0
-bin	832	1446
+bin	832	1396
 bin	833	0
 statistic MultiCell.eNodeB1.x2ppp[0].queue queueingTime:histogram
 field count 0
@@ -2480,13 +2480,13 @@ bin	-inf	0
 bin	0	0
 bin	1	0
 statistic MultiCell.eNodeB2.pppIf.queue queueingTime:histogram
-field count 1026
-field mean 1.3415204678362574e-08
-field stddev 8.951548018629211e-08
+field count 1453
+field mean 0
+field stddev 0
 field min 0
-field max 1.2432e-06
-field sum 1.3764e-05
-field sqrsum 8.3979936e-12
+field max 0
+field sum 0
+field sqrsum 0
 bin	-inf	0
 bin	-0.5	0
 bin	-0.48	0
@@ -2513,7 +2513,7 @@ bin	-0.08000000000000002	0
 bin	-0.06	0
 bin	-0.03999999999999998	0
 bin	-0.020000000000000018	0
-bin	0	1026
+bin	0	1453
 bin	0.020000000000000018	0
 bin	0.040000000000000036	0
 bin	0.06000000000000005	0
@@ -2540,16 +2540,16 @@ bin	0.45999999999999996	0
 bin	0.48	0
 bin	0.5	0
 statistic MultiCell.eNodeB2.pppIf.queue outgoingPacketLengths:histogram
-field count 1026
+field count 1453
 field mean 832
 field stddev 0
 field min 832
 field max 832
-field sum 853632
-field sqrsum 710221824
+field sum 1208896
+field sqrsum 1005801472
 bin	-inf	0
 bin	831	0
-bin	832	1026
+bin	832	1453
 bin	833	0
 statistic MultiCell.eNodeB2.pppIf.queue flowQueueingTime:histogram
 field count 0
@@ -2563,16 +2563,16 @@ bin	-inf	0
 bin	0	0
 bin	1	0
 statistic MultiCell.eNodeB2.pppIf.queue incomingPacketLengths:histogram
-field count 1026
+field count 1453
 field mean 832
 field stddev 0
 field min 832
 field max 832
-field sum 853632
-field sqrsum 710221824
+field sum 1208896
+field sqrsum 1005801472
 bin	-inf	0
 bin	831	0
-bin	832	1026
+bin	832	1453
 bin	833	0
 statistic MultiCell.eNodeB2.x2ppp[0].queue queueingTime:histogram
 field count 0
