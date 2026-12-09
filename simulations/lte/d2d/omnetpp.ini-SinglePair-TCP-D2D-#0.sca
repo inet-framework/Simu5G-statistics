@@ -1,8 +1,8 @@
 version 3
-run SinglePair-TCP-D2D-0-20261123-20:31:36-3285
+run SinglePair-TCP-D2D-0-20261209-19:35:35-2549857
 attr configname SinglePair-TCP-D2D
-attr datetime 20261123-20:31:36
-attr datetimef 20261123-203136
+attr datetime 20261209-19:35:35
+attr datetimef 20261209-193535
 attr experiment SinglePair-TCP-D2D
 attr inifile omnetpp.ini
 attr iterationvars ""
@@ -10,7 +10,7 @@ attr iterationvarsd ""
 attr iterationvarsf ""
 attr measurement ""
 attr network simu5g.simulations.lte.networks.SingleCell_D2D
-attr processid 3285
+attr processid 2549857
 attr repetition 0
 attr replication #0
 attr resultdir results
@@ -65,7 +65,7 @@ config seed-set 0
 config **.vector-recording true
 config **.mobility.constraintAreaMinZ 0m
 config **.mobility.constraintAreaMaxZ 0m
-config **.numBands 50
+config **.numResourceBlocks 50
 config *.configurator.config "xmldoc(\"./demo.xml\")"
 
 scalar SingleCell_D2D.server.lo[0].lo rcvdPkFromHl:count 0
@@ -332,7 +332,7 @@ scalar SingleCell_D2D.eNB.cellularNic.rlcMux receivedPacketFromLowerLayer:count 
 scalar SingleCell_D2D.eNB.cellularNic.rlcMux receivedPacketFromLowerLayer:sum(packetBytes) 0
 scalar SingleCell_D2D.eNB.cellularNic.mac macBufferOverFlowD2D:mean nan
 scalar SingleCell_D2D.eNB.cellularNic.mac macCellPacketLossD2D:mean 0
-scalar SingleCell_D2D.eNB.cellularNic.mac avgServedBlocksUl:mean 5.775
+scalar SingleCell_D2D.eNB.cellularNic.mac avgServedBlocksUl:mean 6.0404
 scalar SingleCell_D2D.eNB.cellularNic.mac avgServedBlocksDl:mean 0
 scalar SingleCell_D2D.eNB.cellularNic.mac harqTxAttemptsUl:mean nan
 scalar SingleCell_D2D.eNB.cellularNic.mac harqTxAttemptsDl:mean nan
@@ -354,12 +354,12 @@ scalar SingleCell_D2D.eNB.cellularNic.mac macThroughputUl:simu5g_rateavg nan
 scalar SingleCell_D2D.eNB.cellularNic.mac macThroughputDl:simu5g_rateavg nan
 scalar SingleCell_D2D.eNB.cellularNic.mac macDelayUl:mean nan
 scalar SingleCell_D2D.eNB.cellularNic.mac macDelayDl:mean nan
-scalar SingleCell_D2D.eNB.cellularNic.mac sentPacketToLowerLayer:count 2814
-scalar SingleCell_D2D.eNB.cellularNic.mac sentPacketToLowerLayer:sum(packetBytes) 2814
+scalar SingleCell_D2D.eNB.cellularNic.mac sentPacketToLowerLayer:count 2717
+scalar SingleCell_D2D.eNB.cellularNic.mac sentPacketToLowerLayer:sum(packetBytes) 2717
 scalar SingleCell_D2D.eNB.cellularNic.mac sentPacketToUpperLayer:count 0
 scalar SingleCell_D2D.eNB.cellularNic.mac sentPacketToUpperLayer:sum(packetBytes) 0
-scalar SingleCell_D2D.eNB.cellularNic.mac receivedPacketFromLowerLayer:count 3598
-scalar SingleCell_D2D.eNB.cellularNic.mac receivedPacketFromLowerLayer:sum(packetBytes) 4115
+scalar SingleCell_D2D.eNB.cellularNic.mac receivedPacketFromLowerLayer:count 3525
+scalar SingleCell_D2D.eNB.cellularNic.mac receivedPacketFromLowerLayer:sum(packetBytes) 4026
 scalar SingleCell_D2D.eNB.cellularNic.mac receivedPacketFromUpperLayer:count 0
 scalar SingleCell_D2D.eNB.cellularNic.mac receivedPacketFromUpperLayer:sum(packetBytes) 0
 scalar SingleCell_D2D.eNB.cellularNic.mac macBufferOverFlowUl:mean nan
@@ -516,18 +516,18 @@ scalar SingleCell_D2D.ueD2DTx[0].cellularNic.rlcMux rlcThroughputUl:simu5g_ratea
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.rlcMux rlcThroughputDl:simu5g_rateavg nan
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.rlcMux rlcDelayUl:mean nan
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.rlcMux rlcDelayDl:mean nan
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.rlcMux sentPacketToLowerLayer:count 1960
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.rlcMux sentPacketToLowerLayer:sum(packetBytes) 1899120
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.rlcMux receivedPacketFromLowerLayer:count 191
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.rlcMux receivedPacketFromLowerLayer:sum(packetBytes) 67486
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac macThroughputD2D:simu5g_rateavg 9831.512738179003
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac macDelayD2D:mean 0.005633507853403142
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.rlcMux sentPacketToLowerLayer:count 1933
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.rlcMux sentPacketToLowerLayer:sum(packetBytes) 1887554
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.rlcMux receivedPacketFromLowerLayer:count 179
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.rlcMux receivedPacketFromLowerLayer:sum(packetBytes) 66864
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac macThroughputD2D:simu5g_rateavg 9808.737862341746
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac macDelayD2D:mean 0.005296089385474861
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac macPacketLossD2D:mean 0
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRateD2D:mean 0.1703056768558952
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRateD2D:mean 0.13942307692307693
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRate_4th_D2D:mean nan
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRate_3rd_D2D:mean nan
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRate_2nd_D2D:mean 0
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRate_1st_D2D:mean 0.20526315789473684
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRate_1st_D2D:mean 0.16201117318435754
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac rcvdD2DModeSwitchNotification:count 0
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac macBufferOverFlowD2D:mean nan
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqTxAttemptsUl:mean 1
@@ -546,35 +546,35 @@ scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac macCellPacketLossUl:mean nan
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac macCellPacketLossDl:mean nan
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac macPacketLossUl:mean 0
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac macPacketLossDl:mean nan
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac macThroughputUl:simu5g_rateavg 82.19841474388095
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac macThroughputUl:simu5g_rateavg 80.71613041919836
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac macThroughputDl:simu5g_rateavg nan
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac macDelayUl:mean 0.004
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac macDelayDl:mean nan
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac sentPacketToLowerLayer:count 1576
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac sentPacketToLowerLayer:sum(packetBytes) 1815855
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac sentPacketToUpperLayer:count 500
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac sentPacketToUpperLayer:sum(packetBytes) 67795
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac receivedPacketFromLowerLayer:count 2370
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac receivedPacketFromLowerLayer:sum(packetBytes) 78822
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac receivedPacketFromUpperLayer:count 1960
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac receivedPacketFromUpperLayer:sum(packetBytes) 1899120
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac sentPacketToLowerLayer:count 1504
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac sentPacketToLowerLayer:sum(packetBytes) 1866983
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac sentPacketToUpperLayer:count 475
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac sentPacketToUpperLayer:sum(packetBytes) 67160
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac receivedPacketFromLowerLayer:count 2311
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac receivedPacketFromLowerLayer:sum(packetBytes) 75790
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac receivedPacketFromUpperLayer:count 1933
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac receivedPacketFromUpperLayer:sum(packetBytes) 1887554
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac macBufferOverFlowUl:mean nan
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac macBufferOverFlowDl:mean nan
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.phy averageCqiD2D:mean 15
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.phy distance:mean nan
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.phy averageCqiUl:mean 15
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.phy averageCqiUl:count 255
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.phy averageCqiUl:count 247
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.phy averageCqiDl:mean nan
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.phy averageCqiDl:count 0
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.radio.receiver rcvdSinrD2D:mean 50.68346072522014
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.radio.receiver rcvdSinrD2D:mean 50.78146389643995
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.radio.receiver measuredSinrUl:mean 48.08432798779031
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.radio.receiver measuredSinrDl:mean 66.08432798779032
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.radio.receiver rcvdSinrUl:mean 40.64164416814486
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.radio.receiver rcvdSinrDl:mean nan
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.rlc-um-1026-1.rx rlcPduThroughputD2D:simu5g_rateavg 0
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.rlc-um-1026-1.rx rlcPduDelayD2D:mean 0.005633507853403142
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.rlc-um-1026-1.rx rlcThroughputD2D:simu5g_rateavg 9553.948277494259
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.rlc-um-1026-1.rx rlcDelayD2D:mean 0.015421149144254279
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.rlc-um-1026-1.rx rlcPduDelayD2D:mean 0.005296089385474861
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.rlc-um-1026-1.rx rlcThroughputD2D:simu5g_rateavg 9526.903703402448
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.rlc-um-1026-1.rx rlcDelayD2D:mean 0.014894574599260172
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.rlc-um-1026-1.rx rlcPduThroughputUl:simu5g_rateavg nan
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.rlc-um-1026-1.rx rlcPduThroughputDl:simu5g_rateavg nan
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.rlc-um-1026-1.rx rlcPduDelayUl:mean nan
@@ -623,11 +623,11 @@ scalar SingleCell_D2D.ueD2DRx[0].udp packetSent:sum(packetBytes) 0
 scalar SingleCell_D2D.ueD2DRx[0].udp passedUpPk:count 0
 scalar SingleCell_D2D.ueD2DRx[0].udp droppedPkWrongPort:count 0
 scalar SingleCell_D2D.ueD2DRx[0].udp droppedPkBadChecksum:count 0
-scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 packetReceived:count 1641
-scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 packetReceived:sum(packetBytes) 879576
-scalar SingleCell_D2D.ueD2DRx[0].app[0] bytesRcvd 879576
-scalar SingleCell_D2D.ueD2DRx[0].app[0] packetReceived:count 1641
-scalar SingleCell_D2D.ueD2DRx[0].app[0] packetReceived:sum(packetBytes) 879576
+scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 packetReceived:count 1635
+scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 packetReceived:sum(packetBytes) 876360
+scalar SingleCell_D2D.ueD2DRx[0].app[0] bytesRcvd 876360
+scalar SingleCell_D2D.ueD2DRx[0].app[0] packetReceived:count 1635
+scalar SingleCell_D2D.ueD2DRx[0].app[0] packetReceived:sum(packetBytes) 876360
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rlcMux rlcPduThroughputD2D:simu5g_rateavg nan
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rlcMux rlcPduDelayD2D:mean nan
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rlcMux rlcThroughputD2D:simu5g_rateavg nan
@@ -640,18 +640,18 @@ scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rlcMux rlcThroughputUl:simu5g_ratea
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rlcMux rlcThroughputDl:simu5g_rateavg nan
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rlcMux rlcDelayUl:mean nan
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rlcMux rlcDelayDl:mean nan
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rlcMux sentPacketToLowerLayer:count 1833
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rlcMux sentPacketToLowerLayer:sum(packetBytes) 134812
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rlcMux receivedPacketFromLowerLayer:count 309
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rlcMux receivedPacketFromLowerLayer:sum(packetBytes) 947561
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac macThroughputD2D:simu5g_rateavg 136827.19211080277
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac macDelayD2D:mean 0.009877022653721684
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rlcMux sentPacketToLowerLayer:count 1816
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rlcMux sentPacketToLowerLayer:sum(packetBytes) 134298
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rlcMux receivedPacketFromLowerLayer:count 296
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rlcMux receivedPacketFromLowerLayer:sum(packetBytes) 944073
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac macThroughputD2D:simu5g_rateavg 136742.38837646198
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac macDelayD2D:mean 0.010432432432432432
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac macPacketLossD2D:mean 0
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRateD2D:mean 0.4224299065420561
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_4th_D2D:mean nan
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_3rd_D2D:mean 0
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_2nd_D2D:mean 0.16494845360824742
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_1st_D2D:mean 0.627831715210356
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRateD2D:mean 0.44569288389513106
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_4th_D2D:mean 0
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_3rd_D2D:mean 0.023809523809523808
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_2nd_D2D:mean 0.2153846153846154
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_1st_D2D:mean 0.6587837837837838
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac rcvdD2DModeSwitchNotification:count 0
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac macBufferOverFlowD2D:mean nan
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqTxAttemptsUl:mean 1
@@ -670,35 +670,35 @@ scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac macCellPacketLossUl:mean nan
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac macCellPacketLossDl:mean nan
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac macPacketLossUl:mean 0
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac macPacketLossDl:mean nan
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac macThroughputUl:simu5g_rateavg 80.50411878207748
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac macThroughputUl:simu5g_rateavg 78.26530895851295
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac macThroughputDl:simu5g_rateavg nan
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac macDelayUl:mean 0.004
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac macDelayDl:mean nan
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac sentPacketToLowerLayer:count 1885
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac sentPacketToLowerLayer:sum(packetBytes) 78599
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac sentPacketToUpperLayer:count 500
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac sentPacketToUpperLayer:sum(packetBytes) 947752
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac receivedPacketFromLowerLayer:count 1973
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac receivedPacketFromLowerLayer:sum(packetBytes) 1815997
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac receivedPacketFromUpperLayer:count 1833
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac receivedPacketFromUpperLayer:sum(packetBytes) 134812
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac sentPacketToLowerLayer:count 1838
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac sentPacketToLowerLayer:sum(packetBytes) 75926
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac sentPacketToUpperLayer:count 476
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac sentPacketToUpperLayer:sum(packetBytes) 944253
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac receivedPacketFromLowerLayer:count 1890
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac receivedPacketFromLowerLayer:sum(packetBytes) 1867122
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac receivedPacketFromUpperLayer:count 1816
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac receivedPacketFromUpperLayer:sum(packetBytes) 134298
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac macBufferOverFlowUl:mean nan
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac macBufferOverFlowDl:mean nan
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.phy averageCqiD2D:mean 15
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.phy distance:mean nan
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.phy averageCqiUl:mean 15
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.phy averageCqiUl:count 262
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.phy averageCqiUl:count 254
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.phy averageCqiDl:mean nan
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.phy averageCqiDl:count 0
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.radio.receiver rcvdSinrD2D:mean 50.69527441878908
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.radio.receiver rcvdSinrD2D:mean 50.67797953283045
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.radio.receiver measuredSinrUl:mean 51.50733600942457
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.radio.receiver measuredSinrDl:mean 69.50733600942458
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.radio.receiver rcvdSinrUl:mean 56.60341435737036
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.radio.receiver rcvdSinrUl:mean 55.65786554727472
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.radio.receiver rcvdSinrDl:mean nan
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rlc-um-1025-1.rx rlcPduThroughputD2D:simu5g_rateavg 0
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rlc-um-1025-1.rx rlcPduDelayD2D:mean 0.009877022653721684
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rlc-um-1025-1.rx rlcThroughputD2D:simu5g_rateavg 135258.62628127373
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rlc-um-1025-1.rx rlcDelayD2D:mean 0.022298422668832016
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rlc-um-1025-1.rx rlcPduDelayD2D:mean 0.010432432432432432
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rlc-um-1025-1.rx rlcThroughputD2D:simu5g_rateavg 135143.4642199562
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rlc-um-1025-1.rx rlcDelayD2D:mean 0.022994690558882713
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rlc-um-1025-1.rx rlcPduThroughputUl:simu5g_rateavg nan
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rlc-um-1025-1.rx rlcPduThroughputDl:simu5g_rateavg nan
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rlc-um-1025-1.rx rlcPduDelayUl:mean nan
@@ -1041,45 +1041,45 @@ scalar SingleCell_D2D.ueD2DTx[0].app[0] endToEndDelay:weightedHistogram:rangemin
 scalar SingleCell_D2D.ueD2DTx[0].app[0] endToEndDelay:weightedHistogram:rangemax 1
 scalar SingleCell_D2D.ueD2DTx[0].app[0] endToEndDelay:weightedHistogram:underflows 0
 scalar SingleCell_D2D.ueD2DTx[0].app[0] endToEndDelay:weightedHistogram:overflows 0
-scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 endToEndDelay:histogram:count 1641
-scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 endToEndDelay:histogram:sumweights 1641
-scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 endToEndDelay:histogram:mean 2.313594150787054
-scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 endToEndDelay:histogram:stddev 1.2750904042487723
+scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 endToEndDelay:histogram:count 1635
+scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 endToEndDelay:histogram:sumweights 1635
+scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 endToEndDelay:histogram:mean 2.3086660950591193
+scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 endToEndDelay:histogram:stddev 1.2743067985216745
 scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 endToEndDelay:histogram:min 0.014156003315999999
-scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 endToEndDelay:histogram:max 4.513156003316
+scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 endToEndDelay:histogram:max 4.517156003316
 scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 endToEndDelay:histogram:numbins 46
 scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 endToEndDelay:histogram:rangemin 0
 scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 endToEndDelay:histogram:rangemax 4.599999999999996
 scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 endToEndDelay:histogram:underflows 0
 scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 endToEndDelay:histogram:overflows 0
-scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 endToEndDelay:weightedHistogram:count 1641
-scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 endToEndDelay:weightedHistogram:sumweights 7036608
-scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 endToEndDelay:weightedHistogram:mean 2.313594150787054
-scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 endToEndDelay:weightedHistogram:stddev 1.2750904042487725
+scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 endToEndDelay:weightedHistogram:count 1635
+scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 endToEndDelay:weightedHistogram:sumweights 7010880
+scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 endToEndDelay:weightedHistogram:mean 2.3086660950591193
+scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 endToEndDelay:weightedHistogram:stddev 1.2743067985216743
 scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 endToEndDelay:weightedHistogram:min 0.014156003315999999
-scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 endToEndDelay:weightedHistogram:max 4.513156003316
+scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 endToEndDelay:weightedHistogram:max 4.517156003316
 scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 endToEndDelay:weightedHistogram:numbins 46
 scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 endToEndDelay:weightedHistogram:rangemin 0
 scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 endToEndDelay:weightedHistogram:rangemax 4.599999999999996
 scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 endToEndDelay:weightedHistogram:underflows 0
 scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 endToEndDelay:weightedHistogram:overflows 0
-scalar SingleCell_D2D.ueD2DRx[0].app[0] endToEndDelay:histogram:count 1641
-scalar SingleCell_D2D.ueD2DRx[0].app[0] endToEndDelay:histogram:sumweights 1641
-scalar SingleCell_D2D.ueD2DRx[0].app[0] endToEndDelay:histogram:mean 2.313594150787054
-scalar SingleCell_D2D.ueD2DRx[0].app[0] endToEndDelay:histogram:stddev 1.2750904042487723
+scalar SingleCell_D2D.ueD2DRx[0].app[0] endToEndDelay:histogram:count 1635
+scalar SingleCell_D2D.ueD2DRx[0].app[0] endToEndDelay:histogram:sumweights 1635
+scalar SingleCell_D2D.ueD2DRx[0].app[0] endToEndDelay:histogram:mean 2.3086660950591193
+scalar SingleCell_D2D.ueD2DRx[0].app[0] endToEndDelay:histogram:stddev 1.2743067985216745
 scalar SingleCell_D2D.ueD2DRx[0].app[0] endToEndDelay:histogram:min 0.014156003315999999
-scalar SingleCell_D2D.ueD2DRx[0].app[0] endToEndDelay:histogram:max 4.513156003316
+scalar SingleCell_D2D.ueD2DRx[0].app[0] endToEndDelay:histogram:max 4.517156003316
 scalar SingleCell_D2D.ueD2DRx[0].app[0] endToEndDelay:histogram:numbins 46
 scalar SingleCell_D2D.ueD2DRx[0].app[0] endToEndDelay:histogram:rangemin 0
 scalar SingleCell_D2D.ueD2DRx[0].app[0] endToEndDelay:histogram:rangemax 4.599999999999996
 scalar SingleCell_D2D.ueD2DRx[0].app[0] endToEndDelay:histogram:underflows 0
 scalar SingleCell_D2D.ueD2DRx[0].app[0] endToEndDelay:histogram:overflows 0
-scalar SingleCell_D2D.ueD2DRx[0].app[0] endToEndDelay:weightedHistogram:count 1641
-scalar SingleCell_D2D.ueD2DRx[0].app[0] endToEndDelay:weightedHistogram:sumweights 7036608
-scalar SingleCell_D2D.ueD2DRx[0].app[0] endToEndDelay:weightedHistogram:mean 2.313594150787054
-scalar SingleCell_D2D.ueD2DRx[0].app[0] endToEndDelay:weightedHistogram:stddev 1.2750904042487725
+scalar SingleCell_D2D.ueD2DRx[0].app[0] endToEndDelay:weightedHistogram:count 1635
+scalar SingleCell_D2D.ueD2DRx[0].app[0] endToEndDelay:weightedHistogram:sumweights 7010880
+scalar SingleCell_D2D.ueD2DRx[0].app[0] endToEndDelay:weightedHistogram:mean 2.3086660950591193
+scalar SingleCell_D2D.ueD2DRx[0].app[0] endToEndDelay:weightedHistogram:stddev 1.2743067985216743
 scalar SingleCell_D2D.ueD2DRx[0].app[0] endToEndDelay:weightedHistogram:min 0.014156003315999999
-scalar SingleCell_D2D.ueD2DRx[0].app[0] endToEndDelay:weightedHistogram:max 4.513156003316
+scalar SingleCell_D2D.ueD2DRx[0].app[0] endToEndDelay:weightedHistogram:max 4.517156003316
 scalar SingleCell_D2D.ueD2DRx[0].app[0] endToEndDelay:weightedHistogram:numbins 46
 scalar SingleCell_D2D.ueD2DRx[0].app[0] endToEndDelay:weightedHistogram:rangemin 0
 scalar SingleCell_D2D.ueD2DRx[0].app[0] endToEndDelay:weightedHistogram:rangemax 4.599999999999996
@@ -1418,13 +1418,13 @@ bin	-inf	0
 bin	0	0
 bin	1	0
 statistic SingleCell_D2D.ueD2DRx[0].app[0].thread_17 endToEndDelay:histogram
-field count 1641
-field mean 2.313594150787054
-field stddev 1.2750904042487723
+field count 1635
+field mean 2.3086660950591193
+field stddev 1.2743067985216745
 field min 0.014156003315999999
-field max 4.513156003316
-field sum 3796.608001441556
-field sqrsum 11450.21314893848
+field max 4.517156003316
+field sum 3774.66906542166
+field sqrsum 11367.834163990965
 bin	-inf	0
 bin	0	7
 bin	0.1	30
@@ -1450,39 +1450,39 @@ bin	2	28
 bin	2.1	42
 bin	2.2	42
 bin	2.3000000000000003	36
-bin	2.4000000000000004	34
-bin	2.5	36
+bin	2.4000000000000004	35
+bin	2.5	35
 bin	2.6	42
-bin	2.7	35
-bin	2.8000000000000003	35
+bin	2.7	36
+bin	2.8000000000000003	34
 bin	2.9000000000000004	42
 bin	3	28
 bin	3.1	42
 bin	3.2	42
 bin	3.3000000000000003	28
-bin	3.4000000000000004	42
-bin	3.5	42
-bin	3.5999999999999996	28
-bin	3.6999999999999993	42
-bin	3.799999999999999	28
-bin	3.8999999999999986	42
+bin	3.4000000000000004	36
+bin	3.5	34
+bin	3.5999999999999996	42
+bin	3.6999999999999993	36
+bin	3.799999999999999	42
+bin	3.8999999999999986	28
 bin	3.9999999999999982	42
-bin	4.099999999999998	36
-bin	4.1999999999999975	34
+bin	4.099999999999998	42
+bin	4.1999999999999975	28
 bin	4.299999999999997	42
 bin	4.399999999999997	28
 bin	4.4999999999999964	14
 bin	4.599999999999996	0
 statistic SingleCell_D2D.ueD2DRx[0].app[0].thread_17 endToEndDelay:weightedHistogram
-field count 1641
-field mean 2.313594150787054
-field stddev 1.2750904042487725
+field count 1635
+field mean 2.3086660950591193
+field stddev 1.2743067985216743
 field min 0.014156003315999999
-field max 4.513156003316
-field weights 7036608
-field weightedSum 16279855.110181391
-field sqrSumWeights 30172975104
-field weightedSqrSum 49098513.9826482
+field max 4.517156003316
+field weights 7010880
+field weightedSum 16185780.952528078
+field sqrSumWeights 30062653440
+field weightedSqrSum 48745272.89519326
 bin	-inf	0
 bin	0	30016
 bin	0.1	128640
@@ -1508,37 +1508,37 @@ bin	2	120064
 bin	2.1	180096
 bin	2.2	180096
 bin	2.3000000000000003	154368
-bin	2.4000000000000004	145792
-bin	2.5	154368
+bin	2.4000000000000004	150080
+bin	2.5	150080
 bin	2.6	180096
-bin	2.7	150080
-bin	2.8000000000000003	150080
+bin	2.7	154368
+bin	2.8000000000000003	145792
 bin	2.9000000000000004	180096
 bin	3	120064
 bin	3.1	180096
 bin	3.2	180096
 bin	3.3000000000000003	120064
-bin	3.4000000000000004	180096
-bin	3.5	180096
-bin	3.5999999999999996	120064
-bin	3.6999999999999993	180096
-bin	3.799999999999999	120064
-bin	3.8999999999999986	180096
+bin	3.4000000000000004	154368
+bin	3.5	145792
+bin	3.5999999999999996	180096
+bin	3.6999999999999993	154368
+bin	3.799999999999999	180096
+bin	3.8999999999999986	120064
 bin	3.9999999999999982	180096
-bin	4.099999999999998	154368
-bin	4.1999999999999975	145792
+bin	4.099999999999998	180096
+bin	4.1999999999999975	120064
 bin	4.299999999999997	180096
 bin	4.399999999999997	120064
 bin	4.4999999999999964	60032
 bin	4.599999999999996	0
 statistic SingleCell_D2D.ueD2DRx[0].app[0] endToEndDelay:histogram
-field count 1641
-field mean 2.313594150787054
-field stddev 1.2750904042487723
+field count 1635
+field mean 2.3086660950591193
+field stddev 1.2743067985216745
 field min 0.014156003315999999
-field max 4.513156003316
-field sum 3796.608001441556
-field sqrsum 11450.21314893848
+field max 4.517156003316
+field sum 3774.66906542166
+field sqrsum 11367.834163990965
 bin	-inf	0
 bin	0	7
 bin	0.1	30
@@ -1564,39 +1564,39 @@ bin	2	28
 bin	2.1	42
 bin	2.2	42
 bin	2.3000000000000003	36
-bin	2.4000000000000004	34
-bin	2.5	36
+bin	2.4000000000000004	35
+bin	2.5	35
 bin	2.6	42
-bin	2.7	35
-bin	2.8000000000000003	35
+bin	2.7	36
+bin	2.8000000000000003	34
 bin	2.9000000000000004	42
 bin	3	28
 bin	3.1	42
 bin	3.2	42
 bin	3.3000000000000003	28
-bin	3.4000000000000004	42
-bin	3.5	42
-bin	3.5999999999999996	28
-bin	3.6999999999999993	42
-bin	3.799999999999999	28
-bin	3.8999999999999986	42
+bin	3.4000000000000004	36
+bin	3.5	34
+bin	3.5999999999999996	42
+bin	3.6999999999999993	36
+bin	3.799999999999999	42
+bin	3.8999999999999986	28
 bin	3.9999999999999982	42
-bin	4.099999999999998	36
-bin	4.1999999999999975	34
+bin	4.099999999999998	42
+bin	4.1999999999999975	28
 bin	4.299999999999997	42
 bin	4.399999999999997	28
 bin	4.4999999999999964	14
 bin	4.599999999999996	0
 statistic SingleCell_D2D.ueD2DRx[0].app[0] endToEndDelay:weightedHistogram
-field count 1641
-field mean 2.313594150787054
-field stddev 1.2750904042487725
+field count 1635
+field mean 2.3086660950591193
+field stddev 1.2743067985216743
 field min 0.014156003315999999
-field max 4.513156003316
-field weights 7036608
-field weightedSum 16279855.110181391
-field sqrSumWeights 30172975104
-field weightedSqrSum 49098513.9826482
+field max 4.517156003316
+field weights 7010880
+field weightedSum 16185780.952528078
+field sqrSumWeights 30062653440
+field weightedSqrSum 48745272.89519326
 bin	-inf	0
 bin	0	30016
 bin	0.1	128640
@@ -1622,25 +1622,25 @@ bin	2	120064
 bin	2.1	180096
 bin	2.2	180096
 bin	2.3000000000000003	154368
-bin	2.4000000000000004	145792
-bin	2.5	154368
+bin	2.4000000000000004	150080
+bin	2.5	150080
 bin	2.6	180096
-bin	2.7	150080
-bin	2.8000000000000003	150080
+bin	2.7	154368
+bin	2.8000000000000003	145792
 bin	2.9000000000000004	180096
 bin	3	120064
 bin	3.1	180096
 bin	3.2	180096
 bin	3.3000000000000003	120064
-bin	3.4000000000000004	180096
-bin	3.5	180096
-bin	3.5999999999999996	120064
-bin	3.6999999999999993	180096
-bin	3.799999999999999	120064
-bin	3.8999999999999986	180096
+bin	3.4000000000000004	154368
+bin	3.5	145792
+bin	3.5999999999999996	180096
+bin	3.6999999999999993	154368
+bin	3.799999999999999	180096
+bin	3.8999999999999986	120064
 bin	3.9999999999999982	180096
-bin	4.099999999999998	154368
-bin	4.1999999999999975	145792
+bin	4.099999999999998	180096
+bin	4.1999999999999975	120064
 bin	4.299999999999997	180096
 bin	4.399999999999997	120064
 bin	4.4999999999999964	60032
@@ -3265,11 +3265,11 @@ scalar SingleCell_D2D.eNB.cellularNic.mac receivedPacketFromUpperLayer:vector(pa
 scalar SingleCell_D2D.eNB.cellularNic.mac receivedPacketFromUpperLayer:vector(packetBytes):max -inf
 scalar SingleCell_D2D.eNB.cellularNic.mac receivedPacketFromUpperLayer:vector(packetBytes):starttime nan
 scalar SingleCell_D2D.eNB.cellularNic.mac receivedPacketFromUpperLayer:vector(packetBytes):endtime nan
-scalar SingleCell_D2D.eNB.cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):count 3598
-scalar SingleCell_D2D.eNB.cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):sum 4115
-scalar SingleCell_D2D.eNB.cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):sumweights 3598
-scalar SingleCell_D2D.eNB.cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):mean 1.1436909394107837
-scalar SingleCell_D2D.eNB.cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):stddev 0.3508248290761494
+scalar SingleCell_D2D.eNB.cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):count 3525
+scalar SingleCell_D2D.eNB.cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):sum 4026
+scalar SingleCell_D2D.eNB.cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):sumweights 3525
+scalar SingleCell_D2D.eNB.cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):mean 1.142127659574468
+scalar SingleCell_D2D.eNB.cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):stddev 0.349230564389244
 scalar SingleCell_D2D.eNB.cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):min 1
 scalar SingleCell_D2D.eNB.cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):max 2
 scalar SingleCell_D2D.eNB.cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):starttime 0.002
@@ -3283,15 +3283,15 @@ scalar SingleCell_D2D.eNB.cellularNic.mac sentPacketToUpperLayer:vector(packetBy
 scalar SingleCell_D2D.eNB.cellularNic.mac sentPacketToUpperLayer:vector(packetBytes):max -inf
 scalar SingleCell_D2D.eNB.cellularNic.mac sentPacketToUpperLayer:vector(packetBytes):starttime nan
 scalar SingleCell_D2D.eNB.cellularNic.mac sentPacketToUpperLayer:vector(packetBytes):endtime nan
-scalar SingleCell_D2D.eNB.cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):count 2814
-scalar SingleCell_D2D.eNB.cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):sum 2814
-scalar SingleCell_D2D.eNB.cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):sumweights 2814
+scalar SingleCell_D2D.eNB.cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):count 2717
+scalar SingleCell_D2D.eNB.cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):sum 2717
+scalar SingleCell_D2D.eNB.cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):sumweights 2717
 scalar SingleCell_D2D.eNB.cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):mean 1
 scalar SingleCell_D2D.eNB.cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):stddev 0
 scalar SingleCell_D2D.eNB.cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):min 1
 scalar SingleCell_D2D.eNB.cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):max 1
 scalar SingleCell_D2D.eNB.cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):starttime 0.055
-scalar SingleCell_D2D.eNB.cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):endtime 4.999
+scalar SingleCell_D2D.eNB.cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):endtime 4.998
 scalar SingleCell_D2D.eNB.cellularNic.mac avgServedBlocksDl:vector:count 5000
 scalar SingleCell_D2D.eNB.cellularNic.mac avgServedBlocksDl:vector:sum 0
 scalar SingleCell_D2D.eNB.cellularNic.mac avgServedBlocksDl:vector:sumweights 5000
@@ -3302,10 +3302,10 @@ scalar SingleCell_D2D.eNB.cellularNic.mac avgServedBlocksDl:vector:max 0
 scalar SingleCell_D2D.eNB.cellularNic.mac avgServedBlocksDl:vector:starttime 0.001
 scalar SingleCell_D2D.eNB.cellularNic.mac avgServedBlocksDl:vector:endtime 5
 scalar SingleCell_D2D.eNB.cellularNic.mac avgServedBlocksUl:vector:count 5000
-scalar SingleCell_D2D.eNB.cellularNic.mac avgServedBlocksUl:vector:sum 28875
+scalar SingleCell_D2D.eNB.cellularNic.mac avgServedBlocksUl:vector:sum 30202
 scalar SingleCell_D2D.eNB.cellularNic.mac avgServedBlocksUl:vector:sumweights 5000
-scalar SingleCell_D2D.eNB.cellularNic.mac avgServedBlocksUl:vector:mean 5.775
-scalar SingleCell_D2D.eNB.cellularNic.mac avgServedBlocksUl:vector:stddev 14.4834639898689
+scalar SingleCell_D2D.eNB.cellularNic.mac avgServedBlocksUl:vector:mean 6.0404
+scalar SingleCell_D2D.eNB.cellularNic.mac avgServedBlocksUl:vector:stddev 14.83840973691939
 scalar SingleCell_D2D.eNB.cellularNic.mac avgServedBlocksUl:vector:min 0
 scalar SingleCell_D2D.eNB.cellularNic.mac avgServedBlocksUl:vector:max 49
 scalar SingleCell_D2D.eNB.cellularNic.mac avgServedBlocksUl:vector:starttime 0.001
@@ -4066,24 +4066,24 @@ scalar SingleCell_D2D.ueD2DTx[0].cellularNic.rrc.connectionControl servingCell:v
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.rrc.connectionControl servingCell:vector:max 1
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.rrc.connectionControl servingCell:vector:starttime 0
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.rrc.connectionControl servingCell:vector:endtime 0
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.rlcMux receivedPacketFromLowerLayer:vector(packetBytes):count 191
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.rlcMux receivedPacketFromLowerLayer:vector(packetBytes):sum 67486
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.rlcMux receivedPacketFromLowerLayer:vector(packetBytes):sumweights 191
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.rlcMux receivedPacketFromLowerLayer:vector(packetBytes):mean 353.32984293193715
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.rlcMux receivedPacketFromLowerLayer:vector(packetBytes):stddev 140.81544883651026
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.rlcMux receivedPacketFromLowerLayer:vector(packetBytes):count 179
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.rlcMux receivedPacketFromLowerLayer:vector(packetBytes):sum 66864
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.rlcMux receivedPacketFromLowerLayer:vector(packetBytes):sumweights 179
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.rlcMux receivedPacketFromLowerLayer:vector(packetBytes):mean 373.5418994413408
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.rlcMux receivedPacketFromLowerLayer:vector(packetBytes):stddev 154.93460809365962
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.rlcMux receivedPacketFromLowerLayer:vector(packetBytes):min 43
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.rlcMux receivedPacketFromLowerLayer:vector(packetBytes):max 576
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.rlcMux receivedPacketFromLowerLayer:vector(packetBytes):starttime 0.082
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.rlcMux receivedPacketFromLowerLayer:vector(packetBytes):endtime 5
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.rlcMux sentPacketToLowerLayer:vector(packetBytes):count 1960
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.rlcMux sentPacketToLowerLayer:vector(packetBytes):sum 1899120
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.rlcMux sentPacketToLowerLayer:vector(packetBytes):sumweights 1960
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.rlcMux sentPacketToLowerLayer:vector(packetBytes):mean 968.9387755102041
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.rlcMux sentPacketToLowerLayer:vector(packetBytes):stddev 1107.6819203536902
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.rlcMux receivedPacketFromLowerLayer:vector(packetBytes):endtime 4.979
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.rlcMux sentPacketToLowerLayer:vector(packetBytes):count 1933
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.rlcMux sentPacketToLowerLayer:vector(packetBytes):sum 1887554
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.rlcMux sentPacketToLowerLayer:vector(packetBytes):sumweights 1933
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.rlcMux sentPacketToLowerLayer:vector(packetBytes):mean 976.4893947232281
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.rlcMux sentPacketToLowerLayer:vector(packetBytes):stddev 1117.7887339491206
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.rlcMux sentPacketToLowerLayer:vector(packetBytes):min 41
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.rlcMux sentPacketToLowerLayer:vector(packetBytes):max 4359
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.rlcMux sentPacketToLowerLayer:vector(packetBytes):starttime 0.05284755842500001
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.rlcMux sentPacketToLowerLayer:vector(packetBytes):endtime 5
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.rlcMux sentPacketToLowerLayer:vector(packetBytes):endtime 4.982
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.rlcMux rlcDelayDl:vector:count 0
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.rlcMux rlcDelayDl:vector:sum 0
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.rlcMux rlcDelayDl:vector:sumweights 0
@@ -4201,24 +4201,24 @@ scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac macDelayDl:vector:min inf
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac macDelayDl:vector:max -inf
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac macDelayDl:vector:starttime nan
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac macDelayDl:vector:endtime nan
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac macDelayUl:vector:count 255
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac macDelayUl:vector:sum 1.02
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac macDelayUl:vector:sumweights 255
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac macDelayUl:vector:count 247
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac macDelayUl:vector:sum 0.988
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac macDelayUl:vector:sumweights 247
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac macDelayUl:vector:mean 0.004
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac macDelayUl:vector:stddev 0
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac macDelayUl:vector:min 0.004
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac macDelayUl:vector:max 0.004
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac macDelayUl:vector:starttime 0.061
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac macDelayUl:vector:endtime 4.976
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRateUl:vector:count 255
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac macDelayUl:vector:endtime 4.98
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRateUl:vector:count 247
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRateUl:vector:sum 0
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRateUl:vector:sumweights 255
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRateUl:vector:sumweights 247
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRateUl:vector:mean 0
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRateUl:vector:stddev 0
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRateUl:vector:min 0
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRateUl:vector:max 0
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRateUl:vector:starttime 0.062
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRateUl:vector:endtime 4.977
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRateUl:vector:endtime 4.981
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRateDl:vector:count 0
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRateDl:vector:sum 0
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRateDl:vector:sumweights 0
@@ -4237,24 +4237,24 @@ scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqTxAttemptsDl:vector:min inf
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqTxAttemptsDl:vector:max -inf
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqTxAttemptsDl:vector:starttime nan
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqTxAttemptsDl:vector:endtime nan
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqTxAttemptsUl:vector:count 255
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqTxAttemptsUl:vector:sum 255
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqTxAttemptsUl:vector:sumweights 255
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqTxAttemptsUl:vector:count 247
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqTxAttemptsUl:vector:sum 247
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqTxAttemptsUl:vector:sumweights 247
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqTxAttemptsUl:vector:mean 1
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqTxAttemptsUl:vector:stddev 0
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqTxAttemptsUl:vector:min 1
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqTxAttemptsUl:vector:max 1
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqTxAttemptsUl:vector:starttime 0.062
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqTxAttemptsUl:vector:endtime 4.977
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRate_1st_Ul:vector:count 255
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqTxAttemptsUl:vector:endtime 4.981
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRate_1st_Ul:vector:count 247
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRate_1st_Ul:vector:sum 0
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRate_1st_Ul:vector:sumweights 255
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRate_1st_Ul:vector:sumweights 247
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRate_1st_Ul:vector:mean 0
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRate_1st_Ul:vector:stddev 0
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRate_1st_Ul:vector:min 0
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRate_1st_Ul:vector:max 0
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRate_1st_Ul:vector:starttime 0.062
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRate_1st_Ul:vector:endtime 4.977
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRate_1st_Ul:vector:endtime 4.981
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRate_1st_Dl:vector:count 0
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRate_1st_Dl:vector:sum 0
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRate_1st_Dl:vector:sumweights 0
@@ -4318,60 +4318,60 @@ scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRate_4th_Dl:vector:min
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRate_4th_Dl:vector:max -inf
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRate_4th_Dl:vector:starttime nan
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRate_4th_Dl:vector:endtime nan
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac receivedPacketFromUpperLayer:vector(packetBytes):count 1960
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac receivedPacketFromUpperLayer:vector(packetBytes):sum 1899120
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac receivedPacketFromUpperLayer:vector(packetBytes):sumweights 1960
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac receivedPacketFromUpperLayer:vector(packetBytes):mean 968.9387755102041
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac receivedPacketFromUpperLayer:vector(packetBytes):stddev 1107.6819203536902
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac receivedPacketFromUpperLayer:vector(packetBytes):count 1933
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac receivedPacketFromUpperLayer:vector(packetBytes):sum 1887554
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac receivedPacketFromUpperLayer:vector(packetBytes):sumweights 1933
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac receivedPacketFromUpperLayer:vector(packetBytes):mean 976.4893947232281
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac receivedPacketFromUpperLayer:vector(packetBytes):stddev 1117.7887339491206
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac receivedPacketFromUpperLayer:vector(packetBytes):min 41
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac receivedPacketFromUpperLayer:vector(packetBytes):max 4359
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac receivedPacketFromUpperLayer:vector(packetBytes):starttime 0.05284755842500001
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac receivedPacketFromUpperLayer:vector(packetBytes):endtime 5
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):count 2370
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):sum 78822
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):sumweights 2370
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):mean 33.258227848101264
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):stddev 107.35545509044738
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac receivedPacketFromUpperLayer:vector(packetBytes):endtime 4.982
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):count 2311
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):sum 75790
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):sumweights 2311
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):mean 32.79532669839896
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):stddev 111.10356735699128
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):min 1
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):max 578
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):starttime 0.056
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):endtime 4.997
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac sentPacketToUpperLayer:vector(packetBytes):count 500
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac sentPacketToUpperLayer:vector(packetBytes):sum 67795
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac sentPacketToUpperLayer:vector(packetBytes):sumweights 500
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac sentPacketToUpperLayer:vector(packetBytes):mean 135.59
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac sentPacketToUpperLayer:vector(packetBytes):stddev 192.13133737525277
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):endtime 4.995
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac sentPacketToUpperLayer:vector(packetBytes):count 475
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac sentPacketToUpperLayer:vector(packetBytes):sum 67160
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac sentPacketToUpperLayer:vector(packetBytes):sumweights 475
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac sentPacketToUpperLayer:vector(packetBytes):mean 141.38947368421051
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac sentPacketToUpperLayer:vector(packetBytes):stddev 204.14443750873096
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac sentPacketToUpperLayer:vector(packetBytes):min 1
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac sentPacketToUpperLayer:vector(packetBytes):max 576
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac sentPacketToUpperLayer:vector(packetBytes):starttime 0.063
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac sentPacketToUpperLayer:vector(packetBytes):endtime 5
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):count 1576
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):sum 1815855
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):sumweights 1576
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):mean 1152.1922588832488
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):stddev 1788.6544096886819
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac sentPacketToUpperLayer:vector(packetBytes):endtime 4.982
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):count 1504
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):sum 1866983
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):sumweights 1504
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):mean 1241.345079787234
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):stddev 1835.231221217569
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):min 1
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):max 4361
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):starttime 0.053
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):endtime 5
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRate_1st_D2D:vector:count 190
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRate_1st_D2D:vector:sum 39
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRate_1st_D2D:vector:sumweights 190
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRate_1st_D2D:vector:mean 0.20526315789473684
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRate_1st_D2D:vector:stddev 0.4049608828330158
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):endtime 4.99
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRate_1st_D2D:vector:count 179
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRate_1st_D2D:vector:sum 29
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRate_1st_D2D:vector:sumweights 179
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRate_1st_D2D:vector:mean 0.16201117318435754
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRate_1st_D2D:vector:stddev 0.36949461367844044
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRate_1st_D2D:vector:min 0
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRate_1st_D2D:vector:max 1
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRate_1st_D2D:vector:starttime 0.083
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRate_1st_D2D:vector:endtime 4.968
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRate_2nd_D2D:vector:count 39
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRate_1st_D2D:vector:endtime 4.972
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRate_2nd_D2D:vector:count 29
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRate_2nd_D2D:vector:sum 0
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRate_2nd_D2D:vector:sumweights 39
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRate_2nd_D2D:vector:sumweights 29
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRate_2nd_D2D:vector:mean 0
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRate_2nd_D2D:vector:stddev 0
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRate_2nd_D2D:vector:min 0
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRate_2nd_D2D:vector:max 0
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRate_2nd_D2D:vector:starttime 0.664
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRate_2nd_D2D:vector:endtime 4.976
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRate_2nd_D2D:vector:endtime 4.98
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRate_3rd_D2D:vector:count 0
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRate_3rd_D2D:vector:sum 0
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRate_3rd_D2D:vector:sumweights 0
@@ -4390,24 +4390,24 @@ scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRate_4th_D2D:vector:mi
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRate_4th_D2D:vector:max -inf
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRate_4th_D2D:vector:starttime nan
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRate_4th_D2D:vector:endtime nan
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRateD2D:vector:count 229
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRateD2D:vector:sum 39
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRateD2D:vector:sumweights 229
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRateD2D:vector:mean 0.1703056768558952
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRateD2D:vector:stddev 0.3767245643436497
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRateD2D:vector:count 208
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRateD2D:vector:sum 29
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRateD2D:vector:sumweights 208
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRateD2D:vector:mean 0.13942307692307693
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRateD2D:vector:stddev 0.34722315124364755
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRateD2D:vector:min 0
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRateD2D:vector:max 1
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRateD2D:vector:starttime 0.083
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRateD2D:vector:endtime 4.976
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac macDelayD2D:vector:count 191
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac macDelayD2D:vector:sum 1.076
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac macDelayD2D:vector:sumweights 191
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac macDelayD2D:vector:mean 0.005633507853403142
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac macDelayD2D:vector:stddev 0.003233334232921196
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac harqErrorRateD2D:vector:endtime 4.98
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac macDelayD2D:vector:count 179
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac macDelayD2D:vector:sum 0.9480000000000001
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac macDelayD2D:vector:sumweights 179
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac macDelayD2D:vector:mean 0.005296089385474861
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac macDelayD2D:vector:stddev 0.002955956909427523
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac macDelayD2D:vector:min 0.004
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac macDelayD2D:vector:max 0.012
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac macDelayD2D:vector:starttime 0.082
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac macDelayD2D:vector:endtime 5
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac macDelayD2D:vector:endtime 4.979
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac rcvdD2DModeSwitchNotification:vector:count 0
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac rcvdD2DModeSwitchNotification:vector:sum 0
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.mac rcvdD2DModeSwitchNotification:vector:sumweights 0
@@ -4435,24 +4435,24 @@ scalar SingleCell_D2D.ueD2DTx[0].cellularNic.phy averageCqiDl:vector:min inf
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.phy averageCqiDl:vector:max -inf
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.phy averageCqiDl:vector:starttime nan
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.phy averageCqiDl:vector:endtime nan
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.phy averageCqiUl:vector:count 255
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.phy averageCqiUl:vector:sum 3825
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.phy averageCqiUl:vector:sumweights 255
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.phy averageCqiUl:vector:count 247
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.phy averageCqiUl:vector:sum 3705
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.phy averageCqiUl:vector:sumweights 247
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.phy averageCqiUl:vector:mean 15
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.phy averageCqiUl:vector:stddev 0
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.phy averageCqiUl:vector:min 15
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.phy averageCqiUl:vector:max 15
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.phy averageCqiUl:vector:starttime 0.057
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.phy averageCqiUl:vector:endtime 4.972
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.phy averageCqiD2D:vector:count 535
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.phy averageCqiD2D:vector:sum 8025
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.phy averageCqiD2D:vector:sumweights 535
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.phy averageCqiUl:vector:endtime 4.976
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.phy averageCqiD2D:vector:count 534
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.phy averageCqiD2D:vector:sum 8010
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.phy averageCqiD2D:vector:sumweights 534
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.phy averageCqiD2D:vector:mean 15
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.phy averageCqiD2D:vector:stddev 0
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.phy averageCqiD2D:vector:min 15
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.phy averageCqiD2D:vector:max 15
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.phy averageCqiD2D:vector:starttime 0.063
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.phy averageCqiD2D:vector:endtime 4.986
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.phy averageCqiD2D:vector:endtime 4.99
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.radio.receiver rcvdSinrDl:vector:count 0
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.radio.receiver rcvdSinrDl:vector:sum 0
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.radio.receiver rcvdSinrDl:vector:sumweights 0
@@ -4462,15 +4462,15 @@ scalar SingleCell_D2D.ueD2DTx[0].cellularNic.radio.receiver rcvdSinrDl:vector:mi
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.radio.receiver rcvdSinrDl:vector:max -inf
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.radio.receiver rcvdSinrDl:vector:starttime nan
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.radio.receiver rcvdSinrDl:vector:endtime nan
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.radio.receiver rcvdSinrUl:vector:count 255
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.radio.receiver rcvdSinrUl:vector:sum 10363.619262876939
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.radio.receiver rcvdSinrUl:vector:sumweights 255
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.radio.receiver rcvdSinrUl:vector:count 247
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.radio.receiver rcvdSinrUl:vector:sum 10038.48610953178
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.radio.receiver rcvdSinrUl:vector:sumweights 247
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.radio.receiver rcvdSinrUl:vector:mean 40.64164416814486
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.radio.receiver rcvdSinrUl:vector:stddev 0
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.radio.receiver rcvdSinrUl:vector:min 40.64164416814486
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.radio.receiver rcvdSinrUl:vector:max 40.64164416814486
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.radio.receiver rcvdSinrUl:vector:starttime 0.058
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.radio.receiver rcvdSinrUl:vector:endtime 4.973
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.radio.receiver rcvdSinrUl:vector:endtime 4.977
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.radio.receiver measuredSinrDl:vector:count 834
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.radio.receiver measuredSinrDl:vector:sum 55114.329541817126
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.radio.receiver measuredSinrDl:vector:sumweights 834
@@ -4678,24 +4678,24 @@ scalar SingleCell_D2D.ueD2DRx[0].udp droppedPkBadChecksum:vector(count):min 0
 scalar SingleCell_D2D.ueD2DRx[0].udp droppedPkBadChecksum:vector(count):max 0
 scalar SingleCell_D2D.ueD2DRx[0].udp droppedPkBadChecksum:vector(count):starttime 0
 scalar SingleCell_D2D.ueD2DRx[0].udp droppedPkBadChecksum:vector(count):endtime 0
-scalar SingleCell_D2D.ueD2DRx[0].app[0] packetReceived:vector(packetBytes):count 1641
-scalar SingleCell_D2D.ueD2DRx[0].app[0] packetReceived:vector(packetBytes):sum 879576
-scalar SingleCell_D2D.ueD2DRx[0].app[0] packetReceived:vector(packetBytes):sumweights 1641
+scalar SingleCell_D2D.ueD2DRx[0].app[0] packetReceived:vector(packetBytes):count 1635
+scalar SingleCell_D2D.ueD2DRx[0].app[0] packetReceived:vector(packetBytes):sum 876360
+scalar SingleCell_D2D.ueD2DRx[0].app[0] packetReceived:vector(packetBytes):sumweights 1635
 scalar SingleCell_D2D.ueD2DRx[0].app[0] packetReceived:vector(packetBytes):mean 536
 scalar SingleCell_D2D.ueD2DRx[0].app[0] packetReceived:vector(packetBytes):stddev 0
 scalar SingleCell_D2D.ueD2DRx[0].app[0] packetReceived:vector(packetBytes):min 536
 scalar SingleCell_D2D.ueD2DRx[0].app[0] packetReceived:vector(packetBytes):max 536
 scalar SingleCell_D2D.ueD2DRx[0].app[0] packetReceived:vector(packetBytes):starttime 0.491
-scalar SingleCell_D2D.ueD2DRx[0].app[0] packetReceived:vector(packetBytes):endtime 4.99
-scalar SingleCell_D2D.ueD2DRx[0].app[0] endToEndDelay:vector:count 1641
-scalar SingleCell_D2D.ueD2DRx[0].app[0] endToEndDelay:vector:sum 3796.608001441556
-scalar SingleCell_D2D.ueD2DRx[0].app[0] endToEndDelay:vector:sumweights 1641
-scalar SingleCell_D2D.ueD2DRx[0].app[0] endToEndDelay:vector:mean 2.313594150787054
-scalar SingleCell_D2D.ueD2DRx[0].app[0] endToEndDelay:vector:stddev 1.2750904042487723
+scalar SingleCell_D2D.ueD2DRx[0].app[0] packetReceived:vector(packetBytes):endtime 4.994
+scalar SingleCell_D2D.ueD2DRx[0].app[0] endToEndDelay:vector:count 1635
+scalar SingleCell_D2D.ueD2DRx[0].app[0] endToEndDelay:vector:sum 3774.66906542166
+scalar SingleCell_D2D.ueD2DRx[0].app[0] endToEndDelay:vector:sumweights 1635
+scalar SingleCell_D2D.ueD2DRx[0].app[0] endToEndDelay:vector:mean 2.3086660950591193
+scalar SingleCell_D2D.ueD2DRx[0].app[0] endToEndDelay:vector:stddev 1.2743067985216745
 scalar SingleCell_D2D.ueD2DRx[0].app[0] endToEndDelay:vector:min 0.014156003315999999
-scalar SingleCell_D2D.ueD2DRx[0].app[0] endToEndDelay:vector:max 4.513156003316
+scalar SingleCell_D2D.ueD2DRx[0].app[0] endToEndDelay:vector:max 4.517156003316
 scalar SingleCell_D2D.ueD2DRx[0].app[0] endToEndDelay:vector:starttime 0.491
-scalar SingleCell_D2D.ueD2DRx[0].app[0] endToEndDelay:vector:endtime 4.99
+scalar SingleCell_D2D.ueD2DRx[0].app[0] endToEndDelay:vector:endtime 4.994
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rrc.connectionControl servingCell:vector:count 1
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rrc.connectionControl servingCell:vector:sum 1
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rrc.connectionControl servingCell:vector:sumweights 1
@@ -4705,24 +4705,24 @@ scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rrc.connectionControl servingCell:v
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rrc.connectionControl servingCell:vector:max 1
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rrc.connectionControl servingCell:vector:starttime 0
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rrc.connectionControl servingCell:vector:endtime 0
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rlcMux receivedPacketFromLowerLayer:vector(packetBytes):count 309
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rlcMux receivedPacketFromLowerLayer:vector(packetBytes):sum 947561
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rlcMux receivedPacketFromLowerLayer:vector(packetBytes):sumweights 309
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rlcMux receivedPacketFromLowerLayer:vector(packetBytes):mean 3066.5404530744336
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rlcMux receivedPacketFromLowerLayer:vector(packetBytes):stddev 1600.5339883523945
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rlcMux receivedPacketFromLowerLayer:vector(packetBytes):count 296
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rlcMux receivedPacketFromLowerLayer:vector(packetBytes):sum 944073
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rlcMux receivedPacketFromLowerLayer:vector(packetBytes):sumweights 296
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rlcMux receivedPacketFromLowerLayer:vector(packetBytes):mean 3189.435810810811
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rlcMux receivedPacketFromLowerLayer:vector(packetBytes):stddev 1542.3009475504234
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rlcMux receivedPacketFromLowerLayer:vector(packetBytes):min 43
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rlcMux receivedPacketFromLowerLayer:vector(packetBytes):max 4359
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rlcMux receivedPacketFromLowerLayer:vector(packetBytes):starttime 0.067
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rlcMux receivedPacketFromLowerLayer:vector(packetBytes):endtime 4.99
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rlcMux sentPacketToLowerLayer:vector(packetBytes):count 1833
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rlcMux sentPacketToLowerLayer:vector(packetBytes):sum 134812
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rlcMux sentPacketToLowerLayer:vector(packetBytes):sumweights 1833
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rlcMux sentPacketToLowerLayer:vector(packetBytes):mean 73.54719039825423
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rlcMux sentPacketToLowerLayer:vector(packetBytes):stddev 105.67372792204523
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rlcMux receivedPacketFromLowerLayer:vector(packetBytes):endtime 4.994
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rlcMux sentPacketToLowerLayer:vector(packetBytes):count 1816
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rlcMux sentPacketToLowerLayer:vector(packetBytes):sum 134298
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rlcMux sentPacketToLowerLayer:vector(packetBytes):sumweights 1816
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rlcMux sentPacketToLowerLayer:vector(packetBytes):mean 73.95264317180617
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rlcMux sentPacketToLowerLayer:vector(packetBytes):stddev 110.5793207876014
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rlcMux sentPacketToLowerLayer:vector(packetBytes):min 41
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rlcMux sentPacketToLowerLayer:vector(packetBytes):max 576
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rlcMux sentPacketToLowerLayer:vector(packetBytes):starttime 0.067
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rlcMux sentPacketToLowerLayer:vector(packetBytes):endtime 4.996
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rlcMux sentPacketToLowerLayer:vector(packetBytes):endtime 5
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rlcMux rlcDelayDl:vector:count 0
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rlcMux rlcDelayDl:vector:sum 0
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.rlcMux rlcDelayDl:vector:sumweights 0
@@ -4840,24 +4840,24 @@ scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac macDelayDl:vector:min inf
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac macDelayDl:vector:max -inf
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac macDelayDl:vector:starttime nan
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac macDelayDl:vector:endtime nan
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac macDelayUl:vector:count 262
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac macDelayUl:vector:sum 1.048
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac macDelayUl:vector:sumweights 262
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac macDelayUl:vector:count 253
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac macDelayUl:vector:sum 1.012
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac macDelayUl:vector:sumweights 253
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac macDelayUl:vector:mean 0.004
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac macDelayUl:vector:stddev 0
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac macDelayUl:vector:min 0.004
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac macDelayUl:vector:max 0.004
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac macDelayUl:vector:starttime 0.076
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac macDelayUl:vector:endtime 4.999
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRateUl:vector:count 262
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac macDelayUl:vector:endtime 4.998
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRateUl:vector:count 253
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRateUl:vector:sum 0
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRateUl:vector:sumweights 262
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRateUl:vector:sumweights 253
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRateUl:vector:mean 0
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRateUl:vector:stddev 0
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRateUl:vector:min 0
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRateUl:vector:max 0
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRateUl:vector:starttime 0.077
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRateUl:vector:endtime 5
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRateUl:vector:endtime 4.999
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRateDl:vector:count 0
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRateDl:vector:sum 0
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRateDl:vector:sumweights 0
@@ -4876,24 +4876,24 @@ scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqTxAttemptsDl:vector:min inf
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqTxAttemptsDl:vector:max -inf
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqTxAttemptsDl:vector:starttime nan
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqTxAttemptsDl:vector:endtime nan
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqTxAttemptsUl:vector:count 262
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqTxAttemptsUl:vector:sum 262
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqTxAttemptsUl:vector:sumweights 262
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqTxAttemptsUl:vector:count 253
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqTxAttemptsUl:vector:sum 253
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqTxAttemptsUl:vector:sumweights 253
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqTxAttemptsUl:vector:mean 1
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqTxAttemptsUl:vector:stddev 0
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqTxAttemptsUl:vector:min 1
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqTxAttemptsUl:vector:max 1
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqTxAttemptsUl:vector:starttime 0.077
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqTxAttemptsUl:vector:endtime 5
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_1st_Ul:vector:count 262
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqTxAttemptsUl:vector:endtime 4.999
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_1st_Ul:vector:count 253
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_1st_Ul:vector:sum 0
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_1st_Ul:vector:sumweights 262
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_1st_Ul:vector:sumweights 253
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_1st_Ul:vector:mean 0
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_1st_Ul:vector:stddev 0
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_1st_Ul:vector:min 0
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_1st_Ul:vector:max 0
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_1st_Ul:vector:starttime 0.077
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_1st_Ul:vector:endtime 5
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_1st_Ul:vector:endtime 4.999
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_1st_Dl:vector:count 0
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_1st_Dl:vector:sum 0
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_1st_Dl:vector:sumweights 0
@@ -4957,96 +4957,96 @@ scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_4th_Dl:vector:min
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_4th_Dl:vector:max -inf
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_4th_Dl:vector:starttime nan
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_4th_Dl:vector:endtime nan
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac receivedPacketFromUpperLayer:vector(packetBytes):count 1833
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac receivedPacketFromUpperLayer:vector(packetBytes):sum 134812
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac receivedPacketFromUpperLayer:vector(packetBytes):sumweights 1833
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac receivedPacketFromUpperLayer:vector(packetBytes):mean 73.54719039825423
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac receivedPacketFromUpperLayer:vector(packetBytes):stddev 105.67372792204523
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac receivedPacketFromUpperLayer:vector(packetBytes):count 1816
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac receivedPacketFromUpperLayer:vector(packetBytes):sum 134298
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac receivedPacketFromUpperLayer:vector(packetBytes):sumweights 1816
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac receivedPacketFromUpperLayer:vector(packetBytes):mean 73.95264317180617
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac receivedPacketFromUpperLayer:vector(packetBytes):stddev 110.5793207876014
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac receivedPacketFromUpperLayer:vector(packetBytes):min 41
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac receivedPacketFromUpperLayer:vector(packetBytes):max 576
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac receivedPacketFromUpperLayer:vector(packetBytes):starttime 0.067
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac receivedPacketFromUpperLayer:vector(packetBytes):endtime 4.996
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):count 1973
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):sum 1815997
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):sumweights 1973
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):mean 920.4242270653826
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):stddev 1663.898881784657
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac receivedPacketFromUpperLayer:vector(packetBytes):endtime 5
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):count 1890
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):sum 1867122
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):sumweights 1890
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):mean 987.8952380952381
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):stddev 1711.800594215135
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):min 1
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):max 4361
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):starttime 0.064
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):endtime 5
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac sentPacketToUpperLayer:vector(packetBytes):count 500
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac sentPacketToUpperLayer:vector(packetBytes):sum 947752
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac sentPacketToUpperLayer:vector(packetBytes):sumweights 500
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac sentPacketToUpperLayer:vector(packetBytes):mean 1895.504
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac sentPacketToUpperLayer:vector(packetBytes):stddev 1950.424140190352
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):endtime 4.999
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac sentPacketToUpperLayer:vector(packetBytes):count 476
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac sentPacketToUpperLayer:vector(packetBytes):sum 944253
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac sentPacketToUpperLayer:vector(packetBytes):sumweights 476
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac sentPacketToUpperLayer:vector(packetBytes):mean 1983.7247899159663
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac sentPacketToUpperLayer:vector(packetBytes):stddev 1967.9733272408787
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac sentPacketToUpperLayer:vector(packetBytes):min 1
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac sentPacketToUpperLayer:vector(packetBytes):max 4359
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac sentPacketToUpperLayer:vector(packetBytes):starttime 0.067
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac sentPacketToUpperLayer:vector(packetBytes):endtime 4.996
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):count 1885
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):sum 78599
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):sumweights 1885
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):mean 41.69708222811671
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):stddev 118.92926414218415
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac sentPacketToUpperLayer:vector(packetBytes):endtime 5
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):count 1838
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):sum 75926
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):sumweights 1838
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):mean 41.30903155603917
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):stddev 123.43919065202724
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):min 1
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):max 578
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):starttime 0.067
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):endtime 4.997
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_1st_D2D:vector:count 309
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_1st_D2D:vector:sum 194
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_1st_D2D:vector:sumweights 309
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_1st_D2D:vector:mean 0.627831715210356
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_1st_D2D:vector:stddev 0.484167002049909
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):endtime 5
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_1st_D2D:vector:count 296
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_1st_D2D:vector:sum 195
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_1st_D2D:vector:sumweights 296
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_1st_D2D:vector:mean 0.6587837837837838
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_1st_D2D:vector:stddev 0.47492073259083717
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_1st_D2D:vector:min 0
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_1st_D2D:vector:max 1
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_1st_D2D:vector:starttime 0.068
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_1st_D2D:vector:endtime 4.9830000000000005
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_2nd_D2D:vector:count 194
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_2nd_D2D:vector:sum 32
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_2nd_D2D:vector:sumweights 194
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_2nd_D2D:vector:mean 0.16494845360824742
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_2nd_D2D:vector:stddev 0.3720942654851358
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_1st_D2D:vector:endtime 4.987
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_2nd_D2D:vector:count 195
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_2nd_D2D:vector:sum 42
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_2nd_D2D:vector:sumweights 195
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_2nd_D2D:vector:mean 0.2153846153846154
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_2nd_D2D:vector:stddev 0.4121470445848565
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_2nd_D2D:vector:min 0
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_2nd_D2D:vector:max 1
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_2nd_D2D:vector:starttime 0.53
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_2nd_D2D:vector:endtime 4.9910000000000005
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_3rd_D2D:vector:count 32
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_3rd_D2D:vector:sum 0
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_3rd_D2D:vector:sumweights 32
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_3rd_D2D:vector:mean 0
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_3rd_D2D:vector:stddev 0
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_2nd_D2D:vector:endtime 4.995
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_3rd_D2D:vector:count 42
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_3rd_D2D:vector:sum 1
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_3rd_D2D:vector:sumweights 42
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_3rd_D2D:vector:mean 0.023809523809523808
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_3rd_D2D:vector:stddev 0.1543033499620919
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_3rd_D2D:vector:min 0
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_3rd_D2D:vector:max 0
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_3rd_D2D:vector:max 1
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_3rd_D2D:vector:starttime 0.75
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_3rd_D2D:vector:endtime 4.805
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_4th_D2D:vector:count 0
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_3rd_D2D:vector:endtime 4.961
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_4th_D2D:vector:count 1
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_4th_D2D:vector:sum 0
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_4th_D2D:vector:sumweights 0
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_4th_D2D:vector:mean nan
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_4th_D2D:vector:sumweights 1
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_4th_D2D:vector:mean 0
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_4th_D2D:vector:stddev nan
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_4th_D2D:vector:min inf
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_4th_D2D:vector:max -inf
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_4th_D2D:vector:starttime nan
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_4th_D2D:vector:endtime nan
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRateD2D:vector:count 535
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRateD2D:vector:sum 226
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRateD2D:vector:sumweights 535
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRateD2D:vector:mean 0.4224299065420561
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRateD2D:vector:stddev 0.49440851265029545
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_4th_D2D:vector:min 0
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_4th_D2D:vector:max 0
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_4th_D2D:vector:starttime 4.746
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRate_4th_D2D:vector:endtime 4.746
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRateD2D:vector:count 534
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRateD2D:vector:sum 238
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRateD2D:vector:sumweights 534
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRateD2D:vector:mean 0.44569288389513106
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRateD2D:vector:stddev 0.49750803708699176
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRateD2D:vector:min 0
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRateD2D:vector:max 1
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRateD2D:vector:starttime 0.068
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRateD2D:vector:endtime 4.9910000000000005
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac macDelayD2D:vector:count 309
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac macDelayD2D:vector:sum 3.052
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac macDelayD2D:vector:sumweights 309
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac macDelayD2D:vector:mean 0.009877022653721684
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac macDelayD2D:vector:stddev 0.005121677529581261
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac harqErrorRateD2D:vector:endtime 4.995
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac macDelayD2D:vector:count 296
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac macDelayD2D:vector:sum 3.088
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac macDelayD2D:vector:sumweights 296
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac macDelayD2D:vector:mean 0.010432432432432432
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac macDelayD2D:vector:stddev 0.005404533140799066
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac macDelayD2D:vector:min 0.004
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac macDelayD2D:vector:max 0.02
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac macDelayD2D:vector:max 0.028
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac macDelayD2D:vector:starttime 0.067
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac macDelayD2D:vector:endtime 4.99
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac macDelayD2D:vector:endtime 4.994
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac rcvdD2DModeSwitchNotification:vector:count 0
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac rcvdD2DModeSwitchNotification:vector:sum 0
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.mac rcvdD2DModeSwitchNotification:vector:sumweights 0
@@ -5074,24 +5074,24 @@ scalar SingleCell_D2D.ueD2DRx[0].cellularNic.phy averageCqiDl:vector:min inf
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.phy averageCqiDl:vector:max -inf
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.phy averageCqiDl:vector:starttime nan
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.phy averageCqiDl:vector:endtime nan
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.phy averageCqiUl:vector:count 262
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.phy averageCqiUl:vector:sum 3930
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.phy averageCqiUl:vector:sumweights 262
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.phy averageCqiUl:vector:count 254
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.phy averageCqiUl:vector:sum 3810
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.phy averageCqiUl:vector:sumweights 254
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.phy averageCqiUl:vector:mean 15
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.phy averageCqiUl:vector:stddev 0
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.phy averageCqiUl:vector:min 15
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.phy averageCqiUl:vector:max 15
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.phy averageCqiUl:vector:starttime 0.07200000000000001
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.phy averageCqiUl:vector:endtime 4.995
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.phy averageCqiD2D:vector:count 230
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.phy averageCqiD2D:vector:sum 3450
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.phy averageCqiD2D:vector:sumweights 230
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.phy averageCqiUl:vector:endtime 4.999
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.phy averageCqiD2D:vector:count 209
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.phy averageCqiD2D:vector:sum 3135
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.phy averageCqiD2D:vector:sumweights 209
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.phy averageCqiD2D:vector:mean 15
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.phy averageCqiD2D:vector:stddev 0
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.phy averageCqiD2D:vector:min 15
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.phy averageCqiD2D:vector:max 15
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.phy averageCqiD2D:vector:starttime 0.078
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.phy averageCqiD2D:vector:endtime 4.996
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.phy averageCqiD2D:vector:endtime 5
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.radio.receiver rcvdSinrDl:vector:count 0
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.radio.receiver rcvdSinrDl:vector:sum 0
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.radio.receiver rcvdSinrDl:vector:sumweights 0
@@ -5101,15 +5101,15 @@ scalar SingleCell_D2D.ueD2DRx[0].cellularNic.radio.receiver rcvdSinrDl:vector:mi
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.radio.receiver rcvdSinrDl:vector:max -inf
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.radio.receiver rcvdSinrDl:vector:starttime nan
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.radio.receiver rcvdSinrDl:vector:endtime nan
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.radio.receiver rcvdSinrUl:vector:count 262
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.radio.receiver rcvdSinrUl:vector:sum 14830.094561631035
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.radio.receiver rcvdSinrUl:vector:sumweights 262
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.radio.receiver rcvdSinrUl:vector:mean 56.60341435737036
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.radio.receiver rcvdSinrUl:vector:stddev 0.5001518712982829
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.radio.receiver rcvdSinrUl:vector:min 53.956679043745055
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.radio.receiver rcvdSinrUl:vector:max 56.69756699698549
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.radio.receiver rcvdSinrUl:vector:count 254
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.radio.receiver rcvdSinrUl:vector:sum 14137.097849007778
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.radio.receiver rcvdSinrUl:vector:sumweights 254
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.radio.receiver rcvdSinrUl:vector:mean 55.65786554727472
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.radio.receiver rcvdSinrUl:vector:stddev 3.8388242682710683
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.radio.receiver rcvdSinrUl:vector:min 40.65442840332435
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.radio.receiver rcvdSinrUl:vector:max 57.18205252841857
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.radio.receiver rcvdSinrUl:vector:starttime 0.073
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.radio.receiver rcvdSinrUl:vector:endtime 4.996
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.radio.receiver rcvdSinrUl:vector:endtime 5
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.radio.receiver measuredSinrDl:vector:count 834
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.radio.receiver measuredSinrDl:vector:sum 57969.1182318601
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.radio.receiver measuredSinrDl:vector:sumweights 834
@@ -5146,24 +5146,24 @@ scalar SingleCell_D2D.ueD2DRx[0].cellularNic packetDropNoCarrier:vector(packetBy
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic packetDropNoCarrier:vector(packetBytes):max -inf
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic packetDropNoCarrier:vector(packetBytes):starttime nan
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic packetDropNoCarrier:vector(packetBytes):endtime nan
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.radio.receiver rcvdSinrD2D:vector:count 230
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.radio.receiver rcvdSinrD2D:vector:sum 11657.195966800631
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.radio.receiver rcvdSinrD2D:vector:sumweights 230
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.radio.receiver rcvdSinrD2D:vector:mean 50.68346072522014
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.radio.receiver rcvdSinrD2D:vector:stddev 1.844116118204619
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.radio.receiver rcvdSinrD2D:vector:count 208
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.radio.receiver rcvdSinrD2D:vector:sum 10562.54449045951
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.radio.receiver rcvdSinrD2D:vector:sumweights 208
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.radio.receiver rcvdSinrD2D:vector:mean 50.78146389643995
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.radio.receiver rcvdSinrD2D:vector:stddev 1.7491821040127564
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.radio.receiver rcvdSinrD2D:vector:min 48.26726328872302
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.radio.receiver rcvdSinrD2D:vector:max 56.25712586643064
 scalar SingleCell_D2D.ueD2DTx[0].cellularNic.radio.receiver rcvdSinrD2D:vector:starttime 0.079
-scalar SingleCell_D2D.ueD2DTx[0].cellularNic.radio.receiver rcvdSinrD2D:vector:endtime 4.997
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.radio.receiver rcvdSinrD2D:vector:count 535
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.radio.receiver rcvdSinrD2D:vector:sum 27121.971814052158
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.radio.receiver rcvdSinrD2D:vector:sumweights 535
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.radio.receiver rcvdSinrD2D:vector:mean 50.69527441878908
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.radio.receiver rcvdSinrD2D:vector:stddev 0.9345442352080043
+scalar SingleCell_D2D.ueD2DTx[0].cellularNic.radio.receiver rcvdSinrD2D:vector:endtime 4.976
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.radio.receiver rcvdSinrD2D:vector:count 534
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.radio.receiver rcvdSinrD2D:vector:sum 27062.04107053146
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.radio.receiver rcvdSinrD2D:vector:sumweights 534
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.radio.receiver rcvdSinrD2D:vector:mean 50.67797953283045
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.radio.receiver rcvdSinrD2D:vector:stddev 0.88349784513044
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.radio.receiver rcvdSinrD2D:vector:min 49.34835948922945
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.radio.receiver rcvdSinrD2D:vector:max 56.25712586643064
 scalar SingleCell_D2D.ueD2DRx[0].cellularNic.radio.receiver rcvdSinrD2D:vector:starttime 0.064
-scalar SingleCell_D2D.ueD2DRx[0].cellularNic.radio.receiver rcvdSinrD2D:vector:endtime 4.987
+scalar SingleCell_D2D.ueD2DRx[0].cellularNic.radio.receiver rcvdSinrD2D:vector:endtime 4.9910000000000005
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-5 state:vector:count 1
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-5 state:vector:sum 2
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-5 state:vector:sumweights 1
@@ -5434,87 +5434,87 @@ scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 state:vector:min 3
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 state:vector:max 5
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 state:vector:starttime 0.05284755842500001
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 state:vector:endtime 0.082
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 sndWnd:vector:count 1636
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 sndWnd:vector:sum 12276544
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 sndWnd:vector:sumweights 1636
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 sndWnd:vector:count 1622
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 sndWnd:vector:sum 12171488
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 sndWnd:vector:sumweights 1622
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 sndWnd:vector:mean 7504
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 sndWnd:vector:stddev 0
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 sndWnd:vector:min 7504
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 sndWnd:vector:max 7504
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 sndWnd:vector:starttime 0.082
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 sndWnd:vector:endtime 5
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rcvWnd:vector:count 1651
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rcvWnd:vector:sum 12389104
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rcvWnd:vector:sumweights 1651
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 sndWnd:vector:endtime 4.979
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rcvWnd:vector:count 1637
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rcvWnd:vector:sum 12284048
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rcvWnd:vector:sumweights 1637
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rcvWnd:vector:mean 7504
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rcvWnd:vector:stddev 0
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rcvWnd:vector:min 7504
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rcvWnd:vector:max 7504
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rcvWnd:vector:starttime 0.05284755842500001
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rcvWnd:vector:endtime 5
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rcvAdv:vector:count 1652
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rcvAdv:vector:sum 40052509
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rcvAdv:vector:sumweights 1652
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rcvAdv:vector:mean 24244.860169491527
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rcvAdv:vector:stddev 412.1314121095621
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rcvWnd:vector:endtime 4.979
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rcvAdv:vector:count 1638
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rcvAdv:vector:sum 39712939
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rcvAdv:vector:sumweights 1638
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rcvAdv:vector:mean 24244.773504273504
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rcvAdv:vector:stddev 413.88891011301354
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rcvAdv:vector:min 7504
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rcvAdv:vector:max 24255
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rcvAdv:vector:starttime 0.05284755842500001
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rcvAdv:vector:endtime 5
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 sndNxt:vector:count 1649
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 sndNxt:vector:sum 750090524
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 sndNxt:vector:sumweights 1649
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 sndNxt:vector:mean 454876
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 sndNxt:vector:stddev 255226.91237406764
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rcvAdv:vector:endtime 4.979
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 sndNxt:vector:count 1635
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 sndNxt:vector:sum 737587740
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 sndNxt:vector:sumweights 1635
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 sndNxt:vector:mean 451124
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 sndNxt:vector:stddev 253060.6940636969
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 sndNxt:vector:min 13212
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 sndNxt:vector:max 896540
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 sndNxt:vector:max 889036
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 sndNxt:vector:starttime 0.47684399668400007
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 sndNxt:vector:endtime 5
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 sndAck:vector:count 1651
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 sndAck:vector:sum 27639150
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 sndAck:vector:sumweights 1651
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 sndAck:vector:mean 16740.8540278619
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 sndAck:vector:stddev 412.256205878467
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 sndNxt:vector:endtime 4.979
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 sndAck:vector:count 1637
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 sndAck:vector:sum 27404636
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 sndAck:vector:sumweights 1637
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 sndAck:vector:mean 16740.767257177766
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 sndAck:vector:stddev 414.0153077064259
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 sndAck:vector:min 0
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 sndAck:vector:max 16751
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 sndAck:vector:starttime 0.05284755842500001
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 sndAck:vector:endtime 5
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rcvSeq:vector:count 1636
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rcvSeq:vector:sum 27404635
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rcvSeq:vector:sumweights 1636
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rcvSeq:vector:mean 16750.999388753055
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rcvSeq:vector:stddev 0.024723990733252932
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 sndAck:vector:endtime 4.979
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rcvSeq:vector:count 1622
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rcvSeq:vector:sum 27170121
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rcvSeq:vector:sumweights 1622
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rcvSeq:vector:mean 16750.99938347719
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rcvSeq:vector:stddev 0.02482991978651559
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rcvSeq:vector:min 16750
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rcvSeq:vector:max 16751
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rcvSeq:vector:starttime 0.082
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rcvSeq:vector:endtime 5
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rcvAck:vector:count 1636
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rcvAck:vector:sum 738477312
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rcvAck:vector:sumweights 1636
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rcvAck:vector:mean 451392
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rcvAck:vector:stddev 253215.42394306604
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rcvSeq:vector:endtime 4.979
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rcvAck:vector:count 1622
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rcvAck:vector:sum 726072080
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rcvAck:vector:sumweights 1622
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rcvAck:vector:mean 447640
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rcvAck:vector:stddev 251049.2056310874
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rcvAck:vector:min 13212
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rcvAck:vector:max 889572
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rcvAck:vector:max 882068
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rcvAck:vector:starttime 0.082
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rcvAck:vector:endtime 5
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 unacked:vector:count 3271
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 unacked:vector:sum 23571672
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 unacked:vector:sumweights 3271
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 unacked:vector:mean 7206.258636502598
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 unacked:vector:stddev 463.5436545041347
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rcvAck:vector:endtime 4.979
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 unacked:vector:count 3243
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 unacked:vector:sum 23369064
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 unacked:vector:sumweights 3243
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 unacked:vector:mean 7206.00185013876
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 unacked:vector:stddev 464.8660828797891
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 unacked:vector:min 0
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 unacked:vector:max 7504
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 unacked:vector:starttime 0.47684399668400007
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 unacked:vector:endtime 5
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 dupAcks:vector:count 1635
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 unacked:vector:endtime 4.979
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 dupAcks:vector:count 1621
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 dupAcks:vector:sum 0
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 dupAcks:vector:sumweights 1635
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 dupAcks:vector:sumweights 1621
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 dupAcks:vector:mean 0
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 dupAcks:vector:stddev 0
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 dupAcks:vector:min 0
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 dupAcks:vector:max 0
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 dupAcks:vector:starttime 0.506
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 dupAcks:vector:endtime 5
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 dupAcks:vector:endtime 4.979
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 pipe:vector:count 0
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 pipe:vector:sum 0
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 pipe:vector:sumweights 0
@@ -5569,15 +5569,15 @@ scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 sackedBytes:vector:min inf
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 sackedBytes:vector:max -inf
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 sackedBytes:vector:starttime nan
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 sackedBytes:vector:endtime nan
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 tcpRcvQueueBytes:vector:count 1651
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 tcpRcvQueueBytes:vector:count 1637
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 tcpRcvQueueBytes:vector:sum 0
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 tcpRcvQueueBytes:vector:sumweights 1651
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 tcpRcvQueueBytes:vector:sumweights 1637
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 tcpRcvQueueBytes:vector:mean 0
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 tcpRcvQueueBytes:vector:stddev 0
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 tcpRcvQueueBytes:vector:min 0
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 tcpRcvQueueBytes:vector:max 0
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 tcpRcvQueueBytes:vector:starttime 0.05284755842500001
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 tcpRcvQueueBytes:vector:endtime 5
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 tcpRcvQueueBytes:vector:endtime 4.979
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 tcpRcvQueueDrops:vector:count 0
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 tcpRcvQueueDrops:vector:sum 0
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 tcpRcvQueueDrops:vector:sumweights 0
@@ -5587,69 +5587,69 @@ scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 tcpRcvQueueDrops:vector:min inf
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 tcpRcvQueueDrops:vector:max -inf
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 tcpRcvQueueDrops:vector:starttime nan
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 tcpRcvQueueDrops:vector:endtime nan
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 tcpRcvPayloadBytes:vector:count 1636
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 tcpRcvPayloadBytes:vector:count 1622
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 tcpRcvPayloadBytes:vector:sum 0
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 tcpRcvPayloadBytes:vector:sumweights 1636
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 tcpRcvPayloadBytes:vector:sumweights 1622
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 tcpRcvPayloadBytes:vector:mean 0
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 tcpRcvPayloadBytes:vector:stddev 0
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 tcpRcvPayloadBytes:vector:min 0
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 tcpRcvPayloadBytes:vector:max 0
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 tcpRcvPayloadBytes:vector:starttime 0.082
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 tcpRcvPayloadBytes:vector:endtime 5
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 cwnd:vector:count 1635
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 cwnd:vector:sum 717738840
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 cwnd:vector:sumweights 1635
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 cwnd:vector:mean 438984
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 cwnd:vector:stddev 253060.6940636969
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 tcpRcvPayloadBytes:vector:endtime 4.979
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 cwnd:vector:count 1621
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 cwnd:vector:sum 705511072
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 cwnd:vector:sumweights 1621
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 cwnd:vector:mean 435232
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 cwnd:vector:stddev 250894.47575159295
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 cwnd:vector:min 1072
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 cwnd:vector:max 876896
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 cwnd:vector:max 869392
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 cwnd:vector:starttime 0.506
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 cwnd:vector:endtime 5
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 ssthresh:vector:count 1635
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 ssthresh:vector:sum 7022271527325
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 ssthresh:vector:sumweights 1635
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 cwnd:vector:endtime 4.979
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 ssthresh:vector:count 1621
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 ssthresh:vector:sum 6962141985195
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 ssthresh:vector:sumweights 1621
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 ssthresh:vector:mean 4294967295
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 ssthresh:vector:stddev 0
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 ssthresh:vector:min 4294967295
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 ssthresh:vector:max 4294967295
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 ssthresh:vector:starttime 0.506
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 ssthresh:vector:endtime 5
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rtt:vector:count 120
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rtt:vector:sum 4.498156003316
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rtt:vector:sumweights 120
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rtt:vector:mean 0.03748463336096666
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rtt:vector:stddev 0.005788531072015665
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 ssthresh:vector:endtime 4.979
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rtt:vector:count 119
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rtt:vector:sum 4.489156003316
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rtt:vector:sumweights 119
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rtt:vector:mean 0.03772400002786555
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rtt:vector:stddev 0.005510507170956321
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rtt:vector:min 0.022
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rtt:vector:max 0.051
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rtt:vector:max 0.054
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rtt:vector:starttime 0.506
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rtt:vector:endtime 4.9750000000000005
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 srtt:vector:count 120
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 srtt:vector:sum 4.228660331874
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 srtt:vector:sumweights 120
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 srtt:vector:mean 0.03523883609895
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 srtt:vector:stddev 0.006088959054887979
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rtt:vector:endtime 4.966
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 srtt:vector:count 119
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 srtt:vector:sum 4.212237665552
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 srtt:vector:sumweights 119
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 srtt:vector:mean 0.035396955172705885
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 srtt:vector:stddev 0.006217076317811863
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 srtt:vector:min 0.003644500415
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 srtt:vector:max 0.03943620849
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 srtt:vector:max 0.040037240868
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 srtt:vector:starttime 0.506
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 srtt:vector:endtime 4.9750000000000005
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rttvar:vector:count 120
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rttvar:vector:sum 5.981097156812
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rttvar:vector:sumweights 120
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rttvar:vector:mean 0.049842476306766664
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rttvar:vector:stddev 0.11794469239342875
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rttvar:vector:min 0.002756615041
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 srtt:vector:endtime 4.966
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rttvar:vector:count 119
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rttvar:vector:sum 5.935139296541
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rttvar:vector:sumweights 119
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rttvar:vector:mean 0.049875120139
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rttvar:vector:stddev 0.11850278898839424
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rttvar:vector:min 0.002589528574
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rttvar:vector:max 0.659894500415
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rttvar:vector:starttime 0.506
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rttvar:vector:endtime 4.9750000000000005
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rto:vector:count 120
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rto:vector:sum 126.253401308924
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rto:vector:sumweights 120
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rto:vector:mean 1.0521116775743666
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rto:vector:stddev 0.23514085544208016
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rttvar:vector:endtime 4.966
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rto:vector:count 119
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rto:vector:sum 125.253401308924
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rto:vector:sumweights 119
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rto:vector:mean 1.052549590831294
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rto:vector:stddev 0.2360859682283936
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rto:vector:min 1
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rto:vector:max 2.643222502075
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rto:vector:starttime 0.506
-scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rto:vector:endtime 4.9750000000000005
+scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 rto:vector:endtime 4.966
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 numRtos:vector:count 0
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 numRtos:vector:sum 0
 scalar SingleCell_D2D.ueD2DTx[0].tcp.conn-16 numRtos:vector:sumweights 0
@@ -5704,24 +5704,24 @@ scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 sndWnd:vector:min 7504
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 sndWnd:vector:max 7504
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 sndWnd:vector:starttime 0.067
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 sndWnd:vector:endtime 0.097
-scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 rcvWnd:vector:count 1642
-scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 rcvWnd:vector:sum 12321568
-scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 rcvWnd:vector:sumweights 1642
+scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 rcvWnd:vector:count 1636
+scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 rcvWnd:vector:sum 12276544
+scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 rcvWnd:vector:sumweights 1636
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 rcvWnd:vector:mean 7504
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 rcvWnd:vector:stddev 0
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 rcvWnd:vector:min 7504
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 rcvWnd:vector:max 7504
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 rcvWnd:vector:starttime 0.067
-scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 rcvWnd:vector:endtime 4.99
-scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 rcvAdv:vector:count 1643
-scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 rcvAdv:vector:sum 756168284
-scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 rcvAdv:vector:sumweights 1643
-scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 rcvAdv:vector:mean 460236.32623250154
-scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 rcvAdv:vector:stddev 254297.96856219793
+scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 rcvWnd:vector:endtime 4.994
+scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 rcvAdv:vector:count 1637
+scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 rcvAdv:vector:sum 750774572
+scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 rcvAdv:vector:sumweights 1637
+scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 rcvAdv:vector:mean 458628.32742822234
+scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 rcvAdv:vector:stddev 253369.58721895085
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 rcvAdv:vector:min 20716
-scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 rcvAdv:vector:max 900292
+scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 rcvAdv:vector:max 897076
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 rcvAdv:vector:starttime 0.067
-scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 rcvAdv:vector:endtime 4.99
+scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 rcvAdv:vector:endtime 4.994
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 sndNxt:vector:count 0
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 sndNxt:vector:sum 0
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 sndNxt:vector:sumweights 0
@@ -5731,33 +5731,33 @@ scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 sndNxt:vector:min inf
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 sndNxt:vector:max -inf
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 sndNxt:vector:starttime nan
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 sndNxt:vector:endtime nan
-scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 sndAck:vector:count 1642
-scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 sndAck:vector:sum 743826000
-scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 sndAck:vector:sumweights 1642
-scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 sndAck:vector:mean 453000
-scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 sndAck:vector:stddev 254143.80321909615
+scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 sndAck:vector:count 1636
+scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 sndAck:vector:sum 738477312
+scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 sndAck:vector:sumweights 1636
+scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 sndAck:vector:mean 451392
+scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 sndAck:vector:stddev 253215.42394306604
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 sndAck:vector:min 13212
-scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 sndAck:vector:max 892788
+scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 sndAck:vector:max 889572
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 sndAck:vector:starttime 0.067
-scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 sndAck:vector:endtime 4.99
-scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 rcvSeq:vector:count 1642
-scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 rcvSeq:vector:sum 742946424
-scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 rcvSeq:vector:sumweights 1642
-scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 rcvSeq:vector:mean 452464.3264311815
-scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 rcvSeq:vector:stddev 254143.2383393935
+scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 sndAck:vector:endtime 4.994
+scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 rcvSeq:vector:count 1636
+scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 rcvSeq:vector:sum 737600952
+scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 rcvSeq:vector:sumweights 1636
+scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 rcvSeq:vector:mean 450856.3276283619
+scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 rcvSeq:vector:stddev 253214.85699357267
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 rcvSeq:vector:min 13212
-scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 rcvSeq:vector:max 892252
+scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 rcvSeq:vector:max 889036
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 rcvSeq:vector:starttime 0.097
-scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 rcvSeq:vector:endtime 4.99
-scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 rcvAck:vector:count 1642
-scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 rcvAck:vector:sum 27505142
-scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 rcvAck:vector:sumweights 1642
+scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 rcvSeq:vector:endtime 4.994
+scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 rcvAck:vector:count 1636
+scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 rcvAck:vector:sum 27404636
+scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 rcvAck:vector:sumweights 1636
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 rcvAck:vector:mean 16751
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 rcvAck:vector:stddev 0
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 rcvAck:vector:min 16751
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 rcvAck:vector:max 16751
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 rcvAck:vector:starttime 0.097
-scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 rcvAck:vector:endtime 4.99
+scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 rcvAck:vector:endtime 4.994
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 unacked:vector:count 1
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 unacked:vector:sum 0
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 unacked:vector:sumweights 1
@@ -5767,15 +5767,15 @@ scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 unacked:vector:min 0
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 unacked:vector:max 0
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 unacked:vector:starttime 0.097
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 unacked:vector:endtime 0.097
-scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 dupAcks:vector:count 1641
+scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 dupAcks:vector:count 1635
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 dupAcks:vector:sum 0
-scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 dupAcks:vector:sumweights 1641
+scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 dupAcks:vector:sumweights 1635
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 dupAcks:vector:mean 0
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 dupAcks:vector:stddev 0
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 dupAcks:vector:min 0
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 dupAcks:vector:max 0
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 dupAcks:vector:starttime 0.491
-scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 dupAcks:vector:endtime 4.99
+scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 dupAcks:vector:endtime 4.994
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 pipe:vector:count 0
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 pipe:vector:sum 0
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 pipe:vector:sumweights 0
@@ -5830,15 +5830,15 @@ scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 sackedBytes:vector:min inf
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 sackedBytes:vector:max -inf
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 sackedBytes:vector:starttime nan
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 sackedBytes:vector:endtime nan
-scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 tcpRcvQueueBytes:vector:count 3283
+scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 tcpRcvQueueBytes:vector:count 3271
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 tcpRcvQueueBytes:vector:sum 0
-scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 tcpRcvQueueBytes:vector:sumweights 3283
+scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 tcpRcvQueueBytes:vector:sumweights 3271
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 tcpRcvQueueBytes:vector:mean 0
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 tcpRcvQueueBytes:vector:stddev 0
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 tcpRcvQueueBytes:vector:min 0
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 tcpRcvQueueBytes:vector:max 0
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 tcpRcvQueueBytes:vector:starttime 0.067
-scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 tcpRcvQueueBytes:vector:endtime 4.99
+scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 tcpRcvQueueBytes:vector:endtime 4.994
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 tcpRcvQueueDrops:vector:count 0
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 tcpRcvQueueDrops:vector:sum 0
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 tcpRcvQueueDrops:vector:sumweights 0
@@ -5848,15 +5848,15 @@ scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 tcpRcvQueueDrops:vector:min inf
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 tcpRcvQueueDrops:vector:max -inf
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 tcpRcvQueueDrops:vector:starttime nan
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 tcpRcvQueueDrops:vector:endtime nan
-scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 tcpRcvPayloadBytes:vector:count 1642
-scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 tcpRcvPayloadBytes:vector:sum 879576
-scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 tcpRcvPayloadBytes:vector:sumweights 1642
-scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 tcpRcvPayloadBytes:vector:mean 535.673568818514
-scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 tcpRcvPayloadBytes:vector:stddev 13.227513495607889
+scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 tcpRcvPayloadBytes:vector:count 1636
+scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 tcpRcvPayloadBytes:vector:sum 876360
+scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 tcpRcvPayloadBytes:vector:sumweights 1636
+scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 tcpRcvPayloadBytes:vector:mean 535.6723716381418
+scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 tcpRcvPayloadBytes:vector:stddev 13.251747128434568
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 tcpRcvPayloadBytes:vector:min 0
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 tcpRcvPayloadBytes:vector:max 536
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 tcpRcvPayloadBytes:vector:starttime 0.097
-scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 tcpRcvPayloadBytes:vector:endtime 4.99
+scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 tcpRcvPayloadBytes:vector:endtime 4.994
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 cwnd:vector:count 0
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 cwnd:vector:sum 0
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 cwnd:vector:sumweights 0
@@ -5947,22 +5947,22 @@ scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 markingProb:vector:min inf
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 markingProb:vector:max -inf
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 markingProb:vector:starttime nan
 scalar SingleCell_D2D.ueD2DRx[0].tcp.conn-17 markingProb:vector:endtime nan
-scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 packetReceived:vector(packetBytes):count 1641
-scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 packetReceived:vector(packetBytes):sum 879576
-scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 packetReceived:vector(packetBytes):sumweights 1641
+scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 packetReceived:vector(packetBytes):count 1635
+scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 packetReceived:vector(packetBytes):sum 876360
+scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 packetReceived:vector(packetBytes):sumweights 1635
 scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 packetReceived:vector(packetBytes):mean 536
 scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 packetReceived:vector(packetBytes):stddev 0
 scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 packetReceived:vector(packetBytes):min 536
 scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 packetReceived:vector(packetBytes):max 536
 scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 packetReceived:vector(packetBytes):starttime 0.491
-scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 packetReceived:vector(packetBytes):endtime 4.99
-scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 endToEndDelay:vector:count 1641
-scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 endToEndDelay:vector:sum 3796.608001441556
-scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 endToEndDelay:vector:sumweights 1641
-scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 endToEndDelay:vector:mean 2.313594150787054
-scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 endToEndDelay:vector:stddev 1.2750904042487723
+scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 packetReceived:vector(packetBytes):endtime 4.994
+scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 endToEndDelay:vector:count 1635
+scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 endToEndDelay:vector:sum 3774.66906542166
+scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 endToEndDelay:vector:sumweights 1635
+scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 endToEndDelay:vector:mean 2.3086660950591193
+scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 endToEndDelay:vector:stddev 1.2743067985216745
 scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 endToEndDelay:vector:min 0.014156003315999999
-scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 endToEndDelay:vector:max 4.513156003316
+scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 endToEndDelay:vector:max 4.517156003316
 scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 endToEndDelay:vector:starttime 0.491
-scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 endToEndDelay:vector:endtime 4.99
+scalar SingleCell_D2D.ueD2DRx[0].app[0].thread_17 endToEndDelay:vector:endtime 4.994
 
