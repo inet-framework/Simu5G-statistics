@@ -1,8 +1,8 @@
 version 3
-run AM-RLF-Reestablish-0-20261106-11:03:01-2169322
+run AM-RLF-Reestablish-0-20261209-22:13:22-4067
 attr configname AM-RLF-Reestablish
-attr datetime 20261106-11:03:01
-attr datetimef 20261106-110301
+attr datetime 20261209-22:13:22
+attr datetimef 20261209-221322
 attr experiment AM-RLF-Reestablish
 attr inifile omnetpp.ini
 attr iterationvars ""
@@ -10,7 +10,7 @@ attr iterationvarsd ""
 attr iterationvarsf ""
 attr measurement ""
 attr network simu5g.simulations.lte.networks.SingleCell
-attr processid 2169322
+attr processid 4067
 attr repetition 0
 attr replication #0
 attr resultdir results
@@ -42,12 +42,11 @@ config **.mobility.constraintAreaMaxY 400m
 config **.ue[*].mobility.initialX 400m
 config **.ue[*].mobility.initialY 300m
 config **.channelModelType "\"IdealChannelModel\""
+config **.receiver.errorModel.typename ConfiguredRateErrorModel
 config **.harqReduction 1
 config **.perUl 0
 config **.perD2D 0
 config num-rngs 2
-config **.channelModel[*].rng-0 1
-config *.radioMedium.rng-0 1
 config **.cellularNic.radio.receiver.rng-0 1
 config **.ue[*].numApps 1
 config **.server.numApps 1
@@ -68,7 +67,7 @@ config **.vector-recording true
 config **.mobility.constraintAreaMinZ 0m
 config **.mobility.constraintAreaMaxZ 0m
 config **.mobility.initFromDisplayString true
-config **.numBands 6
+config **.numResourceBlocks 6
 config **.ueTxPower 26dBm
 config **.eNodeBTxPower 40dBm
 config *.configurator.config "xmldoc(\"./demo.xml\")"
@@ -330,12 +329,12 @@ scalar SingleCell.eNB.cellularNic.rlcMux rlcThroughputUl:simu5g_rateavg nan
 scalar SingleCell.eNB.cellularNic.rlcMux rlcThroughputDl:simu5g_rateavg nan
 scalar SingleCell.eNB.cellularNic.rlcMux rlcDelayUl:mean nan
 scalar SingleCell.eNB.cellularNic.rlcMux rlcDelayDl:mean nan
-scalar SingleCell.eNB.cellularNic.rlcMux sentPacketToLowerLayer:count 3113
-scalar SingleCell.eNB.cellularNic.rlcMux sentPacketToLowerLayer:sum(packetBytes) 95720
+scalar SingleCell.eNB.cellularNic.rlcMux sentPacketToLowerLayer:count 3116
+scalar SingleCell.eNB.cellularNic.rlcMux sentPacketToLowerLayer:sum(packetBytes) 95726
 scalar SingleCell.eNB.cellularNic.rlcMux receivedPacketFromLowerLayer:count 104
 scalar SingleCell.eNB.cellularNic.rlcMux receivedPacketFromLowerLayer:sum(packetBytes) 320
 scalar SingleCell.eNB.cellularNic.mac avgServedBlocksUl:mean 0.0052
-scalar SingleCell.eNB.cellularNic.mac avgServedBlocksDl:mean 0.22915
+scalar SingleCell.eNB.cellularNic.mac avgServedBlocksDl:mean 0.2293
 scalar SingleCell.eNB.cellularNic.mac harqTxAttemptsUl:mean nan
 scalar SingleCell.eNB.cellularNic.mac harqTxAttemptsDl:mean nan
 scalar SingleCell.eNB.cellularNic.mac harqErrorRate_4th_Ul:mean nan
@@ -356,14 +355,14 @@ scalar SingleCell.eNB.cellularNic.mac macThroughputUl:simu5g_rateavg nan
 scalar SingleCell.eNB.cellularNic.mac macThroughputDl:simu5g_rateavg nan
 scalar SingleCell.eNB.cellularNic.mac macDelayUl:mean nan
 scalar SingleCell.eNB.cellularNic.mac macDelayDl:mean nan
-scalar SingleCell.eNB.cellularNic.mac sentPacketToLowerLayer:count 3209
-scalar SingleCell.eNB.cellularNic.mac sentPacketToLowerLayer:sum(packetBytes) 159253
-scalar SingleCell.eNB.cellularNic.mac sentPacketToUpperLayer:count 1764
-scalar SingleCell.eNB.cellularNic.mac sentPacketToUpperLayer:sum(packetBytes) 1980
-scalar SingleCell.eNB.cellularNic.mac receivedPacketFromLowerLayer:count 6433
-scalar SingleCell.eNB.cellularNic.mac receivedPacketFromLowerLayer:sum(packetBytes) 6857
-scalar SingleCell.eNB.cellularNic.mac receivedPacketFromUpperLayer:count 3113
-scalar SingleCell.eNB.cellularNic.mac receivedPacketFromUpperLayer:sum(packetBytes) 95720
+scalar SingleCell.eNB.cellularNic.mac sentPacketToLowerLayer:count 3212
+scalar SingleCell.eNB.cellularNic.mac sentPacketToLowerLayer:sum(packetBytes) 159265
+scalar SingleCell.eNB.cellularNic.mac sentPacketToUpperLayer:count 1767
+scalar SingleCell.eNB.cellularNic.mac sentPacketToUpperLayer:sum(packetBytes) 1983
+scalar SingleCell.eNB.cellularNic.mac receivedPacketFromLowerLayer:count 6436
+scalar SingleCell.eNB.cellularNic.mac receivedPacketFromLowerLayer:sum(packetBytes) 6860
+scalar SingleCell.eNB.cellularNic.mac receivedPacketFromUpperLayer:count 3116
+scalar SingleCell.eNB.cellularNic.mac receivedPacketFromUpperLayer:sum(packetBytes) 95726
 scalar SingleCell.eNB.cellularNic.mac macBufferOverFlowUl:mean nan
 scalar SingleCell.eNB.cellularNic.mac macBufferOverFlowDl:mean nan
 scalar SingleCell.eNB.cellularNic.radio.receiver measuredSinrUl:mean nan
@@ -564,12 +563,12 @@ scalar SingleCell.ue[0].cellularNic.mac macThroughputUl:simu5g_rateavg 14.890648
 scalar SingleCell.ue[0].cellularNic.mac macThroughputDl:simu5g_rateavg 1575.6298509962924
 scalar SingleCell.ue[0].cellularNic.mac macDelayUl:mean 0.004
 scalar SingleCell.ue[0].cellularNic.mac macDelayDl:mean 0.004024057738572574
-scalar SingleCell.ue[0].cellularNic.mac sentPacketToLowerLayer:count 3099
-scalar SingleCell.ue[0].cellularNic.mac sentPacketToLowerLayer:sum(packetBytes) 3523
+scalar SingleCell.ue[0].cellularNic.mac sentPacketToLowerLayer:count 3102
+scalar SingleCell.ue[0].cellularNic.mac sentPacketToLowerLayer:sum(packetBytes) 3526
 scalar SingleCell.ue[0].cellularNic.mac sentPacketToUpperLayer:count 1351
 scalar SingleCell.ue[0].cellularNic.mac sentPacketToUpperLayer:sum(packetBytes) 76798
-scalar SingleCell.ue[0].cellularNic.mac receivedPacketFromLowerLayer:count 3209
-scalar SingleCell.ue[0].cellularNic.mac receivedPacketFromLowerLayer:sum(packetBytes) 159253
+scalar SingleCell.ue[0].cellularNic.mac receivedPacketFromLowerLayer:count 3212
+scalar SingleCell.ue[0].cellularNic.mac receivedPacketFromLowerLayer:sum(packetBytes) 159265
 scalar SingleCell.ue[0].cellularNic.mac receivedPacketFromUpperLayer:count 207
 scalar SingleCell.ue[0].cellularNic.mac receivedPacketFromUpperLayer:sum(packetBytes) 320
 scalar SingleCell.ue[0].cellularNic.mac macBufferOverFlowUl:mean nan
@@ -578,7 +577,7 @@ scalar SingleCell.ue[0].cellularNic.phy distance:mean nan
 scalar SingleCell.ue[0].cellularNic.phy averageCqiUl:mean 15
 scalar SingleCell.ue[0].cellularNic.phy averageCqiUl:count 104
 scalar SingleCell.ue[0].cellularNic.phy averageCqiDl:mean 15
-scalar SingleCell.ue[0].cellularNic.phy averageCqiDl:count 2898
+scalar SingleCell.ue[0].cellularNic.phy averageCqiDl:count 2901
 scalar SingleCell.ue[0].cellularNic.radio.receiver measuredSinrUl:mean nan
 scalar SingleCell.ue[0].cellularNic.radio.receiver measuredSinrDl:mean nan
 scalar SingleCell.ue[0].cellularNic.radio.receiver rcvdSinrUl:mean nan
@@ -2777,11 +2776,11 @@ scalar SingleCell.eNB.cellularNic.rlcMux receivedPacketFromLowerLayer:vector(pac
 scalar SingleCell.eNB.cellularNic.rlcMux receivedPacketFromLowerLayer:vector(packetBytes):max 114
 scalar SingleCell.eNB.cellularNic.rlcMux receivedPacketFromLowerLayer:vector(packetBytes):starttime 1.014
 scalar SingleCell.eNB.cellularNic.rlcMux receivedPacketFromLowerLayer:vector(packetBytes):endtime 18.191
-scalar SingleCell.eNB.cellularNic.rlcMux sentPacketToLowerLayer:vector(packetBytes):count 3113
-scalar SingleCell.eNB.cellularNic.rlcMux sentPacketToLowerLayer:vector(packetBytes):sum 95720
-scalar SingleCell.eNB.cellularNic.rlcMux sentPacketToLowerLayer:vector(packetBytes):sumweights 3113
-scalar SingleCell.eNB.cellularNic.rlcMux sentPacketToLowerLayer:vector(packetBytes):mean 30.74847414070029
-scalar SingleCell.eNB.cellularNic.rlcMux sentPacketToLowerLayer:vector(packetBytes):stddev 37.24008492484363
+scalar SingleCell.eNB.cellularNic.rlcMux sentPacketToLowerLayer:vector(packetBytes):count 3116
+scalar SingleCell.eNB.cellularNic.rlcMux sentPacketToLowerLayer:vector(packetBytes):sum 95726
+scalar SingleCell.eNB.cellularNic.rlcMux sentPacketToLowerLayer:vector(packetBytes):sumweights 3116
+scalar SingleCell.eNB.cellularNic.rlcMux sentPacketToLowerLayer:vector(packetBytes):mean 30.72079589216945
+scalar SingleCell.eNB.cellularNic.rlcMux sentPacketToLowerLayer:vector(packetBytes):stddev 37.232828213366105
 scalar SingleCell.eNB.cellularNic.rlcMux sentPacketToLowerLayer:vector(packetBytes):min 0
 scalar SingleCell.eNB.cellularNic.rlcMux sentPacketToLowerLayer:vector(packetBytes):max 532
 scalar SingleCell.eNB.cellularNic.rlcMux sentPacketToLowerLayer:vector(packetBytes):starttime 1.0000003588000004
@@ -2984,47 +2983,47 @@ scalar SingleCell.eNB.cellularNic.mac harqErrorRate_4th_Dl:vector:min inf
 scalar SingleCell.eNB.cellularNic.mac harqErrorRate_4th_Dl:vector:max -inf
 scalar SingleCell.eNB.cellularNic.mac harqErrorRate_4th_Dl:vector:starttime nan
 scalar SingleCell.eNB.cellularNic.mac harqErrorRate_4th_Dl:vector:endtime nan
-scalar SingleCell.eNB.cellularNic.mac receivedPacketFromUpperLayer:vector(packetBytes):count 3113
-scalar SingleCell.eNB.cellularNic.mac receivedPacketFromUpperLayer:vector(packetBytes):sum 95720
-scalar SingleCell.eNB.cellularNic.mac receivedPacketFromUpperLayer:vector(packetBytes):sumweights 3113
-scalar SingleCell.eNB.cellularNic.mac receivedPacketFromUpperLayer:vector(packetBytes):mean 30.74847414070029
-scalar SingleCell.eNB.cellularNic.mac receivedPacketFromUpperLayer:vector(packetBytes):stddev 37.24008492484363
+scalar SingleCell.eNB.cellularNic.mac receivedPacketFromUpperLayer:vector(packetBytes):count 3116
+scalar SingleCell.eNB.cellularNic.mac receivedPacketFromUpperLayer:vector(packetBytes):sum 95726
+scalar SingleCell.eNB.cellularNic.mac receivedPacketFromUpperLayer:vector(packetBytes):sumweights 3116
+scalar SingleCell.eNB.cellularNic.mac receivedPacketFromUpperLayer:vector(packetBytes):mean 30.72079589216945
+scalar SingleCell.eNB.cellularNic.mac receivedPacketFromUpperLayer:vector(packetBytes):stddev 37.232828213366105
 scalar SingleCell.eNB.cellularNic.mac receivedPacketFromUpperLayer:vector(packetBytes):min 0
 scalar SingleCell.eNB.cellularNic.mac receivedPacketFromUpperLayer:vector(packetBytes):max 532
 scalar SingleCell.eNB.cellularNic.mac receivedPacketFromUpperLayer:vector(packetBytes):starttime 1.0000003588000004
 scalar SingleCell.eNB.cellularNic.mac receivedPacketFromUpperLayer:vector(packetBytes):endtime 18.081
-scalar SingleCell.eNB.cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):count 6433
-scalar SingleCell.eNB.cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):sum 6857
-scalar SingleCell.eNB.cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):sumweights 6433
-scalar SingleCell.eNB.cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):mean 1.0659101507850148
-scalar SingleCell.eNB.cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):stddev 1.481858270161577
+scalar SingleCell.eNB.cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):count 6436
+scalar SingleCell.eNB.cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):sum 6860
+scalar SingleCell.eNB.cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):sumweights 6436
+scalar SingleCell.eNB.cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):mean 1.0658794282162833
+scalar SingleCell.eNB.cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):stddev 1.4815134915716515
 scalar SingleCell.eNB.cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):min 1
 scalar SingleCell.eNB.cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):max 116
 scalar SingleCell.eNB.cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):starttime 0.002
 scalar SingleCell.eNB.cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):endtime 20
-scalar SingleCell.eNB.cellularNic.mac sentPacketToUpperLayer:vector(packetBytes):count 1764
-scalar SingleCell.eNB.cellularNic.mac sentPacketToUpperLayer:vector(packetBytes):sum 1980
-scalar SingleCell.eNB.cellularNic.mac sentPacketToUpperLayer:vector(packetBytes):sumweights 1764
-scalar SingleCell.eNB.cellularNic.mac sentPacketToUpperLayer:vector(packetBytes):mean 1.1224489795918366
-scalar SingleCell.eNB.cellularNic.mac sentPacketToUpperLayer:vector(packetBytes):stddev 2.6992941473952623
+scalar SingleCell.eNB.cellularNic.mac sentPacketToUpperLayer:vector(packetBytes):count 1767
+scalar SingleCell.eNB.cellularNic.mac sentPacketToUpperLayer:vector(packetBytes):sum 1983
+scalar SingleCell.eNB.cellularNic.mac sentPacketToUpperLayer:vector(packetBytes):sumweights 1767
+scalar SingleCell.eNB.cellularNic.mac sentPacketToUpperLayer:vector(packetBytes):mean 1.1222410865874364
+scalar SingleCell.eNB.cellularNic.mac sentPacketToUpperLayer:vector(packetBytes):stddev 2.69700516819892
 scalar SingleCell.eNB.cellularNic.mac sentPacketToUpperLayer:vector(packetBytes):min 1
 scalar SingleCell.eNB.cellularNic.mac sentPacketToUpperLayer:vector(packetBytes):max 114
 scalar SingleCell.eNB.cellularNic.mac sentPacketToUpperLayer:vector(packetBytes):starttime 1.0010000000000001
 scalar SingleCell.eNB.cellularNic.mac sentPacketToUpperLayer:vector(packetBytes):endtime 18.191
-scalar SingleCell.eNB.cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):count 3209
-scalar SingleCell.eNB.cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):sum 159253
-scalar SingleCell.eNB.cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):sumweights 3209
-scalar SingleCell.eNB.cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):mean 49.626986600186974
-scalar SingleCell.eNB.cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):stddev 35.53795915388326
+scalar SingleCell.eNB.cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):count 3212
+scalar SingleCell.eNB.cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):sum 159265
+scalar SingleCell.eNB.cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):sumweights 3212
+scalar SingleCell.eNB.cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):mean 49.58437110834371
+scalar SingleCell.eNB.cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):stddev 35.54869603682976
 scalar SingleCell.eNB.cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):min 1
 scalar SingleCell.eNB.cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):max 534
 scalar SingleCell.eNB.cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):starttime 1.0010000000000001
 scalar SingleCell.eNB.cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):endtime 18.191
 scalar SingleCell.eNB.cellularNic.mac avgServedBlocksDl:vector:count 20000
-scalar SingleCell.eNB.cellularNic.mac avgServedBlocksDl:vector:sum 4583
+scalar SingleCell.eNB.cellularNic.mac avgServedBlocksDl:vector:sum 4586
 scalar SingleCell.eNB.cellularNic.mac avgServedBlocksDl:vector:sumweights 20000
-scalar SingleCell.eNB.cellularNic.mac avgServedBlocksDl:vector:mean 0.22915
-scalar SingleCell.eNB.cellularNic.mac avgServedBlocksDl:vector:stddev 0.8246661634953023
+scalar SingleCell.eNB.cellularNic.mac avgServedBlocksDl:vector:mean 0.2293
+scalar SingleCell.eNB.cellularNic.mac avgServedBlocksDl:vector:stddev 0.8247154162351331
 scalar SingleCell.eNB.cellularNic.mac avgServedBlocksDl:vector:min 0
 scalar SingleCell.eNB.cellularNic.mac avgServedBlocksDl:vector:max 6
 scalar SingleCell.eNB.cellularNic.mac avgServedBlocksDl:vector:starttime 0.001
@@ -4028,11 +4027,11 @@ scalar SingleCell.ue[0].cellularNic.mac receivedPacketFromUpperLayer:vector(pack
 scalar SingleCell.ue[0].cellularNic.mac receivedPacketFromUpperLayer:vector(packetBytes):max 114
 scalar SingleCell.ue[0].cellularNic.mac receivedPacketFromUpperLayer:vector(packetBytes):starttime 1.0050000000000001
 scalar SingleCell.ue[0].cellularNic.mac receivedPacketFromUpperLayer:vector(packetBytes):endtime 18.187
-scalar SingleCell.ue[0].cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):count 3209
-scalar SingleCell.ue[0].cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):sum 159253
-scalar SingleCell.ue[0].cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):sumweights 3209
-scalar SingleCell.ue[0].cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):mean 49.626986600186974
-scalar SingleCell.ue[0].cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):stddev 35.53795915388326
+scalar SingleCell.ue[0].cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):count 3212
+scalar SingleCell.ue[0].cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):sum 159265
+scalar SingleCell.ue[0].cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):sumweights 3212
+scalar SingleCell.ue[0].cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):mean 49.58437110834371
+scalar SingleCell.ue[0].cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):stddev 35.54869603682976
 scalar SingleCell.ue[0].cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):min 1
 scalar SingleCell.ue[0].cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):max 534
 scalar SingleCell.ue[0].cellularNic.mac receivedPacketFromLowerLayer:vector(packetBytes):starttime 1.002
@@ -4046,11 +4045,11 @@ scalar SingleCell.ue[0].cellularNic.mac sentPacketToUpperLayer:vector(packetByte
 scalar SingleCell.ue[0].cellularNic.mac sentPacketToUpperLayer:vector(packetBytes):max 532
 scalar SingleCell.ue[0].cellularNic.mac sentPacketToUpperLayer:vector(packetBytes):starttime 1.0050000000000001
 scalar SingleCell.ue[0].cellularNic.mac sentPacketToUpperLayer:vector(packetBytes):endtime 18.187
-scalar SingleCell.ue[0].cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):count 3099
-scalar SingleCell.ue[0].cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):sum 3523
-scalar SingleCell.ue[0].cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):sumweights 3099
-scalar SingleCell.ue[0].cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):mean 1.1368183284930622
-scalar SingleCell.ue[0].cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):stddev 2.132928306270462
+scalar SingleCell.ue[0].cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):count 3102
+scalar SingleCell.ue[0].cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):sum 3526
+scalar SingleCell.ue[0].cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):sumweights 3102
+scalar SingleCell.ue[0].cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):mean 1.1366860090264346
+scalar SingleCell.ue[0].cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):stddev 2.131900570529178
 scalar SingleCell.ue[0].cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):min 1
 scalar SingleCell.ue[0].cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):max 116
 scalar SingleCell.ue[0].cellularNic.mac sentPacketToLowerLayer:vector(packetBytes):starttime 1.0050000000000001
@@ -4064,9 +4063,9 @@ scalar SingleCell.ue[0].cellularNic.phy distance:vector:min inf
 scalar SingleCell.ue[0].cellularNic.phy distance:vector:max -inf
 scalar SingleCell.ue[0].cellularNic.phy distance:vector:starttime nan
 scalar SingleCell.ue[0].cellularNic.phy distance:vector:endtime nan
-scalar SingleCell.ue[0].cellularNic.phy averageCqiDl:vector:count 2898
-scalar SingleCell.ue[0].cellularNic.phy averageCqiDl:vector:sum 43470
-scalar SingleCell.ue[0].cellularNic.phy averageCqiDl:vector:sumweights 2898
+scalar SingleCell.ue[0].cellularNic.phy averageCqiDl:vector:count 2901
+scalar SingleCell.ue[0].cellularNic.phy averageCqiDl:vector:sum 43515
+scalar SingleCell.ue[0].cellularNic.phy averageCqiDl:vector:sumweights 2901
 scalar SingleCell.ue[0].cellularNic.phy averageCqiDl:vector:mean 15
 scalar SingleCell.ue[0].cellularNic.phy averageCqiDl:vector:stddev 0
 scalar SingleCell.ue[0].cellularNic.phy averageCqiDl:vector:min 15
