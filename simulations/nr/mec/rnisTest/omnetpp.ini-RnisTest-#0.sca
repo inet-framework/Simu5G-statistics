@@ -1,8 +1,8 @@
 version 3
-run RnisTest-0-20261106-11:15:48-2184300
+run RnisTest-0-20261209-08:56:23-2419
 attr configname RnisTest
-attr datetime 20261106-11:15:48
-attr datetimef 20261106-111548
+attr datetime 20261209-08:56:23
+attr datetimef 20261209-085623
 attr experiment RnisTest
 attr inifile omnetpp.ini
 attr iterationvars ""
@@ -10,7 +10,7 @@ attr iterationvarsd ""
 attr iterationvarsf ""
 attr measurement ""
 attr network simu5g.simulations.nr.mec.rnisTest.RnisTest
-attr processid 2184300
+attr processid 2419
 attr repetition 0
 attr replication #0
 attr resultdir results
@@ -26,11 +26,10 @@ config record-eventlog false
 config sim-time-limit 40s
 config network simu5g.simulations.nr.mec.rnisTest.RnisTest
 config *.carrierAggregation.numComponentCarriers 1
-config *.carrierAggregation.componentCarrier[0].numBands 25
+config *.carrierAggregation.componentCarrier[0].numResourceBlocks 25
 config *.gNodeB1.cellularNic.numCarriers 1
-config *.gNodeB1.cellularNic.channelModel[0].componentCarrierModule "\"carrierAggregation.componentCarrier[0]\""
-config *.ue[*].cellularNic.numCarriers 1
-config *.ue[*].cellularNic.nrChannelModel[0].componentCarrierModule "\"carrierAggregation.componentCarrier[0]\""
+config *.gNodeB1.cellularNic.phy.componentCarrierModules "\"carrierAggregation.componentCarrier[0]\""
+config *.ue[*].cellularNic.nrPhy.componentCarrierModules "\"carrierAggregation.componentCarrier[0]\""
 config **.mobility.constraintAreaMinZ 0m
 config **.mobility.constraintAreaMaxZ 0m
 config **.mobility.initFromDisplayString false
@@ -86,7 +85,6 @@ config warmup-period 0s
 config repeat 1
 config seed-set 0
 config **.routingRecorder.enabled false
-config **.scalar-recording false
 config **.vector-recording false
 config *.configurator.config "xmldoc(\"./demo.xml\")"
 config **.fbPeriod 40tti
@@ -95,6 +93,3434 @@ config **.pilotMode "\"ROBUST_CQI\""
 config **.targetBler 0.01
 config **.blerShift 5
 
+scalar RnisTest.upf.lo[0].lo rcvdPkFromHl:count 0
+scalar RnisTest.upf.lo[0].lo rcvdPkFromHl:sum(packetBytes) 0
+scalar RnisTest.upf.lo[0].lo passedUpPk:count 0
+scalar RnisTest.upf.lo[0].lo passedUpPk:sum(packetBytes) 0
+scalar RnisTest.upf.lo[0] packetDropInterfaceDown:count 0
+scalar RnisTest.upf.lo[0] packetDropInterfaceDown:sum(packetBytes) 0
+scalar RnisTest.upf.lo[0] packetDropNoCarrier:count 0
+scalar RnisTest.upf.lo[0] packetDropNoCarrier:sum(packetBytes) 0
+scalar RnisTest.upf.ppp[0].queue queueLength:last 0
+scalar RnisTest.upf.ppp[0].queue queueLength:max 0
+scalar RnisTest.upf.ppp[0].queue queueLength:timeavg 0
+scalar RnisTest.upf.ppp[0].queue queueBitLength:last 0
+scalar RnisTest.upf.ppp[0].queue queueBitLength:max 0
+scalar RnisTest.upf.ppp[0].queue queueBitLength:timeavg 0
+scalar RnisTest.upf.ppp[0].queue outgoingPackets:count 7
+scalar RnisTest.upf.ppp[0].queue outgoingPacketLengths:sum 9328
+scalar RnisTest.upf.ppp[0].queue incomingPackets:count 7
+scalar RnisTest.upf.ppp[0].queue incomingPacketLengths:sum 9328
+scalar RnisTest.upf.ppp[0].queue droppedPacketsQueueOverflow:count 0
+scalar RnisTest.upf.ppp[0].queue droppedPacketLengthsQueueOverflow:sum 0
+scalar RnisTest.upf.ppp[0].ppp transmissionState:timeavg 2.43e-08
+scalar RnisTest.upf.ppp[0].ppp rxPkOk:count 8
+scalar RnisTest.upf.ppp[0].ppp rxPkOk:sum(packetBytes) 1297
+scalar RnisTest.upf.ppp[0].ppp txPk:count 7
+scalar RnisTest.upf.ppp[0].ppp txPk:sum(packetBytes) 1215
+scalar RnisTest.upf.ppp[0].ppp rcvdPkFromHl:count 7
+scalar RnisTest.upf.ppp[0].ppp rcvdPkFromHl:sum(packetBytes) 1166
+scalar RnisTest.upf.ppp[0].ppp passedUpPk:count 8
+scalar RnisTest.upf.ppp[0].ppp passedUpPk:sum(packetBytes) 1241
+scalar RnisTest.upf.ppp[0].ppp packetDropIncorrectlyReceived:count 0
+scalar RnisTest.upf.ppp[0].ppp packetDropIncorrectlyReceived:sum(packetBytes) 0
+scalar RnisTest.upf.ppp[0].ppp packetDropInterfaceDown:count 0
+scalar RnisTest.upf.ppp[0].ppp packetDropInterfaceDown:sum(packetBytes) 0
+scalar RnisTest.upf.ppp[0] packetDropInterfaceDown:count 0
+scalar RnisTest.upf.ppp[0] packetDropInterfaceDown:sum(packetBytes) 0
+scalar RnisTest.upf.ppp[0] packetDropNoCarrier:count 0
+scalar RnisTest.upf.ppp[0] packetDropNoCarrier:sum(packetBytes) 0
+scalar RnisTest.upf.ipv4.ip packetDropAddressResolutionFailed:count 0
+scalar RnisTest.upf.ipv4.ip packetDropAddressResolutionFailed:sum(packetBytes) 0
+scalar RnisTest.upf.ipv4.ip packetDropHopLimitReached:count 0
+scalar RnisTest.upf.ipv4.ip packetDropHopLimitReached:sum(packetBytes) 0
+scalar RnisTest.upf.ipv4.ip packetDropForwardingDisabled:count 0
+scalar RnisTest.upf.ipv4.ip packetDropForwardingDisabled:sum(packetBytes) 0
+scalar RnisTest.upf.ipv4.ip packetDropLifetimeExpired:count 0
+scalar RnisTest.upf.ipv4.ip packetDropLifetimeExpired:sum(packetBytes) 0
+scalar RnisTest.upf.ipv4.ip packetDropNoInterfaceFound:count 0
+scalar RnisTest.upf.ipv4.ip packetDropNoInterfaceFound:sum(packetBytes) 0
+scalar RnisTest.upf.ipv4.ip packetDropNoRouteFound:count 0
+scalar RnisTest.upf.ipv4.ip packetDropNoRouteFound:sum(packetBytes) 0
+scalar RnisTest.upf.ipv4.ip packetDropUndefined:count 0
+scalar RnisTest.upf.ipv4.ip packetDropUndefined:sum(packetBytes) 0
+scalar RnisTest.upf.ipv4.arp arpResolutionFailed:count 0
+scalar RnisTest.upf.ipv4.arp arpResolutionCompleted:count 0
+scalar RnisTest.upf.ipv4.arp arpResolutionInitiated:count 0
+scalar RnisTest.upf.ipv4.arp arpReplySent:count 0
+scalar RnisTest.upf.ipv4.arp arpReplySent:sum(packetBytes) 0
+scalar RnisTest.upf.ipv4.arp arpRequestSent:count 0
+scalar RnisTest.upf.ipv4.arp arpRequestSent:sum(packetBytes) 0
+scalar RnisTest.upf.udp packetReceived:count 8
+scalar RnisTest.upf.udp packetReceived:sum(packetBytes) 1081
+scalar RnisTest.upf.udp packetSent:count 7
+scalar RnisTest.upf.udp packetSent:sum(packetBytes) 1026
+scalar RnisTest.upf.udp passedUpPk:count 8
+scalar RnisTest.upf.udp droppedPkWrongPort:count 0
+scalar RnisTest.upf.udp droppedPkBadChecksum:count 0
+scalar RnisTest.upf.dnPpp.queue queueLength:last 0
+scalar RnisTest.upf.dnPpp.queue queueLength:max 0
+scalar RnisTest.upf.dnPpp.queue queueLength:timeavg 0
+scalar RnisTest.upf.dnPpp.queue queueBitLength:last 0
+scalar RnisTest.upf.dnPpp.queue queueBitLength:max 0
+scalar RnisTest.upf.dnPpp.queue queueBitLength:timeavg 0
+scalar RnisTest.upf.dnPpp.queue outgoingPackets:count 8
+scalar RnisTest.upf.dnPpp.queue outgoingPacketLengths:sum 7112
+scalar RnisTest.upf.dnPpp.queue incomingPackets:count 8
+scalar RnisTest.upf.dnPpp.queue incomingPacketLengths:sum 7112
+scalar RnisTest.upf.dnPpp.queue droppedPacketsQueueOverflow:count 0
+scalar RnisTest.upf.dnPpp.queue droppedPacketLengthsQueueOverflow:sum 0
+scalar RnisTest.upf.dnPpp.ppp transmissionState:timeavg 1.89e-08
+scalar RnisTest.upf.dnPpp.ppp rxPkOk:count 7
+scalar RnisTest.upf.dnPpp.ppp rxPkOk:sum(packetBytes) 907
+scalar RnisTest.upf.dnPpp.ppp txPk:count 8
+scalar RnisTest.upf.dnPpp.ppp txPk:sum(packetBytes) 945
+scalar RnisTest.upf.dnPpp.ppp rcvdPkFromHl:count 8
+scalar RnisTest.upf.dnPpp.ppp rcvdPkFromHl:sum(packetBytes) 889
+scalar RnisTest.upf.dnPpp.ppp passedUpPk:count 7
+scalar RnisTest.upf.dnPpp.ppp passedUpPk:sum(packetBytes) 858
+scalar RnisTest.upf.dnPpp.ppp packetDropIncorrectlyReceived:count 0
+scalar RnisTest.upf.dnPpp.ppp packetDropIncorrectlyReceived:sum(packetBytes) 0
+scalar RnisTest.upf.dnPpp.ppp packetDropInterfaceDown:count 0
+scalar RnisTest.upf.dnPpp.ppp packetDropInterfaceDown:sum(packetBytes) 0
+scalar RnisTest.upf.dnPpp packetDropInterfaceDown:count 0
+scalar RnisTest.upf.dnPpp packetDropInterfaceDown:sum(packetBytes) 0
+scalar RnisTest.upf.dnPpp packetDropNoCarrier:count 0
+scalar RnisTest.upf.dnPpp packetDropNoCarrier:sum(packetBytes) 0
+scalar RnisTest.iUpf.lo[0].lo rcvdPkFromHl:count 0
+scalar RnisTest.iUpf.lo[0].lo rcvdPkFromHl:sum(packetBytes) 0
+scalar RnisTest.iUpf.lo[0].lo passedUpPk:count 0
+scalar RnisTest.iUpf.lo[0].lo passedUpPk:sum(packetBytes) 0
+scalar RnisTest.iUpf.lo[0] packetDropInterfaceDown:count 0
+scalar RnisTest.iUpf.lo[0] packetDropInterfaceDown:sum(packetBytes) 0
+scalar RnisTest.iUpf.lo[0] packetDropNoCarrier:count 0
+scalar RnisTest.iUpf.lo[0] packetDropNoCarrier:sum(packetBytes) 0
+scalar RnisTest.iUpf.ppp[0].queue queueLength:last 0
+scalar RnisTest.iUpf.ppp[0].queue queueLength:max 0
+scalar RnisTest.iUpf.ppp[0].queue queueLength:timeavg 0
+scalar RnisTest.iUpf.ppp[0].queue queueBitLength:last 0
+scalar RnisTest.iUpf.ppp[0].queue queueBitLength:max 0
+scalar RnisTest.iUpf.ppp[0].queue queueBitLength:timeavg 0
+scalar RnisTest.iUpf.ppp[0].queue outgoingPackets:count 8
+scalar RnisTest.iUpf.ppp[0].queue outgoingPacketLengths:sum 9928
+scalar RnisTest.iUpf.ppp[0].queue incomingPackets:count 8
+scalar RnisTest.iUpf.ppp[0].queue incomingPacketLengths:sum 9928
+scalar RnisTest.iUpf.ppp[0].queue droppedPacketsQueueOverflow:count 0
+scalar RnisTest.iUpf.ppp[0].queue droppedPacketLengthsQueueOverflow:sum 0
+scalar RnisTest.iUpf.ppp[0].ppp transmissionState:timeavg 2.594e-08
+scalar RnisTest.iUpf.ppp[0].ppp rxPkOk:count 7
+scalar RnisTest.iUpf.ppp[0].ppp rxPkOk:sum(packetBytes) 1215
+scalar RnisTest.iUpf.ppp[0].ppp txPk:count 8
+scalar RnisTest.iUpf.ppp[0].ppp txPk:sum(packetBytes) 1297
+scalar RnisTest.iUpf.ppp[0].ppp rcvdPkFromHl:count 8
+scalar RnisTest.iUpf.ppp[0].ppp rcvdPkFromHl:sum(packetBytes) 1241
+scalar RnisTest.iUpf.ppp[0].ppp passedUpPk:count 7
+scalar RnisTest.iUpf.ppp[0].ppp passedUpPk:sum(packetBytes) 1166
+scalar RnisTest.iUpf.ppp[0].ppp packetDropIncorrectlyReceived:count 0
+scalar RnisTest.iUpf.ppp[0].ppp packetDropIncorrectlyReceived:sum(packetBytes) 0
+scalar RnisTest.iUpf.ppp[0].ppp packetDropInterfaceDown:count 0
+scalar RnisTest.iUpf.ppp[0].ppp packetDropInterfaceDown:sum(packetBytes) 0
+scalar RnisTest.iUpf.ppp[0] packetDropInterfaceDown:count 0
+scalar RnisTest.iUpf.ppp[0] packetDropInterfaceDown:sum(packetBytes) 0
+scalar RnisTest.iUpf.ppp[0] packetDropNoCarrier:count 0
+scalar RnisTest.iUpf.ppp[0] packetDropNoCarrier:sum(packetBytes) 0
+scalar RnisTest.iUpf.ppp[1].queue queueLength:last 0
+scalar RnisTest.iUpf.ppp[1].queue queueLength:max 0
+scalar RnisTest.iUpf.ppp[1].queue queueLength:timeavg 0
+scalar RnisTest.iUpf.ppp[1].queue queueBitLength:last 0
+scalar RnisTest.iUpf.ppp[1].queue queueBitLength:max 0
+scalar RnisTest.iUpf.ppp[1].queue queueBitLength:timeavg 0
+scalar RnisTest.iUpf.ppp[1].queue outgoingPackets:count 39
+scalar RnisTest.iUpf.ppp[1].queue outgoingPacketLengths:sum 184336
+scalar RnisTest.iUpf.ppp[1].queue incomingPackets:count 39
+scalar RnisTest.iUpf.ppp[1].queue incomingPacketLengths:sum 184336
+scalar RnisTest.iUpf.ppp[1].queue droppedPacketsQueueOverflow:count 0
+scalar RnisTest.iUpf.ppp[1].queue droppedPacketLengthsQueueOverflow:sum 0
+scalar RnisTest.iUpf.ppp[1].ppp transmissionState:timeavg 4.663e-07
+scalar RnisTest.iUpf.ppp[1].ppp rxPkOk:count 9
+scalar RnisTest.iUpf.ppp[1].ppp rxPkOk:sum(packetBytes) 1396
+scalar RnisTest.iUpf.ppp[1].ppp txPk:count 39
+scalar RnisTest.iUpf.ppp[1].ppp txPk:sum(packetBytes) 23315
+scalar RnisTest.iUpf.ppp[1].ppp rcvdPkFromHl:count 39
+scalar RnisTest.iUpf.ppp[1].ppp rcvdPkFromHl:sum(packetBytes) 23042
+scalar RnisTest.iUpf.ppp[1].ppp passedUpPk:count 9
+scalar RnisTest.iUpf.ppp[1].ppp passedUpPk:sum(packetBytes) 1333
+scalar RnisTest.iUpf.ppp[1].ppp packetDropIncorrectlyReceived:count 0
+scalar RnisTest.iUpf.ppp[1].ppp packetDropIncorrectlyReceived:sum(packetBytes) 0
+scalar RnisTest.iUpf.ppp[1].ppp packetDropInterfaceDown:count 0
+scalar RnisTest.iUpf.ppp[1].ppp packetDropInterfaceDown:sum(packetBytes) 0
+scalar RnisTest.iUpf.ppp[1] packetDropInterfaceDown:count 0
+scalar RnisTest.iUpf.ppp[1] packetDropInterfaceDown:sum(packetBytes) 0
+scalar RnisTest.iUpf.ppp[1] packetDropNoCarrier:count 0
+scalar RnisTest.iUpf.ppp[1] packetDropNoCarrier:sum(packetBytes) 0
+scalar RnisTest.iUpf.ppp[2].queue queueLength:last 0
+scalar RnisTest.iUpf.ppp[2].queue queueLength:max 0
+scalar RnisTest.iUpf.ppp[2].queue queueLength:timeavg 0
+scalar RnisTest.iUpf.ppp[2].queue queueBitLength:last 0
+scalar RnisTest.iUpf.ppp[2].queue queueBitLength:max 0
+scalar RnisTest.iUpf.ppp[2].queue queueBitLength:timeavg 0
+scalar RnisTest.iUpf.ppp[2].queue outgoingPackets:count 1
+scalar RnisTest.iUpf.ppp[2].queue outgoingPacketLengths:sum 736
+scalar RnisTest.iUpf.ppp[2].queue incomingPackets:count 1
+scalar RnisTest.iUpf.ppp[2].queue incomingPacketLengths:sum 736
+scalar RnisTest.iUpf.ppp[2].queue droppedPacketsQueueOverflow:count 0
+scalar RnisTest.iUpf.ppp[2].queue droppedPacketLengthsQueueOverflow:sum 0
+scalar RnisTest.iUpf.ppp[2].ppp transmissionState:timeavg 1.9799999999999998e-09
+scalar RnisTest.iUpf.ppp[2].ppp rxPkOk:count 32
+scalar RnisTest.iUpf.ppp[2].ppp rxPkOk:sum(packetBytes) 22100
+scalar RnisTest.iUpf.ppp[2].ppp txPk:count 1
+scalar RnisTest.iUpf.ppp[2].ppp txPk:sum(packetBytes) 99
+scalar RnisTest.iUpf.ppp[2].ppp rcvdPkFromHl:count 1
+scalar RnisTest.iUpf.ppp[2].ppp rcvdPkFromHl:sum(packetBytes) 92
+scalar RnisTest.iUpf.ppp[2].ppp passedUpPk:count 32
+scalar RnisTest.iUpf.ppp[2].ppp passedUpPk:sum(packetBytes) 21876
+scalar RnisTest.iUpf.ppp[2].ppp packetDropIncorrectlyReceived:count 0
+scalar RnisTest.iUpf.ppp[2].ppp packetDropIncorrectlyReceived:sum(packetBytes) 0
+scalar RnisTest.iUpf.ppp[2].ppp packetDropInterfaceDown:count 0
+scalar RnisTest.iUpf.ppp[2].ppp packetDropInterfaceDown:sum(packetBytes) 0
+scalar RnisTest.iUpf.ppp[2] packetDropInterfaceDown:count 0
+scalar RnisTest.iUpf.ppp[2] packetDropInterfaceDown:sum(packetBytes) 0
+scalar RnisTest.iUpf.ppp[2] packetDropNoCarrier:count 0
+scalar RnisTest.iUpf.ppp[2] packetDropNoCarrier:sum(packetBytes) 0
+scalar RnisTest.iUpf.ipv4.ip packetDropAddressResolutionFailed:count 0
+scalar RnisTest.iUpf.ipv4.ip packetDropAddressResolutionFailed:sum(packetBytes) 0
+scalar RnisTest.iUpf.ipv4.ip packetDropHopLimitReached:count 0
+scalar RnisTest.iUpf.ipv4.ip packetDropHopLimitReached:sum(packetBytes) 0
+scalar RnisTest.iUpf.ipv4.ip packetDropForwardingDisabled:count 0
+scalar RnisTest.iUpf.ipv4.ip packetDropForwardingDisabled:sum(packetBytes) 0
+scalar RnisTest.iUpf.ipv4.ip packetDropLifetimeExpired:count 0
+scalar RnisTest.iUpf.ipv4.ip packetDropLifetimeExpired:sum(packetBytes) 0
+scalar RnisTest.iUpf.ipv4.ip packetDropNoInterfaceFound:count 0
+scalar RnisTest.iUpf.ipv4.ip packetDropNoInterfaceFound:sum(packetBytes) 0
+scalar RnisTest.iUpf.ipv4.ip packetDropNoRouteFound:count 0
+scalar RnisTest.iUpf.ipv4.ip packetDropNoRouteFound:sum(packetBytes) 0
+scalar RnisTest.iUpf.ipv4.ip packetDropUndefined:count 0
+scalar RnisTest.iUpf.ipv4.ip packetDropUndefined:sum(packetBytes) 0
+scalar RnisTest.iUpf.ipv4.arp arpResolutionFailed:count 0
+scalar RnisTest.iUpf.ipv4.arp arpResolutionCompleted:count 0
+scalar RnisTest.iUpf.ipv4.arp arpResolutionInitiated:count 0
+scalar RnisTest.iUpf.ipv4.arp arpReplySent:count 0
+scalar RnisTest.iUpf.ipv4.arp arpReplySent:sum(packetBytes) 0
+scalar RnisTest.iUpf.ipv4.arp arpRequestSent:count 0
+scalar RnisTest.iUpf.ipv4.arp arpRequestSent:sum(packetBytes) 0
+scalar RnisTest.iUpf.udp packetReceived:count 0
+scalar RnisTest.iUpf.udp packetReceived:sum(packetBytes) 0
+scalar RnisTest.iUpf.udp packetSent:count 0
+scalar RnisTest.iUpf.udp packetSent:sum(packetBytes) 0
+scalar RnisTest.iUpf.udp passedUpPk:count 0
+scalar RnisTest.iUpf.udp droppedPkWrongPort:count 0
+scalar RnisTest.iUpf.udp droppedPkBadChecksum:count 0
+scalar RnisTest.iUpf.dnPpp.queue queueLength:last 0
+scalar RnisTest.iUpf.dnPpp.queue queueLength:max 0
+scalar RnisTest.iUpf.dnPpp.queue queueLength:timeavg 0
+scalar RnisTest.iUpf.dnPpp.queue queueBitLength:last 0
+scalar RnisTest.iUpf.dnPpp.queue queueBitLength:max 0
+scalar RnisTest.iUpf.dnPpp.queue queueBitLength:timeavg 0
+scalar RnisTest.iUpf.dnPpp.queue outgoingPackets:count 0
+scalar RnisTest.iUpf.dnPpp.queue outgoingPacketLengths:sum 0
+scalar RnisTest.iUpf.dnPpp.queue incomingPackets:count 0
+scalar RnisTest.iUpf.dnPpp.queue incomingPacketLengths:sum 0
+scalar RnisTest.iUpf.dnPpp.queue droppedPacketsQueueOverflow:count 0
+scalar RnisTest.iUpf.dnPpp.queue droppedPacketLengthsQueueOverflow:sum 0
+scalar RnisTest.iUpf.dnPpp.ppp transmissionState:timeavg 0
+scalar RnisTest.iUpf.dnPpp.ppp rxPkOk:count 0
+scalar RnisTest.iUpf.dnPpp.ppp rxPkOk:sum(packetBytes) 0
+scalar RnisTest.iUpf.dnPpp.ppp txPk:count 0
+scalar RnisTest.iUpf.dnPpp.ppp txPk:sum(packetBytes) 0
+scalar RnisTest.iUpf.dnPpp.ppp rcvdPkFromHl:count 0
+scalar RnisTest.iUpf.dnPpp.ppp rcvdPkFromHl:sum(packetBytes) 0
+scalar RnisTest.iUpf.dnPpp.ppp passedUpPk:count 0
+scalar RnisTest.iUpf.dnPpp.ppp passedUpPk:sum(packetBytes) 0
+scalar RnisTest.iUpf.dnPpp.ppp packetDropIncorrectlyReceived:count 0
+scalar RnisTest.iUpf.dnPpp.ppp packetDropIncorrectlyReceived:sum(packetBytes) 0
+scalar RnisTest.iUpf.dnPpp.ppp packetDropInterfaceDown:count 0
+scalar RnisTest.iUpf.dnPpp.ppp packetDropInterfaceDown:sum(packetBytes) 0
+scalar RnisTest.iUpf.dnPpp packetDropInterfaceDown:count 0
+scalar RnisTest.iUpf.dnPpp packetDropInterfaceDown:sum(packetBytes) 0
+scalar RnisTest.iUpf.dnPpp packetDropNoCarrier:count 0
+scalar RnisTest.iUpf.dnPpp packetDropNoCarrier:sum(packetBytes) 0
+scalar RnisTest.gNodeB1.cellularNic.rlcMux rlcPduThroughputUl:simu5g_rateavg nan
+scalar RnisTest.gNodeB1.cellularNic.rlcMux rlcPduThroughputDl:simu5g_rateavg nan
+scalar RnisTest.gNodeB1.cellularNic.rlcMux rlcPduDelayUl:mean nan
+scalar RnisTest.gNodeB1.cellularNic.rlcMux rlcPduDelayDl:mean nan
+scalar RnisTest.gNodeB1.cellularNic.rlcMux rlcThroughputUl:simu5g_rateavg nan
+scalar RnisTest.gNodeB1.cellularNic.rlcMux rlcThroughputDl:simu5g_rateavg nan
+scalar RnisTest.gNodeB1.cellularNic.rlcMux rlcDelayUl:mean nan
+scalar RnisTest.gNodeB1.cellularNic.rlcMux rlcDelayDl:mean nan
+scalar RnisTest.gNodeB1.cellularNic.rlcMux sentPacketToLowerLayer:count 78
+scalar RnisTest.gNodeB1.cellularNic.rlcMux sentPacketToLowerLayer:sum(packetBytes) 42769
+scalar RnisTest.gNodeB1.cellularNic.rlcMux receivedPacketFromLowerLayer:count 12
+scalar RnisTest.gNodeB1.cellularNic.rlcMux receivedPacketFromLowerLayer:sum(packetBytes) 970
+scalar RnisTest.gNodeB1.cellularNic.mac avgServedBlocksUl:mean 0.000275
+scalar RnisTest.gNodeB1.cellularNic.mac avgServedBlocksDl:mean 0.0041
+scalar RnisTest.gNodeB1.cellularNic.mac harqTxAttemptsUl:mean nan
+scalar RnisTest.gNodeB1.cellularNic.mac harqTxAttemptsDl:mean nan
+scalar RnisTest.gNodeB1.cellularNic.mac harqErrorRate_4th_Ul:mean nan
+scalar RnisTest.gNodeB1.cellularNic.mac harqErrorRate_4th_Dl:mean nan
+scalar RnisTest.gNodeB1.cellularNic.mac harqErrorRate_3rd_Ul:mean nan
+scalar RnisTest.gNodeB1.cellularNic.mac harqErrorRate_3rd_Dl:mean nan
+scalar RnisTest.gNodeB1.cellularNic.mac harqErrorRate_2nd_Ul:mean nan
+scalar RnisTest.gNodeB1.cellularNic.mac harqErrorRate_2nd_Dl:mean nan
+scalar RnisTest.gNodeB1.cellularNic.mac harqErrorRate_1st_Ul:mean nan
+scalar RnisTest.gNodeB1.cellularNic.mac harqErrorRate_1st_Dl:mean nan
+scalar RnisTest.gNodeB1.cellularNic.mac harqErrorRateUl:mean nan
+scalar RnisTest.gNodeB1.cellularNic.mac harqErrorRateDl:mean nan
+scalar RnisTest.gNodeB1.cellularNic.mac macCellPacketLossUl:mean 0
+scalar RnisTest.gNodeB1.cellularNic.mac macCellPacketLossDl:mean 0
+scalar RnisTest.gNodeB1.cellularNic.mac macPacketLossUl:mean nan
+scalar RnisTest.gNodeB1.cellularNic.mac macPacketLossDl:mean nan
+scalar RnisTest.gNodeB1.cellularNic.mac macThroughputUl:simu5g_rateavg nan
+scalar RnisTest.gNodeB1.cellularNic.mac macThroughputDl:simu5g_rateavg nan
+scalar RnisTest.gNodeB1.cellularNic.mac macDelayUl:mean nan
+scalar RnisTest.gNodeB1.cellularNic.mac macDelayDl:mean nan
+scalar RnisTest.gNodeB1.cellularNic.mac sentPacketToLowerLayer:count 64
+scalar RnisTest.gNodeB1.cellularNic.mac sentPacketToLowerLayer:sum(packetBytes) 21505
+scalar RnisTest.gNodeB1.cellularNic.mac sentPacketToUpperLayer:count 51
+scalar RnisTest.gNodeB1.cellularNic.mac sentPacketToUpperLayer:sum(packetBytes) 1009
+scalar RnisTest.gNodeB1.cellularNic.mac receivedPacketFromLowerLayer:count 1054
+scalar RnisTest.gNodeB1.cellularNic.mac receivedPacketFromLowerLayer:sum(packetBytes) 2034
+scalar RnisTest.gNodeB1.cellularNic.mac receivedPacketFromUpperLayer:count 78
+scalar RnisTest.gNodeB1.cellularNic.mac receivedPacketFromUpperLayer:sum(packetBytes) 42769
+scalar RnisTest.gNodeB1.cellularNic.mac macBufferOverFlowUl:mean nan
+scalar RnisTest.gNodeB1.cellularNic.mac macBufferOverFlowDl:mean nan
+scalar RnisTest.gNodeB1.cellularNic.radio.receiver measuredSinrUl:mean nan
+scalar RnisTest.gNodeB1.cellularNic.radio.receiver measuredSinrDl:mean nan
+scalar RnisTest.gNodeB1.cellularNic.radio.receiver rcvdSinrUl:mean nan
+scalar RnisTest.gNodeB1.cellularNic.radio.receiver rcvdSinrDl:mean nan
+scalar RnisTest.gNodeB1.cellularNic.rlc-um-2049-1.tx wastedGrantedBytes:sum 0
+scalar RnisTest.gNodeB1.cellularNic.rlc-um-2049-1.tx sentPacketToLowerLayer:count 7
+scalar RnisTest.gNodeB1.cellularNic.rlc-um-2049-1.tx sentPacketToLowerLayer:sum(packetBytes) 872
+scalar RnisTest.gNodeB1.cellularNic.rlc-um-2049-1.tx receivedPacketFromUpperLayer:count 7
+scalar RnisTest.gNodeB1.cellularNic.rlc-um-2049-1.tx receivedPacketFromUpperLayer:sum(packetBytes) 865
+scalar RnisTest.gNodeB1.cellularNic.rlc-um-2049-1.rx rlcPduThroughputUl:simu5g_rateavg 39.139792559041865
+scalar RnisTest.gNodeB1.cellularNic.rlc-um-2049-1.rx rlcPduThroughputDl:simu5g_rateavg nan
+scalar RnisTest.gNodeB1.cellularNic.rlc-um-2049-1.rx rlcPduDelayUl:mean 0.004
+scalar RnisTest.gNodeB1.cellularNic.rlc-um-2049-1.rx rlcPduDelayDl:mean nan
+scalar RnisTest.gNodeB1.cellularNic.rlc-um-2049-1.rx rlcThroughputUl:simu5g_rateavg 40.94712666240336
+scalar RnisTest.gNodeB1.cellularNic.rlc-um-2049-1.rx rlcThroughputDl:simu5g_rateavg nan
+scalar RnisTest.gNodeB1.cellularNic.rlc-um-2049-1.rx rlcDelayUl:mean 0.010374999999999999
+scalar RnisTest.gNodeB1.cellularNic.rlc-um-2049-1.rx rlcDelayDl:mean nan
+scalar RnisTest.gNodeB1.cellularNic.rlc-um-2049-1.rx sentPacketToUpperLayer:count 8
+scalar RnisTest.gNodeB1.cellularNic.rlc-um-2049-1.rx sentPacketToUpperLayer:sum(packetBytes) 897
+scalar RnisTest.gNodeB1.cellularNic.rlc-um-2049-1.rx receivedPacketFromLowerLayer:count 11
+scalar RnisTest.gNodeB1.cellularNic.rlc-um-2049-1.rx receivedPacketFromLowerLayer:sum(packetBytes) 920
+scalar RnisTest.gNodeB1.cellularNic.rlc-um-2049-2.tx wastedGrantedBytes:sum 0
+scalar RnisTest.gNodeB1.cellularNic.rlc-um-2049-2.tx sentPacketToLowerLayer:count 32
+scalar RnisTest.gNodeB1.cellularNic.rlc-um-2049-2.tx sentPacketToLowerLayer:sum(packetBytes) 20532
+scalar RnisTest.gNodeB1.cellularNic.rlc-um-2049-2.tx receivedPacketFromUpperLayer:count 32
+scalar RnisTest.gNodeB1.cellularNic.rlc-um-2049-2.tx receivedPacketFromUpperLayer:sum(packetBytes) 20500
+scalar RnisTest.gNodeB1.cellularNic.rlc-um-2049-2.rx rlcPduThroughputUl:simu5g_rateavg 43.55400696864112
+scalar RnisTest.gNodeB1.cellularNic.rlc-um-2049-2.rx rlcPduThroughputDl:simu5g_rateavg nan
+scalar RnisTest.gNodeB1.cellularNic.rlc-um-2049-2.rx rlcPduDelayUl:mean 0.004
+scalar RnisTest.gNodeB1.cellularNic.rlc-um-2049-2.rx rlcPduDelayDl:mean nan
+scalar RnisTest.gNodeB1.cellularNic.rlc-um-2049-2.rx rlcThroughputUl:simu5g_rateavg 42.6829268292683
+scalar RnisTest.gNodeB1.cellularNic.rlc-um-2049-2.rx rlcThroughputDl:simu5g_rateavg nan
+scalar RnisTest.gNodeB1.cellularNic.rlc-um-2049-2.rx rlcDelayUl:mean 0.004
+scalar RnisTest.gNodeB1.cellularNic.rlc-um-2049-2.rx rlcDelayDl:mean nan
+scalar RnisTest.gNodeB1.cellularNic.rlc-um-2049-2.rx sentPacketToUpperLayer:count 1
+scalar RnisTest.gNodeB1.cellularNic.rlc-um-2049-2.rx sentPacketToUpperLayer:sum(packetBytes) 49
+scalar RnisTest.gNodeB1.cellularNic.rlc-um-2049-2.rx receivedPacketFromLowerLayer:count 1
+scalar RnisTest.gNodeB1.cellularNic.rlc-um-2049-2.rx receivedPacketFromLowerLayer:sum(packetBytes) 50
+scalar RnisTest.gNodeB1.cellularNic packetDropInterfaceDown:count 0
+scalar RnisTest.gNodeB1.cellularNic packetDropInterfaceDown:sum(packetBytes) 0
+scalar RnisTest.gNodeB1.cellularNic packetDropNoCarrier:count 0
+scalar RnisTest.gNodeB1.cellularNic packetDropNoCarrier:sum(packetBytes) 0
+scalar RnisTest.gNodeB1.pppIf.queue queueLength:last 0
+scalar RnisTest.gNodeB1.pppIf.queue queueLength:max 1
+scalar RnisTest.gNodeB1.pppIf.queue queueLength:timeavg 1.8200000000000001e-09
+scalar RnisTest.gNodeB1.pppIf.queue queueBitLength:last 0
+scalar RnisTest.gNodeB1.pppIf.queue queueBitLength:max 736
+scalar RnisTest.gNodeB1.pppIf.queue queueBitLength:timeavg 1.33952e-06
+scalar RnisTest.gNodeB1.pppIf.queue outgoingPackets:count 9
+scalar RnisTest.gNodeB1.pppIf.queue outgoingPacketLengths:sum 10664
+scalar RnisTest.gNodeB1.pppIf.queue incomingPackets:count 9
+scalar RnisTest.gNodeB1.pppIf.queue incomingPacketLengths:sum 10664
+scalar RnisTest.gNodeB1.pppIf.queue droppedPacketsQueueOverflow:count 0
+scalar RnisTest.gNodeB1.pppIf.queue droppedPacketLengthsQueueOverflow:sum 0
+scalar RnisTest.gNodeB1.pppIf.ppp transmissionState:timeavg 2.792e-08
+scalar RnisTest.gNodeB1.pppIf.ppp rxPkOk:count 39
+scalar RnisTest.gNodeB1.pppIf.ppp rxPkOk:sum(packetBytes) 23315
+scalar RnisTest.gNodeB1.pppIf.ppp txPk:count 9
+scalar RnisTest.gNodeB1.pppIf.ppp txPk:sum(packetBytes) 1396
+scalar RnisTest.gNodeB1.pppIf.ppp rcvdPkFromHl:count 9
+scalar RnisTest.gNodeB1.pppIf.ppp rcvdPkFromHl:sum(packetBytes) 1333
+scalar RnisTest.gNodeB1.pppIf.ppp passedUpPk:count 39
+scalar RnisTest.gNodeB1.pppIf.ppp passedUpPk:sum(packetBytes) 23042
+scalar RnisTest.gNodeB1.pppIf.ppp packetDropIncorrectlyReceived:count 0
+scalar RnisTest.gNodeB1.pppIf.ppp packetDropIncorrectlyReceived:sum(packetBytes) 0
+scalar RnisTest.gNodeB1.pppIf.ppp packetDropInterfaceDown:count 0
+scalar RnisTest.gNodeB1.pppIf.ppp packetDropInterfaceDown:sum(packetBytes) 0
+scalar RnisTest.gNodeB1.pppIf packetDropInterfaceDown:count 0
+scalar RnisTest.gNodeB1.pppIf packetDropInterfaceDown:sum(packetBytes) 0
+scalar RnisTest.gNodeB1.pppIf packetDropNoCarrier:count 0
+scalar RnisTest.gNodeB1.pppIf packetDropNoCarrier:sum(packetBytes) 0
+scalar RnisTest.gNodeB1.pppMEHostIf.queue queueLength:last 0
+scalar RnisTest.gNodeB1.pppMEHostIf.queue queueLength:max 0
+scalar RnisTest.gNodeB1.pppMEHostIf.queue queueLength:timeavg 0
+scalar RnisTest.gNodeB1.pppMEHostIf.queue queueBitLength:last 0
+scalar RnisTest.gNodeB1.pppMEHostIf.queue queueBitLength:max 0
+scalar RnisTest.gNodeB1.pppMEHostIf.queue queueBitLength:timeavg 0
+scalar RnisTest.gNodeB1.pppMEHostIf.queue outgoingPackets:count 0
+scalar RnisTest.gNodeB1.pppMEHostIf.queue outgoingPacketLengths:sum 0
+scalar RnisTest.gNodeB1.pppMEHostIf.queue incomingPackets:count 0
+scalar RnisTest.gNodeB1.pppMEHostIf.queue incomingPacketLengths:sum 0
+scalar RnisTest.gNodeB1.pppMEHostIf.queue droppedPacketsQueueOverflow:count 0
+scalar RnisTest.gNodeB1.pppMEHostIf.queue droppedPacketLengthsQueueOverflow:sum 0
+scalar RnisTest.gNodeB1.pppMEHostIf.ppp transmissionState:timeavg 0
+scalar RnisTest.gNodeB1.pppMEHostIf.ppp rxPkOk:count 0
+scalar RnisTest.gNodeB1.pppMEHostIf.ppp rxPkOk:sum(packetBytes) 0
+scalar RnisTest.gNodeB1.pppMEHostIf.ppp txPk:count 0
+scalar RnisTest.gNodeB1.pppMEHostIf.ppp txPk:sum(packetBytes) 0
+scalar RnisTest.gNodeB1.pppMEHostIf.ppp rcvdPkFromHl:count 0
+scalar RnisTest.gNodeB1.pppMEHostIf.ppp rcvdPkFromHl:sum(packetBytes) 0
+scalar RnisTest.gNodeB1.pppMEHostIf.ppp passedUpPk:count 0
+scalar RnisTest.gNodeB1.pppMEHostIf.ppp passedUpPk:sum(packetBytes) 0
+scalar RnisTest.gNodeB1.pppMEHostIf.ppp packetDropIncorrectlyReceived:count 0
+scalar RnisTest.gNodeB1.pppMEHostIf.ppp packetDropIncorrectlyReceived:sum(packetBytes) 0
+scalar RnisTest.gNodeB1.pppMEHostIf.ppp packetDropInterfaceDown:count 0
+scalar RnisTest.gNodeB1.pppMEHostIf.ppp packetDropInterfaceDown:sum(packetBytes) 0
+scalar RnisTest.gNodeB1.pppMEHostIf packetDropInterfaceDown:count 0
+scalar RnisTest.gNodeB1.pppMEHostIf packetDropInterfaceDown:sum(packetBytes) 0
+scalar RnisTest.gNodeB1.pppMEHostIf packetDropNoCarrier:count 0
+scalar RnisTest.gNodeB1.pppMEHostIf packetDropNoCarrier:sum(packetBytes) 0
+scalar RnisTest.gNodeB1.ipv4.ip packetDropAddressResolutionFailed:count 0
+scalar RnisTest.gNodeB1.ipv4.ip packetDropAddressResolutionFailed:sum(packetBytes) 0
+scalar RnisTest.gNodeB1.ipv4.ip packetDropHopLimitReached:count 0
+scalar RnisTest.gNodeB1.ipv4.ip packetDropHopLimitReached:sum(packetBytes) 0
+scalar RnisTest.gNodeB1.ipv4.ip packetDropForwardingDisabled:count 0
+scalar RnisTest.gNodeB1.ipv4.ip packetDropForwardingDisabled:sum(packetBytes) 0
+scalar RnisTest.gNodeB1.ipv4.ip packetDropLifetimeExpired:count 0
+scalar RnisTest.gNodeB1.ipv4.ip packetDropLifetimeExpired:sum(packetBytes) 0
+scalar RnisTest.gNodeB1.ipv4.ip packetDropNoInterfaceFound:count 0
+scalar RnisTest.gNodeB1.ipv4.ip packetDropNoInterfaceFound:sum(packetBytes) 0
+scalar RnisTest.gNodeB1.ipv4.ip packetDropNoRouteFound:count 0
+scalar RnisTest.gNodeB1.ipv4.ip packetDropNoRouteFound:sum(packetBytes) 0
+scalar RnisTest.gNodeB1.ipv4.ip packetDropUndefined:count 0
+scalar RnisTest.gNodeB1.ipv4.ip packetDropUndefined:sum(packetBytes) 0
+scalar RnisTest.gNodeB1.ipv4.arp arpResolutionFailed:count 0
+scalar RnisTest.gNodeB1.ipv4.arp arpResolutionCompleted:count 0
+scalar RnisTest.gNodeB1.ipv4.arp arpResolutionInitiated:count 0
+scalar RnisTest.gNodeB1.ipv4.arp arpReplySent:count 0
+scalar RnisTest.gNodeB1.ipv4.arp arpReplySent:sum(packetBytes) 0
+scalar RnisTest.gNodeB1.ipv4.arp arpRequestSent:count 0
+scalar RnisTest.gNodeB1.ipv4.arp arpRequestSent:sum(packetBytes) 0
+scalar RnisTest.gNodeB1.udp packetReceived:count 39
+scalar RnisTest.gNodeB1.udp packetReceived:sum(packetBytes) 22262
+scalar RnisTest.gNodeB1.udp packetSent:count 9
+scalar RnisTest.gNodeB1.udp packetSent:sum(packetBytes) 1153
+scalar RnisTest.gNodeB1.udp passedUpPk:count 39
+scalar RnisTest.gNodeB1.udp droppedPkWrongPort:count 0
+scalar RnisTest.gNodeB1.udp droppedPkBadChecksum:count 0
+scalar RnisTest.gNodeB1.sctp "Packets Received" 0
+scalar RnisTest.gNodeB1.sctp "Packets Dropped" 0
+scalar RnisTest.gNodeB1.sctp "Number of PacketDrop Reports" 0
+scalar RnisTest.gNodeB1.sctp RTXMethod 0
+scalar RnisTest.ue[0].lo[0].lo rcvdPkFromHl:count 4
+scalar RnisTest.ue[0].lo[0].lo rcvdPkFromHl:sum(packetBytes) 161
+scalar RnisTest.ue[0].lo[0].lo passedUpPk:count 4
+scalar RnisTest.ue[0].lo[0].lo passedUpPk:sum(packetBytes) 161
+scalar RnisTest.ue[0].lo[0] packetDropInterfaceDown:count 0
+scalar RnisTest.ue[0].lo[0] packetDropInterfaceDown:sum(packetBytes) 0
+scalar RnisTest.ue[0].lo[0] packetDropNoCarrier:count 0
+scalar RnisTest.ue[0].lo[0] packetDropNoCarrier:sum(packetBytes) 0
+scalar RnisTest.ue[0].ipv4.ip packetDropAddressResolutionFailed:count 0
+scalar RnisTest.ue[0].ipv4.ip packetDropAddressResolutionFailed:sum(packetBytes) 0
+scalar RnisTest.ue[0].ipv4.ip packetDropHopLimitReached:count 0
+scalar RnisTest.ue[0].ipv4.ip packetDropHopLimitReached:sum(packetBytes) 0
+scalar RnisTest.ue[0].ipv4.ip packetDropForwardingDisabled:count 0
+scalar RnisTest.ue[0].ipv4.ip packetDropForwardingDisabled:sum(packetBytes) 0
+scalar RnisTest.ue[0].ipv4.ip packetDropLifetimeExpired:count 0
+scalar RnisTest.ue[0].ipv4.ip packetDropLifetimeExpired:sum(packetBytes) 0
+scalar RnisTest.ue[0].ipv4.ip packetDropNoInterfaceFound:count 0
+scalar RnisTest.ue[0].ipv4.ip packetDropNoInterfaceFound:sum(packetBytes) 0
+scalar RnisTest.ue[0].ipv4.ip packetDropNoRouteFound:count 0
+scalar RnisTest.ue[0].ipv4.ip packetDropNoRouteFound:sum(packetBytes) 0
+scalar RnisTest.ue[0].ipv4.ip packetDropUndefined:count 0
+scalar RnisTest.ue[0].ipv4.ip packetDropUndefined:sum(packetBytes) 0
+scalar RnisTest.ue[0].ipv4.arp arpResolutionFailed:count 0
+scalar RnisTest.ue[0].ipv4.arp arpResolutionCompleted:count 0
+scalar RnisTest.ue[0].ipv4.arp arpResolutionInitiated:count 0
+scalar RnisTest.ue[0].ipv4.arp arpReplySent:count 0
+scalar RnisTest.ue[0].ipv4.arp arpReplySent:sum(packetBytes) 0
+scalar RnisTest.ue[0].ipv4.arp arpRequestSent:count 0
+scalar RnisTest.ue[0].ipv4.arp arpRequestSent:sum(packetBytes) 0
+scalar RnisTest.ue[0].udp packetReceived:count 36
+scalar RnisTest.ue[0].udp packetReceived:sum(packetBytes) 19909
+scalar RnisTest.ue[0].udp packetSent:count 5
+scalar RnisTest.ue[0].udp packetSent:sum(packetBytes) 109
+scalar RnisTest.ue[0].udp passedUpPk:count 36
+scalar RnisTest.ue[0].udp droppedPkWrongPort:count 0
+scalar RnisTest.ue[0].udp droppedPkBadChecksum:count 0
+scalar RnisTest.ue[0].cellularNic.rlcMux rlcPduThroughputUl:simu5g_rateavg nan
+scalar RnisTest.ue[0].cellularNic.rlcMux rlcPduThroughputDl:simu5g_rateavg nan
+scalar RnisTest.ue[0].cellularNic.rlcMux rlcPduDelayUl:mean nan
+scalar RnisTest.ue[0].cellularNic.rlcMux rlcPduDelayDl:mean nan
+scalar RnisTest.ue[0].cellularNic.rlcMux rlcThroughputUl:simu5g_rateavg nan
+scalar RnisTest.ue[0].cellularNic.rlcMux rlcThroughputDl:simu5g_rateavg nan
+scalar RnisTest.ue[0].cellularNic.rlcMux rlcDelayUl:mean nan
+scalar RnisTest.ue[0].cellularNic.rlcMux rlcDelayDl:mean nan
+scalar RnisTest.ue[0].cellularNic.rlcMux sentPacketToLowerLayer:count 0
+scalar RnisTest.ue[0].cellularNic.rlcMux sentPacketToLowerLayer:sum(packetBytes) 0
+scalar RnisTest.ue[0].cellularNic.rlcMux receivedPacketFromLowerLayer:count 0
+scalar RnisTest.ue[0].cellularNic.rlcMux receivedPacketFromLowerLayer:sum(packetBytes) 0
+scalar RnisTest.ue[0].cellularNic.mac harqTxAttemptsUl:mean nan
+scalar RnisTest.ue[0].cellularNic.mac harqTxAttemptsDl:mean nan
+scalar RnisTest.ue[0].cellularNic.mac harqErrorRate_4th_Ul:mean nan
+scalar RnisTest.ue[0].cellularNic.mac harqErrorRate_4th_Dl:mean nan
+scalar RnisTest.ue[0].cellularNic.mac harqErrorRate_3rd_Ul:mean nan
+scalar RnisTest.ue[0].cellularNic.mac harqErrorRate_3rd_Dl:mean nan
+scalar RnisTest.ue[0].cellularNic.mac harqErrorRate_2nd_Ul:mean nan
+scalar RnisTest.ue[0].cellularNic.mac harqErrorRate_2nd_Dl:mean nan
+scalar RnisTest.ue[0].cellularNic.mac harqErrorRate_1st_Ul:mean nan
+scalar RnisTest.ue[0].cellularNic.mac harqErrorRate_1st_Dl:mean nan
+scalar RnisTest.ue[0].cellularNic.mac harqErrorRateUl:mean nan
+scalar RnisTest.ue[0].cellularNic.mac harqErrorRateDl:mean nan
+scalar RnisTest.ue[0].cellularNic.mac macCellPacketLossUl:mean nan
+scalar RnisTest.ue[0].cellularNic.mac macCellPacketLossDl:mean nan
+scalar RnisTest.ue[0].cellularNic.mac macPacketLossUl:mean nan
+scalar RnisTest.ue[0].cellularNic.mac macPacketLossDl:mean nan
+scalar RnisTest.ue[0].cellularNic.mac macThroughputUl:simu5g_rateavg nan
+scalar RnisTest.ue[0].cellularNic.mac macThroughputDl:simu5g_rateavg nan
+scalar RnisTest.ue[0].cellularNic.mac macDelayUl:mean nan
+scalar RnisTest.ue[0].cellularNic.mac macDelayDl:mean nan
+scalar RnisTest.ue[0].cellularNic.mac sentPacketToLowerLayer:count 0
+scalar RnisTest.ue[0].cellularNic.mac sentPacketToLowerLayer:sum(packetBytes) 0
+scalar RnisTest.ue[0].cellularNic.mac sentPacketToUpperLayer:count 0
+scalar RnisTest.ue[0].cellularNic.mac sentPacketToUpperLayer:sum(packetBytes) 0
+scalar RnisTest.ue[0].cellularNic.mac receivedPacketFromLowerLayer:count 0
+scalar RnisTest.ue[0].cellularNic.mac receivedPacketFromLowerLayer:sum(packetBytes) 0
+scalar RnisTest.ue[0].cellularNic.mac receivedPacketFromUpperLayer:count 0
+scalar RnisTest.ue[0].cellularNic.mac receivedPacketFromUpperLayer:sum(packetBytes) 0
+scalar RnisTest.ue[0].cellularNic.mac macBufferOverFlowUl:mean nan
+scalar RnisTest.ue[0].cellularNic.mac macBufferOverFlowDl:mean nan
+scalar RnisTest.ue[0].cellularNic.phy distance:mean nan
+scalar RnisTest.ue[0].cellularNic.phy averageCqiUl:mean nan
+scalar RnisTest.ue[0].cellularNic.phy averageCqiUl:count 0
+scalar RnisTest.ue[0].cellularNic.phy averageCqiDl:mean nan
+scalar RnisTest.ue[0].cellularNic.phy averageCqiDl:count 0
+scalar RnisTest.ue[0].cellularNic.radio.receiver measuredSinrUl:mean nan
+scalar RnisTest.ue[0].cellularNic.radio.receiver measuredSinrDl:mean nan
+scalar RnisTest.ue[0].cellularNic.radio.receiver rcvdSinrUl:mean nan
+scalar RnisTest.ue[0].cellularNic.radio.receiver rcvdSinrDl:mean nan
+scalar RnisTest.ue[0].cellularNic.nrRlcMux rlcPduThroughputUl:simu5g_rateavg nan
+scalar RnisTest.ue[0].cellularNic.nrRlcMux rlcPduThroughputDl:simu5g_rateavg nan
+scalar RnisTest.ue[0].cellularNic.nrRlcMux rlcPduDelayUl:mean nan
+scalar RnisTest.ue[0].cellularNic.nrRlcMux rlcPduDelayDl:mean nan
+scalar RnisTest.ue[0].cellularNic.nrRlcMux rlcThroughputUl:simu5g_rateavg nan
+scalar RnisTest.ue[0].cellularNic.nrRlcMux rlcThroughputDl:simu5g_rateavg nan
+scalar RnisTest.ue[0].cellularNic.nrRlcMux rlcDelayUl:mean nan
+scalar RnisTest.ue[0].cellularNic.nrRlcMux rlcDelayDl:mean nan
+scalar RnisTest.ue[0].cellularNic.nrRlcMux sentPacketToLowerLayer:count 21
+scalar RnisTest.ue[0].cellularNic.nrRlcMux sentPacketToLowerLayer:sum(packetBytes) 1916
+scalar RnisTest.ue[0].cellularNic.nrRlcMux receivedPacketFromLowerLayer:count 39
+scalar RnisTest.ue[0].cellularNic.nrRlcMux receivedPacketFromLowerLayer:sum(packetBytes) 21404
+scalar RnisTest.ue[0].cellularNic.nrMac harqTxAttemptsUl:mean 1
+scalar RnisTest.ue[0].cellularNic.nrMac harqTxAttemptsDl:mean 1
+scalar RnisTest.ue[0].cellularNic.nrMac harqErrorRate_4th_Ul:mean nan
+scalar RnisTest.ue[0].cellularNic.nrMac harqErrorRate_4th_Dl:mean nan
+scalar RnisTest.ue[0].cellularNic.nrMac harqErrorRate_3rd_Ul:mean nan
+scalar RnisTest.ue[0].cellularNic.nrMac harqErrorRate_3rd_Dl:mean nan
+scalar RnisTest.ue[0].cellularNic.nrMac harqErrorRate_2nd_Ul:mean nan
+scalar RnisTest.ue[0].cellularNic.nrMac harqErrorRate_2nd_Dl:mean nan
+scalar RnisTest.ue[0].cellularNic.nrMac harqErrorRate_1st_Ul:mean 0
+scalar RnisTest.ue[0].cellularNic.nrMac harqErrorRate_1st_Dl:mean 0
+scalar RnisTest.ue[0].cellularNic.nrMac harqErrorRateUl:mean 0
+scalar RnisTest.ue[0].cellularNic.nrMac harqErrorRateDl:mean 0
+scalar RnisTest.ue[0].cellularNic.nrMac macCellPacketLossUl:mean nan
+scalar RnisTest.ue[0].cellularNic.nrMac macCellPacketLossDl:mean nan
+scalar RnisTest.ue[0].cellularNic.nrMac macPacketLossUl:mean 0
+scalar RnisTest.ue[0].cellularNic.nrMac macPacketLossDl:mean 0
+scalar RnisTest.ue[0].cellularNic.nrMac macThroughputUl:simu5g_rateavg 41.76460283662775
+scalar RnisTest.ue[0].cellularNic.nrMac macThroughputDl:simu5g_rateavg 711.3202584397301
+scalar RnisTest.ue[0].cellularNic.nrMac macDelayUl:mean 0.004
+scalar RnisTest.ue[0].cellularNic.nrMac macDelayDl:mean 0.004
+scalar RnisTest.ue[0].cellularNic.nrMac sentPacketToLowerLayer:count 54
+scalar RnisTest.ue[0].cellularNic.nrMac sentPacketToLowerLayer:sum(packetBytes) 1034
+scalar RnisTest.ue[0].cellularNic.nrMac sentPacketToUpperLayer:count 51
+scalar RnisTest.ue[0].cellularNic.nrMac sentPacketToUpperLayer:sum(packetBytes) 21416
+scalar RnisTest.ue[0].cellularNic.nrMac receivedPacketFromLowerLayer:count 64
+scalar RnisTest.ue[0].cellularNic.nrMac receivedPacketFromLowerLayer:sum(packetBytes) 21505
+scalar RnisTest.ue[0].cellularNic.nrMac receivedPacketFromUpperLayer:count 21
+scalar RnisTest.ue[0].cellularNic.nrMac receivedPacketFromUpperLayer:sum(packetBytes) 1916
+scalar RnisTest.ue[0].cellularNic.nrMac macBufferOverFlowUl:mean nan
+scalar RnisTest.ue[0].cellularNic.nrMac macBufferOverFlowDl:mean nan
+scalar RnisTest.ue[0].cellularNic.nrPhy distance:mean 115.00035291167761
+scalar RnisTest.ue[0].cellularNic.nrPhy averageCqiUl:mean 14.3
+scalar RnisTest.ue[0].cellularNic.nrPhy averageCqiUl:count 10
+scalar RnisTest.ue[0].cellularNic.nrPhy averageCqiDl:mean 14.972972972972974
+scalar RnisTest.ue[0].cellularNic.nrPhy averageCqiDl:count 37
+scalar RnisTest.ue[0].cellularNic.nrRadio.receiver measuredSinrUl:mean 52.96036987654525
+scalar RnisTest.ue[0].cellularNic.nrRadio.receiver measuredSinrDl:mean 70.96494068393685
+scalar RnisTest.ue[0].cellularNic.nrRadio.receiver rcvdSinrUl:mean 39.188454211664165
+scalar RnisTest.ue[0].cellularNic.nrRadio.receiver rcvdSinrDl:mean 70.82351852555978
+scalar RnisTest.ue[0].cellularNic.nrRlc-um-1-1.tx wastedGrantedBytes:sum 0
+scalar RnisTest.ue[0].cellularNic.nrRlc-um-1-1.tx sentPacketToLowerLayer:count 11
+scalar RnisTest.ue[0].cellularNic.nrRlc-um-1-1.tx sentPacketToLowerLayer:sum(packetBytes) 920
+scalar RnisTest.ue[0].cellularNic.nrRlc-um-1-1.tx receivedPacketFromUpperLayer:count 8
+scalar RnisTest.ue[0].cellularNic.nrRlc-um-1-1.tx receivedPacketFromUpperLayer:sum(packetBytes) 897
+scalar RnisTest.ue[0].cellularNic.nrRlc-um-1-1.rx rlcPduThroughputUl:simu5g_rateavg nan
+scalar RnisTest.ue[0].cellularNic.nrRlc-um-1-1.rx rlcPduThroughputDl:simu5g_rateavg 29.763268686689123
+scalar RnisTest.ue[0].cellularNic.nrRlc-um-1-1.rx rlcPduDelayUl:mean nan
+scalar RnisTest.ue[0].cellularNic.nrRlc-um-1-1.rx rlcPduDelayDl:mean 0.004
+scalar RnisTest.ue[0].cellularNic.nrRlc-um-1-1.rx rlcThroughputUl:simu5g_rateavg nan
+scalar RnisTest.ue[0].cellularNic.nrRlc-um-1-1.rx rlcThroughputDl:simu5g_rateavg 29.465943357330406
+scalar RnisTest.ue[0].cellularNic.nrRlc-um-1-1.rx rlcDelayUl:mean nan
+scalar RnisTest.ue[0].cellularNic.nrRlc-um-1-1.rx rlcDelayDl:mean 0.0049951622250000004
+scalar RnisTest.ue[0].cellularNic.nrRlc-um-1-1.rx sentPacketToUpperLayer:count 7
+scalar RnisTest.ue[0].cellularNic.nrRlc-um-1-1.rx sentPacketToUpperLayer:sum(packetBytes) 865
+scalar RnisTest.ue[0].cellularNic.nrRlc-um-1-1.rx receivedPacketFromLowerLayer:count 7
+scalar RnisTest.ue[0].cellularNic.nrRlc-um-1-1.rx receivedPacketFromLowerLayer:sum(packetBytes) 872
+scalar RnisTest.ue[0].cellularNic.nrRlc-um-1-2.tx wastedGrantedBytes:sum 0
+scalar RnisTest.ue[0].cellularNic.nrRlc-um-1-2.tx sentPacketToLowerLayer:count 1
+scalar RnisTest.ue[0].cellularNic.nrRlc-um-1-2.tx sentPacketToLowerLayer:sum(packetBytes) 50
+scalar RnisTest.ue[0].cellularNic.nrRlc-um-1-2.tx receivedPacketFromUpperLayer:count 1
+scalar RnisTest.ue[0].cellularNic.nrRlc-um-1-2.tx receivedPacketFromUpperLayer:sum(packetBytes) 49
+scalar RnisTest.ue[0].cellularNic.nrRlc-um-1-2.rx rlcPduThroughputUl:simu5g_rateavg nan
+scalar RnisTest.ue[0].cellularNic.nrRlc-um-1-2.rx rlcPduThroughputDl:simu5g_rateavg 631.2654428314501
+scalar RnisTest.ue[0].cellularNic.nrRlc-um-1-2.rx rlcPduDelayUl:mean nan
+scalar RnisTest.ue[0].cellularNic.nrRlc-um-1-2.rx rlcPduDelayDl:mean 0.004
+scalar RnisTest.ue[0].cellularNic.nrRlc-um-1-2.rx rlcThroughputUl:simu5g_rateavg nan
+scalar RnisTest.ue[0].cellularNic.nrRlc-um-1-2.rx rlcThroughputDl:simu5g_rateavg 630.1911972036174
+scalar RnisTest.ue[0].cellularNic.nrRlc-um-1-2.rx rlcDelayUl:mean nan
+scalar RnisTest.ue[0].cellularNic.nrRlc-um-1-2.rx rlcDelayDl:mean 0.00487559603653125
+scalar RnisTest.ue[0].cellularNic.nrRlc-um-1-2.rx sentPacketToUpperLayer:count 32
+scalar RnisTest.ue[0].cellularNic.nrRlc-um-1-2.rx sentPacketToUpperLayer:sum(packetBytes) 20500
+scalar RnisTest.ue[0].cellularNic.nrRlc-um-1-2.rx receivedPacketFromLowerLayer:count 32
+scalar RnisTest.ue[0].cellularNic.nrRlc-um-1-2.rx receivedPacketFromLowerLayer:sum(packetBytes) 20532
+scalar RnisTest.ue[0].cellularNic packetDropInterfaceDown:count 0
+scalar RnisTest.ue[0].cellularNic packetDropInterfaceDown:sum(packetBytes) 0
+scalar RnisTest.ue[0].cellularNic packetDropNoCarrier:count 0
+scalar RnisTest.ue[0].cellularNic packetDropNoCarrier:sum(packetBytes) 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].queue queueLength:last 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].queue queueLength:max 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].queue queueLength:timeavg 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].queue queueBitLength:last 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].queue queueBitLength:max 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].queue queueBitLength:timeavg 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].queue outgoingPackets:count 32
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].queue outgoingPacketLengths:sum 163744
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].queue incomingPackets:count 32
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].queue incomingPacketLengths:sum 163744
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].queue droppedPacketsQueueOverflow:count 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].queue droppedPacketLengthsQueueOverflow:sum 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].ppp transmissionState:timeavg 4.1384e-07
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].ppp rxPkOk:count 1
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].ppp rxPkOk:sum(packetBytes) 55
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].ppp txPk:count 32
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].ppp txPk:sum(packetBytes) 20692
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].ppp rcvdPkFromHl:count 32
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].ppp rcvdPkFromHl:sum(packetBytes) 20468
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].ppp passedUpPk:count 1
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].ppp passedUpPk:sum(packetBytes) 48
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].ppp packetDropIncorrectlyReceived:count 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].ppp packetDropIncorrectlyReceived:sum(packetBytes) 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].ppp packetDropInterfaceDown:count 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].ppp packetDropInterfaceDown:sum(packetBytes) 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0] packetDropInterfaceDown:count 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0] packetDropInterfaceDown:sum(packetBytes) 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0] packetDropNoCarrier:count 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0] packetDropNoCarrier:sum(packetBytes) 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.encap pauseSent:count 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.encap pauseSent:sum 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.encap decapPk:count 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.encap decapPk:sum(packetBytes) 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.encap encapPk:count 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.encap encapPk:sum(packetBytes) 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.lo.lo rcvdPkFromHl:count 134
+scalar RnisTest.mecHost.virtualisationInfrastructure.lo.lo rcvdPkFromHl:sum(packetBytes) 25329
+scalar RnisTest.mecHost.virtualisationInfrastructure.lo.lo passedUpPk:count 134
+scalar RnisTest.mecHost.virtualisationInfrastructure.lo.lo passedUpPk:sum(packetBytes) 25329
+scalar RnisTest.mecHost.virtualisationInfrastructure.lo packetDropInterfaceDown:count 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.lo packetDropInterfaceDown:sum(packetBytes) 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.lo packetDropNoCarrier:count 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.lo packetDropNoCarrier:sum(packetBytes) 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.ipv4.ip packetDropAddressResolutionFailed:count 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.ipv4.ip packetDropAddressResolutionFailed:sum(packetBytes) 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.ipv4.ip packetDropHopLimitReached:count 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.ipv4.ip packetDropHopLimitReached:sum(packetBytes) 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.ipv4.ip packetDropForwardingDisabled:count 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.ipv4.ip packetDropForwardingDisabled:sum(packetBytes) 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.ipv4.ip packetDropLifetimeExpired:count 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.ipv4.ip packetDropLifetimeExpired:sum(packetBytes) 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.ipv4.ip packetDropNoInterfaceFound:count 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.ipv4.ip packetDropNoInterfaceFound:sum(packetBytes) 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.ipv4.ip packetDropNoRouteFound:count 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.ipv4.ip packetDropNoRouteFound:sum(packetBytes) 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.ipv4.ip packetDropUndefined:count 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.ipv4.ip packetDropUndefined:sum(packetBytes) 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.ipv4.arp arpResolutionFailed:count 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.ipv4.arp arpResolutionCompleted:count 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.ipv4.arp arpResolutionInitiated:count 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.ipv4.arp arpReplySent:count 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.ipv4.arp arpReplySent:sum(packetBytes) 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.ipv4.arp arpRequestSent:count 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.ipv4.arp arpRequestSent:sum(packetBytes) 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.udp packetReceived:count 1
+scalar RnisTest.mecHost.virtualisationInfrastructure.udp packetReceived:sum(packetBytes) 28
+scalar RnisTest.mecHost.virtualisationInfrastructure.udp packetSent:count 32
+scalar RnisTest.mecHost.virtualisationInfrastructure.udp packetSent:sum(packetBytes) 19828
+scalar RnisTest.mecHost.virtualisationInfrastructure.udp passedUpPk:count 1
+scalar RnisTest.mecHost.virtualisationInfrastructure.udp droppedPkWrongPort:count 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.udp droppedPkBadChecksum:count 0
+scalar RnisTest.mecHost.mecPlatform.serviceRegistry loadGeneratorNumBackgroundRequests:mean nan
+scalar RnisTest.mecHost.mecPlatform.serviceRegistry responseTime:mean 2.893851e-06
+scalar RnisTest.mecHost.mecPlatform.mecService[0] loadGeneratorNumBackgroundRequests:mean nan
+scalar RnisTest.mecHost.mecPlatform.mecService[0] responseTime:mean 0.0001260077482580645
+scalar RnisTest.mecHost.upf_mec.lo[0].lo rcvdPkFromHl:count 0
+scalar RnisTest.mecHost.upf_mec.lo[0].lo rcvdPkFromHl:sum(packetBytes) 0
+scalar RnisTest.mecHost.upf_mec.lo[0].lo passedUpPk:count 0
+scalar RnisTest.mecHost.upf_mec.lo[0].lo passedUpPk:sum(packetBytes) 0
+scalar RnisTest.mecHost.upf_mec.lo[0] packetDropInterfaceDown:count 0
+scalar RnisTest.mecHost.upf_mec.lo[0] packetDropInterfaceDown:sum(packetBytes) 0
+scalar RnisTest.mecHost.upf_mec.lo[0] packetDropNoCarrier:count 0
+scalar RnisTest.mecHost.upf_mec.lo[0] packetDropNoCarrier:sum(packetBytes) 0
+scalar RnisTest.mecHost.upf_mec.ppp[0].queue queueLength:last 0
+scalar RnisTest.mecHost.upf_mec.ppp[0].queue queueLength:max 0
+scalar RnisTest.mecHost.upf_mec.ppp[0].queue queueLength:timeavg 0
+scalar RnisTest.mecHost.upf_mec.ppp[0].queue queueBitLength:last 0
+scalar RnisTest.mecHost.upf_mec.ppp[0].queue queueBitLength:max 0
+scalar RnisTest.mecHost.upf_mec.ppp[0].queue queueBitLength:timeavg 0
+scalar RnisTest.mecHost.upf_mec.ppp[0].queue outgoingPackets:count 32
+scalar RnisTest.mecHost.upf_mec.ppp[0].queue outgoingPacketLengths:sum 175008
+scalar RnisTest.mecHost.upf_mec.ppp[0].queue incomingPackets:count 32
+scalar RnisTest.mecHost.upf_mec.ppp[0].queue incomingPacketLengths:sum 175008
+scalar RnisTest.mecHost.upf_mec.ppp[0].queue droppedPacketsQueueOverflow:count 0
+scalar RnisTest.mecHost.upf_mec.ppp[0].queue droppedPacketLengthsQueueOverflow:sum 0
+scalar RnisTest.mecHost.upf_mec.ppp[0].ppp transmissionState:timeavg 4.42e-07
+scalar RnisTest.mecHost.upf_mec.ppp[0].ppp rxPkOk:count 1
+scalar RnisTest.mecHost.upf_mec.ppp[0].ppp rxPkOk:sum(packetBytes) 99
+scalar RnisTest.mecHost.upf_mec.ppp[0].ppp txPk:count 32
+scalar RnisTest.mecHost.upf_mec.ppp[0].ppp txPk:sum(packetBytes) 22100
+scalar RnisTest.mecHost.upf_mec.ppp[0].ppp rcvdPkFromHl:count 32
+scalar RnisTest.mecHost.upf_mec.ppp[0].ppp rcvdPkFromHl:sum(packetBytes) 21876
+scalar RnisTest.mecHost.upf_mec.ppp[0].ppp passedUpPk:count 1
+scalar RnisTest.mecHost.upf_mec.ppp[0].ppp passedUpPk:sum(packetBytes) 92
+scalar RnisTest.mecHost.upf_mec.ppp[0].ppp packetDropIncorrectlyReceived:count 0
+scalar RnisTest.mecHost.upf_mec.ppp[0].ppp packetDropIncorrectlyReceived:sum(packetBytes) 0
+scalar RnisTest.mecHost.upf_mec.ppp[0].ppp packetDropInterfaceDown:count 0
+scalar RnisTest.mecHost.upf_mec.ppp[0].ppp packetDropInterfaceDown:sum(packetBytes) 0
+scalar RnisTest.mecHost.upf_mec.ppp[0] packetDropInterfaceDown:count 0
+scalar RnisTest.mecHost.upf_mec.ppp[0] packetDropInterfaceDown:sum(packetBytes) 0
+scalar RnisTest.mecHost.upf_mec.ppp[0] packetDropNoCarrier:count 0
+scalar RnisTest.mecHost.upf_mec.ppp[0] packetDropNoCarrier:sum(packetBytes) 0
+scalar RnisTest.mecHost.upf_mec.ipv4.ip packetDropAddressResolutionFailed:count 0
+scalar RnisTest.mecHost.upf_mec.ipv4.ip packetDropAddressResolutionFailed:sum(packetBytes) 0
+scalar RnisTest.mecHost.upf_mec.ipv4.ip packetDropHopLimitReached:count 0
+scalar RnisTest.mecHost.upf_mec.ipv4.ip packetDropHopLimitReached:sum(packetBytes) 0
+scalar RnisTest.mecHost.upf_mec.ipv4.ip packetDropForwardingDisabled:count 0
+scalar RnisTest.mecHost.upf_mec.ipv4.ip packetDropForwardingDisabled:sum(packetBytes) 0
+scalar RnisTest.mecHost.upf_mec.ipv4.ip packetDropLifetimeExpired:count 0
+scalar RnisTest.mecHost.upf_mec.ipv4.ip packetDropLifetimeExpired:sum(packetBytes) 0
+scalar RnisTest.mecHost.upf_mec.ipv4.ip packetDropNoInterfaceFound:count 0
+scalar RnisTest.mecHost.upf_mec.ipv4.ip packetDropNoInterfaceFound:sum(packetBytes) 0
+scalar RnisTest.mecHost.upf_mec.ipv4.ip packetDropNoRouteFound:count 0
+scalar RnisTest.mecHost.upf_mec.ipv4.ip packetDropNoRouteFound:sum(packetBytes) 0
+scalar RnisTest.mecHost.upf_mec.ipv4.ip packetDropUndefined:count 0
+scalar RnisTest.mecHost.upf_mec.ipv4.ip packetDropUndefined:sum(packetBytes) 0
+scalar RnisTest.mecHost.upf_mec.ipv4.arp arpResolutionFailed:count 0
+scalar RnisTest.mecHost.upf_mec.ipv4.arp arpResolutionCompleted:count 0
+scalar RnisTest.mecHost.upf_mec.ipv4.arp arpResolutionInitiated:count 0
+scalar RnisTest.mecHost.upf_mec.ipv4.arp arpReplySent:count 0
+scalar RnisTest.mecHost.upf_mec.ipv4.arp arpReplySent:sum(packetBytes) 0
+scalar RnisTest.mecHost.upf_mec.ipv4.arp arpRequestSent:count 0
+scalar RnisTest.mecHost.upf_mec.ipv4.arp arpRequestSent:sum(packetBytes) 0
+scalar RnisTest.mecHost.upf_mec.udp packetReceived:count 1
+scalar RnisTest.mecHost.upf_mec.udp packetReceived:sum(packetBytes) 72
+scalar RnisTest.mecHost.upf_mec.udp packetSent:count 32
+scalar RnisTest.mecHost.upf_mec.udp packetSent:sum(packetBytes) 21236
+scalar RnisTest.mecHost.upf_mec.udp passedUpPk:count 1
+scalar RnisTest.mecHost.upf_mec.udp droppedPkWrongPort:count 0
+scalar RnisTest.mecHost.upf_mec.udp droppedPkBadChecksum:count 0
+scalar RnisTest.mecHost.upf_mec.dnPpp.queue queueLength:last 0
+scalar RnisTest.mecHost.upf_mec.dnPpp.queue queueLength:max 0
+scalar RnisTest.mecHost.upf_mec.dnPpp.queue queueLength:timeavg 0
+scalar RnisTest.mecHost.upf_mec.dnPpp.queue queueBitLength:last 0
+scalar RnisTest.mecHost.upf_mec.dnPpp.queue queueBitLength:max 0
+scalar RnisTest.mecHost.upf_mec.dnPpp.queue queueBitLength:timeavg 0
+scalar RnisTest.mecHost.upf_mec.dnPpp.queue outgoingPackets:count 1
+scalar RnisTest.mecHost.upf_mec.dnPpp.queue outgoingPacketLengths:sum 384
+scalar RnisTest.mecHost.upf_mec.dnPpp.queue incomingPackets:count 1
+scalar RnisTest.mecHost.upf_mec.dnPpp.queue incomingPacketLengths:sum 384
+scalar RnisTest.mecHost.upf_mec.dnPpp.queue droppedPacketsQueueOverflow:count 0
+scalar RnisTest.mecHost.upf_mec.dnPpp.queue droppedPacketLengthsQueueOverflow:sum 0
+scalar RnisTest.mecHost.upf_mec.dnPpp.ppp transmissionState:timeavg 1.1e-09
+scalar RnisTest.mecHost.upf_mec.dnPpp.ppp rxPkOk:count 32
+scalar RnisTest.mecHost.upf_mec.dnPpp.ppp rxPkOk:sum(packetBytes) 20692
+scalar RnisTest.mecHost.upf_mec.dnPpp.ppp txPk:count 1
+scalar RnisTest.mecHost.upf_mec.dnPpp.ppp txPk:sum(packetBytes) 55
+scalar RnisTest.mecHost.upf_mec.dnPpp.ppp rcvdPkFromHl:count 1
+scalar RnisTest.mecHost.upf_mec.dnPpp.ppp rcvdPkFromHl:sum(packetBytes) 48
+scalar RnisTest.mecHost.upf_mec.dnPpp.ppp passedUpPk:count 32
+scalar RnisTest.mecHost.upf_mec.dnPpp.ppp passedUpPk:sum(packetBytes) 20468
+scalar RnisTest.mecHost.upf_mec.dnPpp.ppp packetDropIncorrectlyReceived:count 0
+scalar RnisTest.mecHost.upf_mec.dnPpp.ppp packetDropIncorrectlyReceived:sum(packetBytes) 0
+scalar RnisTest.mecHost.upf_mec.dnPpp.ppp packetDropInterfaceDown:count 0
+scalar RnisTest.mecHost.upf_mec.dnPpp.ppp packetDropInterfaceDown:sum(packetBytes) 0
+scalar RnisTest.mecHost.upf_mec.dnPpp packetDropInterfaceDown:count 0
+scalar RnisTest.mecHost.upf_mec.dnPpp packetDropInterfaceDown:sum(packetBytes) 0
+scalar RnisTest.mecHost.upf_mec.dnPpp packetDropNoCarrier:count 0
+scalar RnisTest.mecHost.upf_mec.dnPpp packetDropNoCarrier:sum(packetBytes) 0
+scalar RnisTest.ualcmp.pppIf.queue queueLength:last 0
+scalar RnisTest.ualcmp.pppIf.queue queueLength:max 0
+scalar RnisTest.ualcmp.pppIf.queue queueLength:timeavg 0
+scalar RnisTest.ualcmp.pppIf.queue queueBitLength:last 0
+scalar RnisTest.ualcmp.pppIf.queue queueBitLength:max 0
+scalar RnisTest.ualcmp.pppIf.queue queueBitLength:timeavg 0
+scalar RnisTest.ualcmp.pppIf.queue outgoingPackets:count 7
+scalar RnisTest.ualcmp.pppIf.queue outgoingPacketLengths:sum 6864
+scalar RnisTest.ualcmp.pppIf.queue incomingPackets:count 7
+scalar RnisTest.ualcmp.pppIf.queue incomingPacketLengths:sum 6864
+scalar RnisTest.ualcmp.pppIf.queue droppedPacketsQueueOverflow:count 0
+scalar RnisTest.ualcmp.pppIf.queue droppedPacketLengthsQueueOverflow:sum 0
+scalar RnisTest.ualcmp.pppIf.ppp transmissionState:timeavg 1.814e-08
+scalar RnisTest.ualcmp.pppIf.ppp rxPkOk:count 8
+scalar RnisTest.ualcmp.pppIf.ppp rxPkOk:sum(packetBytes) 945
+scalar RnisTest.ualcmp.pppIf.ppp txPk:count 7
+scalar RnisTest.ualcmp.pppIf.ppp txPk:sum(packetBytes) 907
+scalar RnisTest.ualcmp.pppIf.ppp rcvdPkFromHl:count 7
+scalar RnisTest.ualcmp.pppIf.ppp rcvdPkFromHl:sum(packetBytes) 858
+scalar RnisTest.ualcmp.pppIf.ppp passedUpPk:count 8
+scalar RnisTest.ualcmp.pppIf.ppp passedUpPk:sum(packetBytes) 889
+scalar RnisTest.ualcmp.pppIf.ppp packetDropIncorrectlyReceived:count 0
+scalar RnisTest.ualcmp.pppIf.ppp packetDropIncorrectlyReceived:sum(packetBytes) 0
+scalar RnisTest.ualcmp.pppIf.ppp packetDropInterfaceDown:count 0
+scalar RnisTest.ualcmp.pppIf.ppp packetDropInterfaceDown:sum(packetBytes) 0
+scalar RnisTest.ualcmp.pppIf packetDropInterfaceDown:count 0
+scalar RnisTest.ualcmp.pppIf packetDropInterfaceDown:sum(packetBytes) 0
+scalar RnisTest.ualcmp.pppIf packetDropNoCarrier:count 0
+scalar RnisTest.ualcmp.pppIf packetDropNoCarrier:sum(packetBytes) 0
+scalar RnisTest.ualcmp.ipv4.ip packetDropAddressResolutionFailed:count 0
+scalar RnisTest.ualcmp.ipv4.ip packetDropAddressResolutionFailed:sum(packetBytes) 0
+scalar RnisTest.ualcmp.ipv4.ip packetDropHopLimitReached:count 0
+scalar RnisTest.ualcmp.ipv4.ip packetDropHopLimitReached:sum(packetBytes) 0
+scalar RnisTest.ualcmp.ipv4.ip packetDropForwardingDisabled:count 0
+scalar RnisTest.ualcmp.ipv4.ip packetDropForwardingDisabled:sum(packetBytes) 0
+scalar RnisTest.ualcmp.ipv4.ip packetDropLifetimeExpired:count 0
+scalar RnisTest.ualcmp.ipv4.ip packetDropLifetimeExpired:sum(packetBytes) 0
+scalar RnisTest.ualcmp.ipv4.ip packetDropNoInterfaceFound:count 0
+scalar RnisTest.ualcmp.ipv4.ip packetDropNoInterfaceFound:sum(packetBytes) 0
+scalar RnisTest.ualcmp.ipv4.ip packetDropNoRouteFound:count 0
+scalar RnisTest.ualcmp.ipv4.ip packetDropNoRouteFound:sum(packetBytes) 0
+scalar RnisTest.ualcmp.ipv4.ip packetDropUndefined:count 0
+scalar RnisTest.ualcmp.ipv4.ip packetDropUndefined:sum(packetBytes) 0
+scalar RnisTest.ualcmp.ipv4.arp arpResolutionFailed:count 0
+scalar RnisTest.ualcmp.ipv4.arp arpResolutionCompleted:count 0
+scalar RnisTest.ualcmp.ipv4.arp arpResolutionInitiated:count 0
+scalar RnisTest.ualcmp.ipv4.arp arpReplySent:count 0
+scalar RnisTest.ualcmp.ipv4.arp arpReplySent:sum(packetBytes) 0
+scalar RnisTest.ualcmp.ipv4.arp arpRequestSent:count 0
+scalar RnisTest.ualcmp.ipv4.arp arpRequestSent:sum(packetBytes) 0
+scalar RnisTest.ualcmp.ualcmpApp loadGeneratorNumBackgroundRequests:mean nan
+scalar RnisTest.ualcmp.ualcmpApp responseTime:mean 8.366808333333333e-06
+scalar RnisTest.ualcmp.udp packetReceived:count 0
+scalar RnisTest.ualcmp.udp packetReceived:sum(packetBytes) 0
+scalar RnisTest.ualcmp.udp packetSent:count 0
+scalar RnisTest.ualcmp.udp packetSent:sum(packetBytes) 0
+scalar RnisTest.ualcmp.udp passedUpPk:count 0
+scalar RnisTest.ualcmp.udp droppedPkWrongPort:count 0
+scalar RnisTest.ualcmp.udp droppedPkBadChecksum:count 0
+scalar RnisTest.upf.ppp[0].queue queueingTime:histogram:count 7
+scalar RnisTest.upf.ppp[0].queue queueingTime:histogram:sumweights 7
+scalar RnisTest.upf.ppp[0].queue queueingTime:histogram:mean 0
+scalar RnisTest.upf.ppp[0].queue queueingTime:histogram:stddev 0
+scalar RnisTest.upf.ppp[0].queue queueingTime:histogram:min 0
+scalar RnisTest.upf.ppp[0].queue queueingTime:histogram:max 0
+scalar RnisTest.upf.ppp[0].queue queueingTime:histogram:numbins 50
+scalar RnisTest.upf.ppp[0].queue queueingTime:histogram:rangemin -0.5
+scalar RnisTest.upf.ppp[0].queue queueingTime:histogram:rangemax 0.5
+scalar RnisTest.upf.ppp[0].queue queueingTime:histogram:underflows 0
+scalar RnisTest.upf.ppp[0].queue queueingTime:histogram:overflows 0
+scalar RnisTest.upf.ppp[0].queue outgoingPacketLengths:histogram:count 7
+scalar RnisTest.upf.ppp[0].queue outgoingPacketLengths:histogram:sumweights 7
+scalar RnisTest.upf.ppp[0].queue outgoingPacketLengths:histogram:mean 1332.5714285714287
+scalar RnisTest.upf.ppp[0].queue outgoingPacketLengths:histogram:stddev 1132.0858119923091
+scalar RnisTest.upf.ppp[0].queue outgoingPacketLengths:histogram:min 672
+scalar RnisTest.upf.ppp[0].queue outgoingPacketLengths:histogram:max 3784
+scalar RnisTest.upf.ppp[0].queue outgoingPacketLengths:histogram:numbins 46
+scalar RnisTest.upf.ppp[0].queue outgoingPacketLengths:histogram:rangemin 0
+scalar RnisTest.upf.ppp[0].queue outgoingPacketLengths:histogram:rangemax 4600
+scalar RnisTest.upf.ppp[0].queue outgoingPacketLengths:histogram:underflows 0
+scalar RnisTest.upf.ppp[0].queue outgoingPacketLengths:histogram:overflows 0
+scalar RnisTest.upf.ppp[0].queue flowQueueingTime:histogram:count 0
+scalar RnisTest.upf.ppp[0].queue flowQueueingTime:histogram:sumweights 0
+scalar RnisTest.upf.ppp[0].queue flowQueueingTime:histogram:mean nan
+scalar RnisTest.upf.ppp[0].queue flowQueueingTime:histogram:stddev nan
+scalar RnisTest.upf.ppp[0].queue flowQueueingTime:histogram:min nan
+scalar RnisTest.upf.ppp[0].queue flowQueueingTime:histogram:max nan
+scalar RnisTest.upf.ppp[0].queue flowQueueingTime:histogram:numbins 1
+scalar RnisTest.upf.ppp[0].queue flowQueueingTime:histogram:rangemin 0
+scalar RnisTest.upf.ppp[0].queue flowQueueingTime:histogram:rangemax 1
+scalar RnisTest.upf.ppp[0].queue flowQueueingTime:histogram:underflows 0
+scalar RnisTest.upf.ppp[0].queue flowQueueingTime:histogram:overflows 0
+scalar RnisTest.upf.ppp[0].queue incomingPacketLengths:histogram:count 7
+scalar RnisTest.upf.ppp[0].queue incomingPacketLengths:histogram:sumweights 7
+scalar RnisTest.upf.ppp[0].queue incomingPacketLengths:histogram:mean 1332.5714285714287
+scalar RnisTest.upf.ppp[0].queue incomingPacketLengths:histogram:stddev 1132.0858119923091
+scalar RnisTest.upf.ppp[0].queue incomingPacketLengths:histogram:min 672
+scalar RnisTest.upf.ppp[0].queue incomingPacketLengths:histogram:max 3784
+scalar RnisTest.upf.ppp[0].queue incomingPacketLengths:histogram:numbins 46
+scalar RnisTest.upf.ppp[0].queue incomingPacketLengths:histogram:rangemin 0
+scalar RnisTest.upf.ppp[0].queue incomingPacketLengths:histogram:rangemax 4600
+scalar RnisTest.upf.ppp[0].queue incomingPacketLengths:histogram:underflows 0
+scalar RnisTest.upf.ppp[0].queue incomingPacketLengths:histogram:overflows 0
+scalar RnisTest.upf.dnPpp.queue queueingTime:histogram:count 8
+scalar RnisTest.upf.dnPpp.queue queueingTime:histogram:sumweights 8
+scalar RnisTest.upf.dnPpp.queue queueingTime:histogram:mean 0
+scalar RnisTest.upf.dnPpp.queue queueingTime:histogram:stddev 0
+scalar RnisTest.upf.dnPpp.queue queueingTime:histogram:min 0
+scalar RnisTest.upf.dnPpp.queue queueingTime:histogram:max 0
+scalar RnisTest.upf.dnPpp.queue queueingTime:histogram:numbins 50
+scalar RnisTest.upf.dnPpp.queue queueingTime:histogram:rangemin -0.5
+scalar RnisTest.upf.dnPpp.queue queueingTime:histogram:rangemax 0.5
+scalar RnisTest.upf.dnPpp.queue queueingTime:histogram:underflows 0
+scalar RnisTest.upf.dnPpp.queue queueingTime:histogram:overflows 0
+scalar RnisTest.upf.dnPpp.queue outgoingPacketLengths:histogram:count 8
+scalar RnisTest.upf.dnPpp.queue outgoingPacketLengths:histogram:sumweights 8
+scalar RnisTest.upf.dnPpp.queue outgoingPacketLengths:histogram:mean 889
+scalar RnisTest.upf.dnPpp.queue outgoingPacketLengths:histogram:stddev 840.6521278150672
+scalar RnisTest.upf.dnPpp.queue outgoingPacketLengths:histogram:min 320
+scalar RnisTest.upf.dnPpp.queue outgoingPacketLengths:histogram:max 2552
+scalar RnisTest.upf.dnPpp.queue outgoingPacketLengths:histogram:numbins 63
+scalar RnisTest.upf.dnPpp.queue outgoingPacketLengths:histogram:rangemin 0
+scalar RnisTest.upf.dnPpp.queue outgoingPacketLengths:histogram:rangemax 3150
+scalar RnisTest.upf.dnPpp.queue outgoingPacketLengths:histogram:underflows 0
+scalar RnisTest.upf.dnPpp.queue outgoingPacketLengths:histogram:overflows 0
+scalar RnisTest.upf.dnPpp.queue flowQueueingTime:histogram:count 0
+scalar RnisTest.upf.dnPpp.queue flowQueueingTime:histogram:sumweights 0
+scalar RnisTest.upf.dnPpp.queue flowQueueingTime:histogram:mean nan
+scalar RnisTest.upf.dnPpp.queue flowQueueingTime:histogram:stddev nan
+scalar RnisTest.upf.dnPpp.queue flowQueueingTime:histogram:min nan
+scalar RnisTest.upf.dnPpp.queue flowQueueingTime:histogram:max nan
+scalar RnisTest.upf.dnPpp.queue flowQueueingTime:histogram:numbins 1
+scalar RnisTest.upf.dnPpp.queue flowQueueingTime:histogram:rangemin 0
+scalar RnisTest.upf.dnPpp.queue flowQueueingTime:histogram:rangemax 1
+scalar RnisTest.upf.dnPpp.queue flowQueueingTime:histogram:underflows 0
+scalar RnisTest.upf.dnPpp.queue flowQueueingTime:histogram:overflows 0
+scalar RnisTest.upf.dnPpp.queue incomingPacketLengths:histogram:count 8
+scalar RnisTest.upf.dnPpp.queue incomingPacketLengths:histogram:sumweights 8
+scalar RnisTest.upf.dnPpp.queue incomingPacketLengths:histogram:mean 889
+scalar RnisTest.upf.dnPpp.queue incomingPacketLengths:histogram:stddev 840.6521278150672
+scalar RnisTest.upf.dnPpp.queue incomingPacketLengths:histogram:min 320
+scalar RnisTest.upf.dnPpp.queue incomingPacketLengths:histogram:max 2552
+scalar RnisTest.upf.dnPpp.queue incomingPacketLengths:histogram:numbins 63
+scalar RnisTest.upf.dnPpp.queue incomingPacketLengths:histogram:rangemin 0
+scalar RnisTest.upf.dnPpp.queue incomingPacketLengths:histogram:rangemax 3150
+scalar RnisTest.upf.dnPpp.queue incomingPacketLengths:histogram:underflows 0
+scalar RnisTest.upf.dnPpp.queue incomingPacketLengths:histogram:overflows 0
+scalar RnisTest.iUpf.ppp[0].queue queueingTime:histogram:count 8
+scalar RnisTest.iUpf.ppp[0].queue queueingTime:histogram:sumweights 8
+scalar RnisTest.iUpf.ppp[0].queue queueingTime:histogram:mean 0
+scalar RnisTest.iUpf.ppp[0].queue queueingTime:histogram:stddev 0
+scalar RnisTest.iUpf.ppp[0].queue queueingTime:histogram:min 0
+scalar RnisTest.iUpf.ppp[0].queue queueingTime:histogram:max 0
+scalar RnisTest.iUpf.ppp[0].queue queueingTime:histogram:numbins 50
+scalar RnisTest.iUpf.ppp[0].queue queueingTime:histogram:rangemin -0.5
+scalar RnisTest.iUpf.ppp[0].queue queueingTime:histogram:rangemax 0.5
+scalar RnisTest.iUpf.ppp[0].queue queueingTime:histogram:underflows 0
+scalar RnisTest.iUpf.ppp[0].queue queueingTime:histogram:overflows 0
+scalar RnisTest.iUpf.ppp[0].queue outgoingPacketLengths:histogram:count 8
+scalar RnisTest.iUpf.ppp[0].queue outgoingPacketLengths:histogram:sumweights 8
+scalar RnisTest.iUpf.ppp[0].queue outgoingPacketLengths:histogram:mean 1241
+scalar RnisTest.iUpf.ppp[0].queue outgoingPacketLengths:histogram:stddev 840.6521278150672
+scalar RnisTest.iUpf.ppp[0].queue outgoingPacketLengths:histogram:min 672
+scalar RnisTest.iUpf.ppp[0].queue outgoingPacketLengths:histogram:max 2904
+scalar RnisTest.iUpf.ppp[0].queue outgoingPacketLengths:histogram:numbins 68
+scalar RnisTest.iUpf.ppp[0].queue outgoingPacketLengths:histogram:rangemin 100
+scalar RnisTest.iUpf.ppp[0].queue outgoingPacketLengths:histogram:rangemax 3500
+scalar RnisTest.iUpf.ppp[0].queue outgoingPacketLengths:histogram:underflows 0
+scalar RnisTest.iUpf.ppp[0].queue outgoingPacketLengths:histogram:overflows 0
+scalar RnisTest.iUpf.ppp[0].queue flowQueueingTime:histogram:count 0
+scalar RnisTest.iUpf.ppp[0].queue flowQueueingTime:histogram:sumweights 0
+scalar RnisTest.iUpf.ppp[0].queue flowQueueingTime:histogram:mean nan
+scalar RnisTest.iUpf.ppp[0].queue flowQueueingTime:histogram:stddev nan
+scalar RnisTest.iUpf.ppp[0].queue flowQueueingTime:histogram:min nan
+scalar RnisTest.iUpf.ppp[0].queue flowQueueingTime:histogram:max nan
+scalar RnisTest.iUpf.ppp[0].queue flowQueueingTime:histogram:numbins 1
+scalar RnisTest.iUpf.ppp[0].queue flowQueueingTime:histogram:rangemin 0
+scalar RnisTest.iUpf.ppp[0].queue flowQueueingTime:histogram:rangemax 1
+scalar RnisTest.iUpf.ppp[0].queue flowQueueingTime:histogram:underflows 0
+scalar RnisTest.iUpf.ppp[0].queue flowQueueingTime:histogram:overflows 0
+scalar RnisTest.iUpf.ppp[0].queue incomingPacketLengths:histogram:count 8
+scalar RnisTest.iUpf.ppp[0].queue incomingPacketLengths:histogram:sumweights 8
+scalar RnisTest.iUpf.ppp[0].queue incomingPacketLengths:histogram:mean 1241
+scalar RnisTest.iUpf.ppp[0].queue incomingPacketLengths:histogram:stddev 840.6521278150672
+scalar RnisTest.iUpf.ppp[0].queue incomingPacketLengths:histogram:min 672
+scalar RnisTest.iUpf.ppp[0].queue incomingPacketLengths:histogram:max 2904
+scalar RnisTest.iUpf.ppp[0].queue incomingPacketLengths:histogram:numbins 68
+scalar RnisTest.iUpf.ppp[0].queue incomingPacketLengths:histogram:rangemin 100
+scalar RnisTest.iUpf.ppp[0].queue incomingPacketLengths:histogram:rangemax 3500
+scalar RnisTest.iUpf.ppp[0].queue incomingPacketLengths:histogram:underflows 0
+scalar RnisTest.iUpf.ppp[0].queue incomingPacketLengths:histogram:overflows 0
+scalar RnisTest.iUpf.ppp[1].queue queueingTime:histogram:count 39
+scalar RnisTest.iUpf.ppp[1].queue queueingTime:histogram:sumweights 39
+scalar RnisTest.iUpf.ppp[1].queue queueingTime:histogram:mean 0
+scalar RnisTest.iUpf.ppp[1].queue queueingTime:histogram:stddev 0
+scalar RnisTest.iUpf.ppp[1].queue queueingTime:histogram:min 0
+scalar RnisTest.iUpf.ppp[1].queue queueingTime:histogram:max 0
+scalar RnisTest.iUpf.ppp[1].queue queueingTime:histogram:numbins 50
+scalar RnisTest.iUpf.ppp[1].queue queueingTime:histogram:rangemin -0.5
+scalar RnisTest.iUpf.ppp[1].queue queueingTime:histogram:rangemax 0.5
+scalar RnisTest.iUpf.ppp[1].queue queueingTime:histogram:underflows 0
+scalar RnisTest.iUpf.ppp[1].queue queueingTime:histogram:overflows 0
+scalar RnisTest.iUpf.ppp[1].queue outgoingPacketLengths:histogram:count 39
+scalar RnisTest.iUpf.ppp[1].queue outgoingPacketLengths:histogram:sumweights 39
+scalar RnisTest.iUpf.ppp[1].queue outgoingPacketLengths:histogram:mean 4726.5641025641025
+scalar RnisTest.iUpf.ppp[1].queue outgoingPacketLengths:histogram:stddev 1853.274652222978
+scalar RnisTest.iUpf.ppp[1].queue outgoingPacketLengths:histogram:min 592
+scalar RnisTest.iUpf.ppp[1].queue outgoingPacketLengths:histogram:max 5640
+scalar RnisTest.iUpf.ppp[1].queue outgoingPacketLengths:histogram:numbins 70
+scalar RnisTest.iUpf.ppp[1].queue outgoingPacketLengths:histogram:rangemin 0
+scalar RnisTest.iUpf.ppp[1].queue outgoingPacketLengths:histogram:rangemax 7000
+scalar RnisTest.iUpf.ppp[1].queue outgoingPacketLengths:histogram:underflows 0
+scalar RnisTest.iUpf.ppp[1].queue outgoingPacketLengths:histogram:overflows 0
+scalar RnisTest.iUpf.ppp[1].queue flowQueueingTime:histogram:count 0
+scalar RnisTest.iUpf.ppp[1].queue flowQueueingTime:histogram:sumweights 0
+scalar RnisTest.iUpf.ppp[1].queue flowQueueingTime:histogram:mean nan
+scalar RnisTest.iUpf.ppp[1].queue flowQueueingTime:histogram:stddev nan
+scalar RnisTest.iUpf.ppp[1].queue flowQueueingTime:histogram:min nan
+scalar RnisTest.iUpf.ppp[1].queue flowQueueingTime:histogram:max nan
+scalar RnisTest.iUpf.ppp[1].queue flowQueueingTime:histogram:numbins 1
+scalar RnisTest.iUpf.ppp[1].queue flowQueueingTime:histogram:rangemin 0
+scalar RnisTest.iUpf.ppp[1].queue flowQueueingTime:histogram:rangemax 1
+scalar RnisTest.iUpf.ppp[1].queue flowQueueingTime:histogram:underflows 0
+scalar RnisTest.iUpf.ppp[1].queue flowQueueingTime:histogram:overflows 0
+scalar RnisTest.iUpf.ppp[1].queue incomingPacketLengths:histogram:count 39
+scalar RnisTest.iUpf.ppp[1].queue incomingPacketLengths:histogram:sumweights 39
+scalar RnisTest.iUpf.ppp[1].queue incomingPacketLengths:histogram:mean 4726.5641025641025
+scalar RnisTest.iUpf.ppp[1].queue incomingPacketLengths:histogram:stddev 1853.274652222978
+scalar RnisTest.iUpf.ppp[1].queue incomingPacketLengths:histogram:min 592
+scalar RnisTest.iUpf.ppp[1].queue incomingPacketLengths:histogram:max 5640
+scalar RnisTest.iUpf.ppp[1].queue incomingPacketLengths:histogram:numbins 70
+scalar RnisTest.iUpf.ppp[1].queue incomingPacketLengths:histogram:rangemin 0
+scalar RnisTest.iUpf.ppp[1].queue incomingPacketLengths:histogram:rangemax 7000
+scalar RnisTest.iUpf.ppp[1].queue incomingPacketLengths:histogram:underflows 0
+scalar RnisTest.iUpf.ppp[1].queue incomingPacketLengths:histogram:overflows 0
+scalar RnisTest.iUpf.ppp[2].queue queueingTime:histogram:count 1
+scalar RnisTest.iUpf.ppp[2].queue queueingTime:histogram:sumweights 1
+scalar RnisTest.iUpf.ppp[2].queue queueingTime:histogram:mean 0
+scalar RnisTest.iUpf.ppp[2].queue queueingTime:histogram:stddev nan
+scalar RnisTest.iUpf.ppp[2].queue queueingTime:histogram:min 0
+scalar RnisTest.iUpf.ppp[2].queue queueingTime:histogram:max 0
+scalar RnisTest.iUpf.ppp[2].queue queueingTime:histogram:numbins 50
+scalar RnisTest.iUpf.ppp[2].queue queueingTime:histogram:rangemin -0.5
+scalar RnisTest.iUpf.ppp[2].queue queueingTime:histogram:rangemax 0.5
+scalar RnisTest.iUpf.ppp[2].queue queueingTime:histogram:underflows 0
+scalar RnisTest.iUpf.ppp[2].queue queueingTime:histogram:overflows 0
+scalar RnisTest.iUpf.ppp[2].queue outgoingPacketLengths:histogram:count 1
+scalar RnisTest.iUpf.ppp[2].queue outgoingPacketLengths:histogram:sumweights 1
+scalar RnisTest.iUpf.ppp[2].queue outgoingPacketLengths:histogram:mean 736
+scalar RnisTest.iUpf.ppp[2].queue outgoingPacketLengths:histogram:stddev nan
+scalar RnisTest.iUpf.ppp[2].queue outgoingPacketLengths:histogram:min 736
+scalar RnisTest.iUpf.ppp[2].queue outgoingPacketLengths:histogram:max 736
+scalar RnisTest.iUpf.ppp[2].queue outgoingPacketLengths:histogram:numbins 2
+scalar RnisTest.iUpf.ppp[2].queue outgoingPacketLengths:histogram:rangemin 735
+scalar RnisTest.iUpf.ppp[2].queue outgoingPacketLengths:histogram:rangemax 737
+scalar RnisTest.iUpf.ppp[2].queue outgoingPacketLengths:histogram:underflows 0
+scalar RnisTest.iUpf.ppp[2].queue outgoingPacketLengths:histogram:overflows 0
+scalar RnisTest.iUpf.ppp[2].queue flowQueueingTime:histogram:count 0
+scalar RnisTest.iUpf.ppp[2].queue flowQueueingTime:histogram:sumweights 0
+scalar RnisTest.iUpf.ppp[2].queue flowQueueingTime:histogram:mean nan
+scalar RnisTest.iUpf.ppp[2].queue flowQueueingTime:histogram:stddev nan
+scalar RnisTest.iUpf.ppp[2].queue flowQueueingTime:histogram:min nan
+scalar RnisTest.iUpf.ppp[2].queue flowQueueingTime:histogram:max nan
+scalar RnisTest.iUpf.ppp[2].queue flowQueueingTime:histogram:numbins 1
+scalar RnisTest.iUpf.ppp[2].queue flowQueueingTime:histogram:rangemin 0
+scalar RnisTest.iUpf.ppp[2].queue flowQueueingTime:histogram:rangemax 1
+scalar RnisTest.iUpf.ppp[2].queue flowQueueingTime:histogram:underflows 0
+scalar RnisTest.iUpf.ppp[2].queue flowQueueingTime:histogram:overflows 0
+scalar RnisTest.iUpf.ppp[2].queue incomingPacketLengths:histogram:count 1
+scalar RnisTest.iUpf.ppp[2].queue incomingPacketLengths:histogram:sumweights 1
+scalar RnisTest.iUpf.ppp[2].queue incomingPacketLengths:histogram:mean 736
+scalar RnisTest.iUpf.ppp[2].queue incomingPacketLengths:histogram:stddev nan
+scalar RnisTest.iUpf.ppp[2].queue incomingPacketLengths:histogram:min 736
+scalar RnisTest.iUpf.ppp[2].queue incomingPacketLengths:histogram:max 736
+scalar RnisTest.iUpf.ppp[2].queue incomingPacketLengths:histogram:numbins 2
+scalar RnisTest.iUpf.ppp[2].queue incomingPacketLengths:histogram:rangemin 735
+scalar RnisTest.iUpf.ppp[2].queue incomingPacketLengths:histogram:rangemax 737
+scalar RnisTest.iUpf.ppp[2].queue incomingPacketLengths:histogram:underflows 0
+scalar RnisTest.iUpf.ppp[2].queue incomingPacketLengths:histogram:overflows 0
+scalar RnisTest.iUpf.dnPpp.queue queueingTime:histogram:count 0
+scalar RnisTest.iUpf.dnPpp.queue queueingTime:histogram:sumweights 0
+scalar RnisTest.iUpf.dnPpp.queue queueingTime:histogram:mean nan
+scalar RnisTest.iUpf.dnPpp.queue queueingTime:histogram:stddev nan
+scalar RnisTest.iUpf.dnPpp.queue queueingTime:histogram:min nan
+scalar RnisTest.iUpf.dnPpp.queue queueingTime:histogram:max nan
+scalar RnisTest.iUpf.dnPpp.queue queueingTime:histogram:numbins 1
+scalar RnisTest.iUpf.dnPpp.queue queueingTime:histogram:rangemin 0
+scalar RnisTest.iUpf.dnPpp.queue queueingTime:histogram:rangemax 1
+scalar RnisTest.iUpf.dnPpp.queue queueingTime:histogram:underflows 0
+scalar RnisTest.iUpf.dnPpp.queue queueingTime:histogram:overflows 0
+scalar RnisTest.iUpf.dnPpp.queue outgoingPacketLengths:histogram:count 0
+scalar RnisTest.iUpf.dnPpp.queue outgoingPacketLengths:histogram:sumweights 0
+scalar RnisTest.iUpf.dnPpp.queue outgoingPacketLengths:histogram:mean nan
+scalar RnisTest.iUpf.dnPpp.queue outgoingPacketLengths:histogram:stddev nan
+scalar RnisTest.iUpf.dnPpp.queue outgoingPacketLengths:histogram:min nan
+scalar RnisTest.iUpf.dnPpp.queue outgoingPacketLengths:histogram:max nan
+scalar RnisTest.iUpf.dnPpp.queue outgoingPacketLengths:histogram:numbins 1
+scalar RnisTest.iUpf.dnPpp.queue outgoingPacketLengths:histogram:rangemin 0
+scalar RnisTest.iUpf.dnPpp.queue outgoingPacketLengths:histogram:rangemax 1
+scalar RnisTest.iUpf.dnPpp.queue outgoingPacketLengths:histogram:underflows 0
+scalar RnisTest.iUpf.dnPpp.queue outgoingPacketLengths:histogram:overflows 0
+scalar RnisTest.iUpf.dnPpp.queue flowQueueingTime:histogram:count 0
+scalar RnisTest.iUpf.dnPpp.queue flowQueueingTime:histogram:sumweights 0
+scalar RnisTest.iUpf.dnPpp.queue flowQueueingTime:histogram:mean nan
+scalar RnisTest.iUpf.dnPpp.queue flowQueueingTime:histogram:stddev nan
+scalar RnisTest.iUpf.dnPpp.queue flowQueueingTime:histogram:min nan
+scalar RnisTest.iUpf.dnPpp.queue flowQueueingTime:histogram:max nan
+scalar RnisTest.iUpf.dnPpp.queue flowQueueingTime:histogram:numbins 1
+scalar RnisTest.iUpf.dnPpp.queue flowQueueingTime:histogram:rangemin 0
+scalar RnisTest.iUpf.dnPpp.queue flowQueueingTime:histogram:rangemax 1
+scalar RnisTest.iUpf.dnPpp.queue flowQueueingTime:histogram:underflows 0
+scalar RnisTest.iUpf.dnPpp.queue flowQueueingTime:histogram:overflows 0
+scalar RnisTest.iUpf.dnPpp.queue incomingPacketLengths:histogram:count 0
+scalar RnisTest.iUpf.dnPpp.queue incomingPacketLengths:histogram:sumweights 0
+scalar RnisTest.iUpf.dnPpp.queue incomingPacketLengths:histogram:mean nan
+scalar RnisTest.iUpf.dnPpp.queue incomingPacketLengths:histogram:stddev nan
+scalar RnisTest.iUpf.dnPpp.queue incomingPacketLengths:histogram:min nan
+scalar RnisTest.iUpf.dnPpp.queue incomingPacketLengths:histogram:max nan
+scalar RnisTest.iUpf.dnPpp.queue incomingPacketLengths:histogram:numbins 1
+scalar RnisTest.iUpf.dnPpp.queue incomingPacketLengths:histogram:rangemin 0
+scalar RnisTest.iUpf.dnPpp.queue incomingPacketLengths:histogram:rangemax 1
+scalar RnisTest.iUpf.dnPpp.queue incomingPacketLengths:histogram:underflows 0
+scalar RnisTest.iUpf.dnPpp.queue incomingPacketLengths:histogram:overflows 0
+scalar RnisTest.gNodeB1.pppIf.queue queueingTime:histogram:count 9
+scalar RnisTest.gNodeB1.pppIf.queue queueingTime:histogram:sumweights 9
+scalar RnisTest.gNodeB1.pppIf.queue queueingTime:histogram:mean 8.08888888888889e-09
+scalar RnisTest.gNodeB1.pppIf.queue queueingTime:histogram:stddev 2.426666666666667e-08
+scalar RnisTest.gNodeB1.pppIf.queue queueingTime:histogram:min 0
+scalar RnisTest.gNodeB1.pppIf.queue queueingTime:histogram:max 7.28e-08
+scalar RnisTest.gNodeB1.pppIf.queue queueingTime:histogram:numbins 46
+scalar RnisTest.gNodeB1.pppIf.queue queueingTime:histogram:rangemin 0
+scalar RnisTest.gNodeB1.pppIf.queue queueingTime:histogram:rangemax 9.200000000000003e-08
+scalar RnisTest.gNodeB1.pppIf.queue queueingTime:histogram:underflows 0
+scalar RnisTest.gNodeB1.pppIf.queue queueingTime:histogram:overflows 0
+scalar RnisTest.gNodeB1.pppIf.queue outgoingPacketLengths:histogram:count 9
+scalar RnisTest.gNodeB1.pppIf.queue outgoingPacketLengths:histogram:sumweights 9
+scalar RnisTest.gNodeB1.pppIf.queue outgoingPacketLengths:histogram:mean 1184.888888888889
+scalar RnisTest.gNodeB1.pppIf.queue outgoingPacketLengths:histogram:stddev 804.1735578288502
+scalar RnisTest.gNodeB1.pppIf.queue outgoingPacketLengths:histogram:min 672
+scalar RnisTest.gNodeB1.pppIf.queue outgoingPacketLengths:histogram:max 2904
+scalar RnisTest.gNodeB1.pppIf.queue outgoingPacketLengths:histogram:numbins 68
+scalar RnisTest.gNodeB1.pppIf.queue outgoingPacketLengths:histogram:rangemin 100
+scalar RnisTest.gNodeB1.pppIf.queue outgoingPacketLengths:histogram:rangemax 3500
+scalar RnisTest.gNodeB1.pppIf.queue outgoingPacketLengths:histogram:underflows 0
+scalar RnisTest.gNodeB1.pppIf.queue outgoingPacketLengths:histogram:overflows 0
+scalar RnisTest.gNodeB1.pppIf.queue flowQueueingTime:histogram:count 0
+scalar RnisTest.gNodeB1.pppIf.queue flowQueueingTime:histogram:sumweights 0
+scalar RnisTest.gNodeB1.pppIf.queue flowQueueingTime:histogram:mean nan
+scalar RnisTest.gNodeB1.pppIf.queue flowQueueingTime:histogram:stddev nan
+scalar RnisTest.gNodeB1.pppIf.queue flowQueueingTime:histogram:min nan
+scalar RnisTest.gNodeB1.pppIf.queue flowQueueingTime:histogram:max nan
+scalar RnisTest.gNodeB1.pppIf.queue flowQueueingTime:histogram:numbins 1
+scalar RnisTest.gNodeB1.pppIf.queue flowQueueingTime:histogram:rangemin 0
+scalar RnisTest.gNodeB1.pppIf.queue flowQueueingTime:histogram:rangemax 1
+scalar RnisTest.gNodeB1.pppIf.queue flowQueueingTime:histogram:underflows 0
+scalar RnisTest.gNodeB1.pppIf.queue flowQueueingTime:histogram:overflows 0
+scalar RnisTest.gNodeB1.pppIf.queue incomingPacketLengths:histogram:count 9
+scalar RnisTest.gNodeB1.pppIf.queue incomingPacketLengths:histogram:sumweights 9
+scalar RnisTest.gNodeB1.pppIf.queue incomingPacketLengths:histogram:mean 1184.888888888889
+scalar RnisTest.gNodeB1.pppIf.queue incomingPacketLengths:histogram:stddev 804.1735578288502
+scalar RnisTest.gNodeB1.pppIf.queue incomingPacketLengths:histogram:min 672
+scalar RnisTest.gNodeB1.pppIf.queue incomingPacketLengths:histogram:max 2904
+scalar RnisTest.gNodeB1.pppIf.queue incomingPacketLengths:histogram:numbins 68
+scalar RnisTest.gNodeB1.pppIf.queue incomingPacketLengths:histogram:rangemin 100
+scalar RnisTest.gNodeB1.pppIf.queue incomingPacketLengths:histogram:rangemax 3500
+scalar RnisTest.gNodeB1.pppIf.queue incomingPacketLengths:histogram:underflows 0
+scalar RnisTest.gNodeB1.pppIf.queue incomingPacketLengths:histogram:overflows 0
+scalar RnisTest.gNodeB1.pppMEHostIf.queue queueingTime:histogram:count 0
+scalar RnisTest.gNodeB1.pppMEHostIf.queue queueingTime:histogram:sumweights 0
+scalar RnisTest.gNodeB1.pppMEHostIf.queue queueingTime:histogram:mean nan
+scalar RnisTest.gNodeB1.pppMEHostIf.queue queueingTime:histogram:stddev nan
+scalar RnisTest.gNodeB1.pppMEHostIf.queue queueingTime:histogram:min nan
+scalar RnisTest.gNodeB1.pppMEHostIf.queue queueingTime:histogram:max nan
+scalar RnisTest.gNodeB1.pppMEHostIf.queue queueingTime:histogram:numbins 1
+scalar RnisTest.gNodeB1.pppMEHostIf.queue queueingTime:histogram:rangemin 0
+scalar RnisTest.gNodeB1.pppMEHostIf.queue queueingTime:histogram:rangemax 1
+scalar RnisTest.gNodeB1.pppMEHostIf.queue queueingTime:histogram:underflows 0
+scalar RnisTest.gNodeB1.pppMEHostIf.queue queueingTime:histogram:overflows 0
+scalar RnisTest.gNodeB1.pppMEHostIf.queue outgoingPacketLengths:histogram:count 0
+scalar RnisTest.gNodeB1.pppMEHostIf.queue outgoingPacketLengths:histogram:sumweights 0
+scalar RnisTest.gNodeB1.pppMEHostIf.queue outgoingPacketLengths:histogram:mean nan
+scalar RnisTest.gNodeB1.pppMEHostIf.queue outgoingPacketLengths:histogram:stddev nan
+scalar RnisTest.gNodeB1.pppMEHostIf.queue outgoingPacketLengths:histogram:min nan
+scalar RnisTest.gNodeB1.pppMEHostIf.queue outgoingPacketLengths:histogram:max nan
+scalar RnisTest.gNodeB1.pppMEHostIf.queue outgoingPacketLengths:histogram:numbins 1
+scalar RnisTest.gNodeB1.pppMEHostIf.queue outgoingPacketLengths:histogram:rangemin 0
+scalar RnisTest.gNodeB1.pppMEHostIf.queue outgoingPacketLengths:histogram:rangemax 1
+scalar RnisTest.gNodeB1.pppMEHostIf.queue outgoingPacketLengths:histogram:underflows 0
+scalar RnisTest.gNodeB1.pppMEHostIf.queue outgoingPacketLengths:histogram:overflows 0
+scalar RnisTest.gNodeB1.pppMEHostIf.queue flowQueueingTime:histogram:count 0
+scalar RnisTest.gNodeB1.pppMEHostIf.queue flowQueueingTime:histogram:sumweights 0
+scalar RnisTest.gNodeB1.pppMEHostIf.queue flowQueueingTime:histogram:mean nan
+scalar RnisTest.gNodeB1.pppMEHostIf.queue flowQueueingTime:histogram:stddev nan
+scalar RnisTest.gNodeB1.pppMEHostIf.queue flowQueueingTime:histogram:min nan
+scalar RnisTest.gNodeB1.pppMEHostIf.queue flowQueueingTime:histogram:max nan
+scalar RnisTest.gNodeB1.pppMEHostIf.queue flowQueueingTime:histogram:numbins 1
+scalar RnisTest.gNodeB1.pppMEHostIf.queue flowQueueingTime:histogram:rangemin 0
+scalar RnisTest.gNodeB1.pppMEHostIf.queue flowQueueingTime:histogram:rangemax 1
+scalar RnisTest.gNodeB1.pppMEHostIf.queue flowQueueingTime:histogram:underflows 0
+scalar RnisTest.gNodeB1.pppMEHostIf.queue flowQueueingTime:histogram:overflows 0
+scalar RnisTest.gNodeB1.pppMEHostIf.queue incomingPacketLengths:histogram:count 0
+scalar RnisTest.gNodeB1.pppMEHostIf.queue incomingPacketLengths:histogram:sumweights 0
+scalar RnisTest.gNodeB1.pppMEHostIf.queue incomingPacketLengths:histogram:mean nan
+scalar RnisTest.gNodeB1.pppMEHostIf.queue incomingPacketLengths:histogram:stddev nan
+scalar RnisTest.gNodeB1.pppMEHostIf.queue incomingPacketLengths:histogram:min nan
+scalar RnisTest.gNodeB1.pppMEHostIf.queue incomingPacketLengths:histogram:max nan
+scalar RnisTest.gNodeB1.pppMEHostIf.queue incomingPacketLengths:histogram:numbins 1
+scalar RnisTest.gNodeB1.pppMEHostIf.queue incomingPacketLengths:histogram:rangemin 0
+scalar RnisTest.gNodeB1.pppMEHostIf.queue incomingPacketLengths:histogram:rangemax 1
+scalar RnisTest.gNodeB1.pppMEHostIf.queue incomingPacketLengths:histogram:underflows 0
+scalar RnisTest.gNodeB1.pppMEHostIf.queue incomingPacketLengths:histogram:overflows 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].queue queueingTime:histogram:count 32
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].queue queueingTime:histogram:sumweights 32
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].queue queueingTime:histogram:mean 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].queue queueingTime:histogram:stddev 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].queue queueingTime:histogram:min 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].queue queueingTime:histogram:max 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].queue queueingTime:histogram:numbins 50
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].queue queueingTime:histogram:rangemin -0.5
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].queue queueingTime:histogram:rangemax 0.5
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].queue queueingTime:histogram:underflows 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].queue queueingTime:histogram:overflows 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].queue outgoingPacketLengths:histogram:count 32
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].queue outgoingPacketLengths:histogram:sumweights 32
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].queue outgoingPacketLengths:histogram:mean 5117
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].queue outgoingPacketLengths:histogram:stddev 889.9629568224337
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].queue outgoingPacketLengths:histogram:min 240
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].queue outgoingPacketLengths:histogram:max 5288
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].queue outgoingPacketLengths:histogram:numbins 66
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].queue outgoingPacketLengths:histogram:rangemin 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].queue outgoingPacketLengths:histogram:rangemax 6600
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].queue outgoingPacketLengths:histogram:underflows 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].queue outgoingPacketLengths:histogram:overflows 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].queue flowQueueingTime:histogram:count 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].queue flowQueueingTime:histogram:sumweights 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].queue flowQueueingTime:histogram:mean nan
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].queue flowQueueingTime:histogram:stddev nan
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].queue flowQueueingTime:histogram:min nan
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].queue flowQueueingTime:histogram:max nan
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].queue flowQueueingTime:histogram:numbins 1
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].queue flowQueueingTime:histogram:rangemin 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].queue flowQueueingTime:histogram:rangemax 1
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].queue flowQueueingTime:histogram:underflows 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].queue flowQueueingTime:histogram:overflows 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].queue incomingPacketLengths:histogram:count 32
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].queue incomingPacketLengths:histogram:sumweights 32
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].queue incomingPacketLengths:histogram:mean 5117
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].queue incomingPacketLengths:histogram:stddev 889.9629568224337
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].queue incomingPacketLengths:histogram:min 240
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].queue incomingPacketLengths:histogram:max 5288
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].queue incomingPacketLengths:histogram:numbins 66
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].queue incomingPacketLengths:histogram:rangemin 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].queue incomingPacketLengths:histogram:rangemax 6600
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].queue incomingPacketLengths:histogram:underflows 0
+scalar RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].queue incomingPacketLengths:histogram:overflows 0
+scalar RnisTest.mecHost.upf_mec.ppp[0].queue queueingTime:histogram:count 32
+scalar RnisTest.mecHost.upf_mec.ppp[0].queue queueingTime:histogram:sumweights 32
+scalar RnisTest.mecHost.upf_mec.ppp[0].queue queueingTime:histogram:mean 0
+scalar RnisTest.mecHost.upf_mec.ppp[0].queue queueingTime:histogram:stddev 0
+scalar RnisTest.mecHost.upf_mec.ppp[0].queue queueingTime:histogram:min 0
+scalar RnisTest.mecHost.upf_mec.ppp[0].queue queueingTime:histogram:max 0
+scalar RnisTest.mecHost.upf_mec.ppp[0].queue queueingTime:histogram:numbins 50
+scalar RnisTest.mecHost.upf_mec.ppp[0].queue queueingTime:histogram:rangemin -0.5
+scalar RnisTest.mecHost.upf_mec.ppp[0].queue queueingTime:histogram:rangemax 0.5
+scalar RnisTest.mecHost.upf_mec.ppp[0].queue queueingTime:histogram:underflows 0
+scalar RnisTest.mecHost.upf_mec.ppp[0].queue queueingTime:histogram:overflows 0
+scalar RnisTest.mecHost.upf_mec.ppp[0].queue outgoingPacketLengths:histogram:count 32
+scalar RnisTest.mecHost.upf_mec.ppp[0].queue outgoingPacketLengths:histogram:sumweights 32
+scalar RnisTest.mecHost.upf_mec.ppp[0].queue outgoingPacketLengths:histogram:mean 5469
+scalar RnisTest.mecHost.upf_mec.ppp[0].queue outgoingPacketLengths:histogram:stddev 889.9629568224337
+scalar RnisTest.mecHost.upf_mec.ppp[0].queue outgoingPacketLengths:histogram:min 592
+scalar RnisTest.mecHost.upf_mec.ppp[0].queue outgoingPacketLengths:histogram:max 5640
+scalar RnisTest.mecHost.upf_mec.ppp[0].queue outgoingPacketLengths:histogram:numbins 70
+scalar RnisTest.mecHost.upf_mec.ppp[0].queue outgoingPacketLengths:histogram:rangemin 0
+scalar RnisTest.mecHost.upf_mec.ppp[0].queue outgoingPacketLengths:histogram:rangemax 7000
+scalar RnisTest.mecHost.upf_mec.ppp[0].queue outgoingPacketLengths:histogram:underflows 0
+scalar RnisTest.mecHost.upf_mec.ppp[0].queue outgoingPacketLengths:histogram:overflows 0
+scalar RnisTest.mecHost.upf_mec.ppp[0].queue flowQueueingTime:histogram:count 0
+scalar RnisTest.mecHost.upf_mec.ppp[0].queue flowQueueingTime:histogram:sumweights 0
+scalar RnisTest.mecHost.upf_mec.ppp[0].queue flowQueueingTime:histogram:mean nan
+scalar RnisTest.mecHost.upf_mec.ppp[0].queue flowQueueingTime:histogram:stddev nan
+scalar RnisTest.mecHost.upf_mec.ppp[0].queue flowQueueingTime:histogram:min nan
+scalar RnisTest.mecHost.upf_mec.ppp[0].queue flowQueueingTime:histogram:max nan
+scalar RnisTest.mecHost.upf_mec.ppp[0].queue flowQueueingTime:histogram:numbins 1
+scalar RnisTest.mecHost.upf_mec.ppp[0].queue flowQueueingTime:histogram:rangemin 0
+scalar RnisTest.mecHost.upf_mec.ppp[0].queue flowQueueingTime:histogram:rangemax 1
+scalar RnisTest.mecHost.upf_mec.ppp[0].queue flowQueueingTime:histogram:underflows 0
+scalar RnisTest.mecHost.upf_mec.ppp[0].queue flowQueueingTime:histogram:overflows 0
+scalar RnisTest.mecHost.upf_mec.ppp[0].queue incomingPacketLengths:histogram:count 32
+scalar RnisTest.mecHost.upf_mec.ppp[0].queue incomingPacketLengths:histogram:sumweights 32
+scalar RnisTest.mecHost.upf_mec.ppp[0].queue incomingPacketLengths:histogram:mean 5469
+scalar RnisTest.mecHost.upf_mec.ppp[0].queue incomingPacketLengths:histogram:stddev 889.9629568224337
+scalar RnisTest.mecHost.upf_mec.ppp[0].queue incomingPacketLengths:histogram:min 592
+scalar RnisTest.mecHost.upf_mec.ppp[0].queue incomingPacketLengths:histogram:max 5640
+scalar RnisTest.mecHost.upf_mec.ppp[0].queue incomingPacketLengths:histogram:numbins 70
+scalar RnisTest.mecHost.upf_mec.ppp[0].queue incomingPacketLengths:histogram:rangemin 0
+scalar RnisTest.mecHost.upf_mec.ppp[0].queue incomingPacketLengths:histogram:rangemax 7000
+scalar RnisTest.mecHost.upf_mec.ppp[0].queue incomingPacketLengths:histogram:underflows 0
+scalar RnisTest.mecHost.upf_mec.ppp[0].queue incomingPacketLengths:histogram:overflows 0
+scalar RnisTest.mecHost.upf_mec.dnPpp.queue queueingTime:histogram:count 1
+scalar RnisTest.mecHost.upf_mec.dnPpp.queue queueingTime:histogram:sumweights 1
+scalar RnisTest.mecHost.upf_mec.dnPpp.queue queueingTime:histogram:mean 0
+scalar RnisTest.mecHost.upf_mec.dnPpp.queue queueingTime:histogram:stddev nan
+scalar RnisTest.mecHost.upf_mec.dnPpp.queue queueingTime:histogram:min 0
+scalar RnisTest.mecHost.upf_mec.dnPpp.queue queueingTime:histogram:max 0
+scalar RnisTest.mecHost.upf_mec.dnPpp.queue queueingTime:histogram:numbins 50
+scalar RnisTest.mecHost.upf_mec.dnPpp.queue queueingTime:histogram:rangemin -0.5
+scalar RnisTest.mecHost.upf_mec.dnPpp.queue queueingTime:histogram:rangemax 0.5
+scalar RnisTest.mecHost.upf_mec.dnPpp.queue queueingTime:histogram:underflows 0
+scalar RnisTest.mecHost.upf_mec.dnPpp.queue queueingTime:histogram:overflows 0
+scalar RnisTest.mecHost.upf_mec.dnPpp.queue outgoingPacketLengths:histogram:count 1
+scalar RnisTest.mecHost.upf_mec.dnPpp.queue outgoingPacketLengths:histogram:sumweights 1
+scalar RnisTest.mecHost.upf_mec.dnPpp.queue outgoingPacketLengths:histogram:mean 384
+scalar RnisTest.mecHost.upf_mec.dnPpp.queue outgoingPacketLengths:histogram:stddev nan
+scalar RnisTest.mecHost.upf_mec.dnPpp.queue outgoingPacketLengths:histogram:min 384
+scalar RnisTest.mecHost.upf_mec.dnPpp.queue outgoingPacketLengths:histogram:max 384
+scalar RnisTest.mecHost.upf_mec.dnPpp.queue outgoingPacketLengths:histogram:numbins 2
+scalar RnisTest.mecHost.upf_mec.dnPpp.queue outgoingPacketLengths:histogram:rangemin 383
+scalar RnisTest.mecHost.upf_mec.dnPpp.queue outgoingPacketLengths:histogram:rangemax 385
+scalar RnisTest.mecHost.upf_mec.dnPpp.queue outgoingPacketLengths:histogram:underflows 0
+scalar RnisTest.mecHost.upf_mec.dnPpp.queue outgoingPacketLengths:histogram:overflows 0
+scalar RnisTest.mecHost.upf_mec.dnPpp.queue flowQueueingTime:histogram:count 0
+scalar RnisTest.mecHost.upf_mec.dnPpp.queue flowQueueingTime:histogram:sumweights 0
+scalar RnisTest.mecHost.upf_mec.dnPpp.queue flowQueueingTime:histogram:mean nan
+scalar RnisTest.mecHost.upf_mec.dnPpp.queue flowQueueingTime:histogram:stddev nan
+scalar RnisTest.mecHost.upf_mec.dnPpp.queue flowQueueingTime:histogram:min nan
+scalar RnisTest.mecHost.upf_mec.dnPpp.queue flowQueueingTime:histogram:max nan
+scalar RnisTest.mecHost.upf_mec.dnPpp.queue flowQueueingTime:histogram:numbins 1
+scalar RnisTest.mecHost.upf_mec.dnPpp.queue flowQueueingTime:histogram:rangemin 0
+scalar RnisTest.mecHost.upf_mec.dnPpp.queue flowQueueingTime:histogram:rangemax 1
+scalar RnisTest.mecHost.upf_mec.dnPpp.queue flowQueueingTime:histogram:underflows 0
+scalar RnisTest.mecHost.upf_mec.dnPpp.queue flowQueueingTime:histogram:overflows 0
+scalar RnisTest.mecHost.upf_mec.dnPpp.queue incomingPacketLengths:histogram:count 1
+scalar RnisTest.mecHost.upf_mec.dnPpp.queue incomingPacketLengths:histogram:sumweights 1
+scalar RnisTest.mecHost.upf_mec.dnPpp.queue incomingPacketLengths:histogram:mean 384
+scalar RnisTest.mecHost.upf_mec.dnPpp.queue incomingPacketLengths:histogram:stddev nan
+scalar RnisTest.mecHost.upf_mec.dnPpp.queue incomingPacketLengths:histogram:min 384
+scalar RnisTest.mecHost.upf_mec.dnPpp.queue incomingPacketLengths:histogram:max 384
+scalar RnisTest.mecHost.upf_mec.dnPpp.queue incomingPacketLengths:histogram:numbins 2
+scalar RnisTest.mecHost.upf_mec.dnPpp.queue incomingPacketLengths:histogram:rangemin 383
+scalar RnisTest.mecHost.upf_mec.dnPpp.queue incomingPacketLengths:histogram:rangemax 385
+scalar RnisTest.mecHost.upf_mec.dnPpp.queue incomingPacketLengths:histogram:underflows 0
+scalar RnisTest.mecHost.upf_mec.dnPpp.queue incomingPacketLengths:histogram:overflows 0
+scalar RnisTest.ualcmp.pppIf.queue queueingTime:histogram:count 7
+scalar RnisTest.ualcmp.pppIf.queue queueingTime:histogram:sumweights 7
+scalar RnisTest.ualcmp.pppIf.queue queueingTime:histogram:mean 0
+scalar RnisTest.ualcmp.pppIf.queue queueingTime:histogram:stddev 0
+scalar RnisTest.ualcmp.pppIf.queue queueingTime:histogram:min 0
+scalar RnisTest.ualcmp.pppIf.queue queueingTime:histogram:max 0
+scalar RnisTest.ualcmp.pppIf.queue queueingTime:histogram:numbins 50
+scalar RnisTest.ualcmp.pppIf.queue queueingTime:histogram:rangemin -0.5
+scalar RnisTest.ualcmp.pppIf.queue queueingTime:histogram:rangemax 0.5
+scalar RnisTest.ualcmp.pppIf.queue queueingTime:histogram:underflows 0
+scalar RnisTest.ualcmp.pppIf.queue queueingTime:histogram:overflows 0
+scalar RnisTest.ualcmp.pppIf.queue outgoingPacketLengths:histogram:count 7
+scalar RnisTest.ualcmp.pppIf.queue outgoingPacketLengths:histogram:sumweights 7
+scalar RnisTest.ualcmp.pppIf.queue outgoingPacketLengths:histogram:mean 980.5714285714286
+scalar RnisTest.ualcmp.pppIf.queue outgoingPacketLengths:histogram:stddev 1132.0858119923091
+scalar RnisTest.ualcmp.pppIf.queue outgoingPacketLengths:histogram:min 320
+scalar RnisTest.ualcmp.pppIf.queue outgoingPacketLengths:histogram:max 3432
+scalar RnisTest.ualcmp.pppIf.queue outgoingPacketLengths:histogram:numbins 85
+scalar RnisTest.ualcmp.pppIf.queue outgoingPacketLengths:histogram:rangemin 0
+scalar RnisTest.ualcmp.pppIf.queue outgoingPacketLengths:histogram:rangemax 4250
+scalar RnisTest.ualcmp.pppIf.queue outgoingPacketLengths:histogram:underflows 0
+scalar RnisTest.ualcmp.pppIf.queue outgoingPacketLengths:histogram:overflows 0
+scalar RnisTest.ualcmp.pppIf.queue flowQueueingTime:histogram:count 0
+scalar RnisTest.ualcmp.pppIf.queue flowQueueingTime:histogram:sumweights 0
+scalar RnisTest.ualcmp.pppIf.queue flowQueueingTime:histogram:mean nan
+scalar RnisTest.ualcmp.pppIf.queue flowQueueingTime:histogram:stddev nan
+scalar RnisTest.ualcmp.pppIf.queue flowQueueingTime:histogram:min nan
+scalar RnisTest.ualcmp.pppIf.queue flowQueueingTime:histogram:max nan
+scalar RnisTest.ualcmp.pppIf.queue flowQueueingTime:histogram:numbins 1
+scalar RnisTest.ualcmp.pppIf.queue flowQueueingTime:histogram:rangemin 0
+scalar RnisTest.ualcmp.pppIf.queue flowQueueingTime:histogram:rangemax 1
+scalar RnisTest.ualcmp.pppIf.queue flowQueueingTime:histogram:underflows 0
+scalar RnisTest.ualcmp.pppIf.queue flowQueueingTime:histogram:overflows 0
+scalar RnisTest.ualcmp.pppIf.queue incomingPacketLengths:histogram:count 7
+scalar RnisTest.ualcmp.pppIf.queue incomingPacketLengths:histogram:sumweights 7
+scalar RnisTest.ualcmp.pppIf.queue incomingPacketLengths:histogram:mean 980.5714285714286
+scalar RnisTest.ualcmp.pppIf.queue incomingPacketLengths:histogram:stddev 1132.0858119923091
+scalar RnisTest.ualcmp.pppIf.queue incomingPacketLengths:histogram:min 320
+scalar RnisTest.ualcmp.pppIf.queue incomingPacketLengths:histogram:max 3432
+scalar RnisTest.ualcmp.pppIf.queue incomingPacketLengths:histogram:numbins 85
+scalar RnisTest.ualcmp.pppIf.queue incomingPacketLengths:histogram:rangemin 0
+scalar RnisTest.ualcmp.pppIf.queue incomingPacketLengths:histogram:rangemax 4250
+scalar RnisTest.ualcmp.pppIf.queue incomingPacketLengths:histogram:underflows 0
+scalar RnisTest.ualcmp.pppIf.queue incomingPacketLengths:histogram:overflows 0
+statistic RnisTest.upf.ppp[0].queue queueingTime:histogram
+field count 7
+field mean 0
+field stddev 0
+field min 0
+field max 0
+field sum 0
+field sqrsum 0
+bin	-inf	0
+bin	-0.5	0
+bin	-0.48	0
+bin	-0.46	0
+bin	-0.44	0
+bin	-0.42	0
+bin	-0.4	0
+bin	-0.38	0
+bin	-0.36	0
+bin	-0.33999999999999997	0
+bin	-0.32	0
+bin	-0.3	0
+bin	-0.28	0
+bin	-0.26	0
+bin	-0.24	0
+bin	-0.21999999999999997	0
+bin	-0.2	0
+bin	-0.18	0
+bin	-0.15999999999999998	0
+bin	-0.14	0
+bin	-0.12	0
+bin	-0.09999999999999998	0
+bin	-0.08000000000000002	0
+bin	-0.06	0
+bin	-0.03999999999999998	0
+bin	-0.020000000000000018	0
+bin	0	7
+bin	0.020000000000000018	0
+bin	0.040000000000000036	0
+bin	0.06000000000000005	0
+bin	0.07999999999999996	0
+bin	0.09999999999999998	0
+bin	0.12	0
+bin	0.14	0
+bin	0.16000000000000003	0
+bin	0.18000000000000005	0
+bin	0.20000000000000007	0
+bin	0.21999999999999997	0
+bin	0.24	0
+bin	0.26	0
+bin	0.28	0
+bin	0.30000000000000004	0
+bin	0.32000000000000006	0
+bin	0.33999999999999997	0
+bin	0.36	0
+bin	0.38	0
+bin	0.4	0
+bin	0.42000000000000004	0
+bin	0.44000000000000006	0
+bin	0.45999999999999996	0
+bin	0.48	0
+bin	0.5	0
+statistic RnisTest.upf.ppp[0].queue outgoingPacketLengths:histogram
+field count 7
+field mean 1332.5714285714287
+field stddev 1132.0858119923091
+field min 672
+field max 3784
+field sum 9328
+field sqrsum 20119936
+bin	-inf	0
+bin	0	0
+bin	100	0
+bin	200	0
+bin	300	0
+bin	400	0
+bin	500	0
+bin	600	3
+bin	700	1
+bin	800	0
+bin	900	0
+bin	1000	0
+bin	1100	0
+bin	1200	0
+bin	1300	1
+bin	1400	1
+bin	1500	0
+bin	1600	0
+bin	1700	0
+bin	1800	0
+bin	1900	0
+bin	2000	0
+bin	2100	0
+bin	2200	0
+bin	2300	0
+bin	2400	0
+bin	2500	0
+bin	2600	0
+bin	2700	0
+bin	2800	0
+bin	2900	0
+bin	3000	0
+bin	3100	0
+bin	3200	0
+bin	3300	0
+bin	3400	0
+bin	3500	0
+bin	3600	0
+bin	3700	1
+bin	3800	0
+bin	3900	0
+bin	4000	0
+bin	4100	0
+bin	4200	0
+bin	4300	0
+bin	4400	0
+bin	4500	0
+bin	4600	0
+statistic RnisTest.upf.ppp[0].queue flowQueueingTime:histogram
+field count 0
+field mean nan
+field stddev nan
+field min nan
+field max nan
+field sum 0
+field sqrsum 0
+bin	-inf	0
+bin	0	0
+bin	1	0
+statistic RnisTest.upf.ppp[0].queue incomingPacketLengths:histogram
+field count 7
+field mean 1332.5714285714287
+field stddev 1132.0858119923091
+field min 672
+field max 3784
+field sum 9328
+field sqrsum 20119936
+bin	-inf	0
+bin	0	0
+bin	100	0
+bin	200	0
+bin	300	0
+bin	400	0
+bin	500	0
+bin	600	3
+bin	700	1
+bin	800	0
+bin	900	0
+bin	1000	0
+bin	1100	0
+bin	1200	0
+bin	1300	1
+bin	1400	1
+bin	1500	0
+bin	1600	0
+bin	1700	0
+bin	1800	0
+bin	1900	0
+bin	2000	0
+bin	2100	0
+bin	2200	0
+bin	2300	0
+bin	2400	0
+bin	2500	0
+bin	2600	0
+bin	2700	0
+bin	2800	0
+bin	2900	0
+bin	3000	0
+bin	3100	0
+bin	3200	0
+bin	3300	0
+bin	3400	0
+bin	3500	0
+bin	3600	0
+bin	3700	1
+bin	3800	0
+bin	3900	0
+bin	4000	0
+bin	4100	0
+bin	4200	0
+bin	4300	0
+bin	4400	0
+bin	4500	0
+bin	4600	0
+statistic RnisTest.upf.dnPpp.queue queueingTime:histogram
+field count 8
+field mean 0
+field stddev 0
+field min 0
+field max 0
+field sum 0
+field sqrsum 0
+bin	-inf	0
+bin	-0.5	0
+bin	-0.48	0
+bin	-0.46	0
+bin	-0.44	0
+bin	-0.42	0
+bin	-0.4	0
+bin	-0.38	0
+bin	-0.36	0
+bin	-0.33999999999999997	0
+bin	-0.32	0
+bin	-0.3	0
+bin	-0.28	0
+bin	-0.26	0
+bin	-0.24	0
+bin	-0.21999999999999997	0
+bin	-0.2	0
+bin	-0.18	0
+bin	-0.15999999999999998	0
+bin	-0.14	0
+bin	-0.12	0
+bin	-0.09999999999999998	0
+bin	-0.08000000000000002	0
+bin	-0.06	0
+bin	-0.03999999999999998	0
+bin	-0.020000000000000018	0
+bin	0	8
+bin	0.020000000000000018	0
+bin	0.040000000000000036	0
+bin	0.06000000000000005	0
+bin	0.07999999999999996	0
+bin	0.09999999999999998	0
+bin	0.12	0
+bin	0.14	0
+bin	0.16000000000000003	0
+bin	0.18000000000000005	0
+bin	0.20000000000000007	0
+bin	0.21999999999999997	0
+bin	0.24	0
+bin	0.26	0
+bin	0.28	0
+bin	0.30000000000000004	0
+bin	0.32000000000000006	0
+bin	0.33999999999999997	0
+bin	0.36	0
+bin	0.38	0
+bin	0.4	0
+bin	0.42000000000000004	0
+bin	0.44000000000000006	0
+bin	0.45999999999999996	0
+bin	0.48	0
+bin	0.5	0
+statistic RnisTest.upf.dnPpp.queue outgoingPacketLengths:histogram
+field count 8
+field mean 889
+field stddev 840.6521278150672
+field min 320
+field max 2552
+field sum 7112
+field sqrsum 11269440
+bin	-inf	0
+bin	0	0
+bin	50	0
+bin	100	0
+bin	150	0
+bin	200	0
+bin	250	0
+bin	300	4
+bin	350	1
+bin	400	0
+bin	450	0
+bin	500	0
+bin	550	0
+bin	600	0
+bin	650	0
+bin	700	0
+bin	750	0
+bin	800	0
+bin	850	0
+bin	900	0
+bin	950	0
+bin	1000	0
+bin	1050	0
+bin	1100	0
+bin	1150	0
+bin	1200	0
+bin	1250	0
+bin	1300	0
+bin	1350	1
+bin	1400	0
+bin	1450	0
+bin	1500	1
+bin	1550	0
+bin	1600	0
+bin	1650	0
+bin	1700	0
+bin	1750	0
+bin	1800	0
+bin	1850	0
+bin	1900	0
+bin	1950	0
+bin	2000	0
+bin	2050	0
+bin	2100	0
+bin	2150	0
+bin	2200	0
+bin	2250	0
+bin	2300	0
+bin	2350	0
+bin	2400	0
+bin	2450	0
+bin	2500	0
+bin	2550	1
+bin	2600	0
+bin	2650	0
+bin	2700	0
+bin	2750	0
+bin	2800	0
+bin	2850	0
+bin	2900	0
+bin	2950	0
+bin	3000	0
+bin	3050	0
+bin	3100	0
+bin	3150	0
+statistic RnisTest.upf.dnPpp.queue flowQueueingTime:histogram
+field count 0
+field mean nan
+field stddev nan
+field min nan
+field max nan
+field sum 0
+field sqrsum 0
+bin	-inf	0
+bin	0	0
+bin	1	0
+statistic RnisTest.upf.dnPpp.queue incomingPacketLengths:histogram
+field count 8
+field mean 889
+field stddev 840.6521278150672
+field min 320
+field max 2552
+field sum 7112
+field sqrsum 11269440
+bin	-inf	0
+bin	0	0
+bin	50	0
+bin	100	0
+bin	150	0
+bin	200	0
+bin	250	0
+bin	300	4
+bin	350	1
+bin	400	0
+bin	450	0
+bin	500	0
+bin	550	0
+bin	600	0
+bin	650	0
+bin	700	0
+bin	750	0
+bin	800	0
+bin	850	0
+bin	900	0
+bin	950	0
+bin	1000	0
+bin	1050	0
+bin	1100	0
+bin	1150	0
+bin	1200	0
+bin	1250	0
+bin	1300	0
+bin	1350	1
+bin	1400	0
+bin	1450	0
+bin	1500	1
+bin	1550	0
+bin	1600	0
+bin	1650	0
+bin	1700	0
+bin	1750	0
+bin	1800	0
+bin	1850	0
+bin	1900	0
+bin	1950	0
+bin	2000	0
+bin	2050	0
+bin	2100	0
+bin	2150	0
+bin	2200	0
+bin	2250	0
+bin	2300	0
+bin	2350	0
+bin	2400	0
+bin	2450	0
+bin	2500	0
+bin	2550	1
+bin	2600	0
+bin	2650	0
+bin	2700	0
+bin	2750	0
+bin	2800	0
+bin	2850	0
+bin	2900	0
+bin	2950	0
+bin	3000	0
+bin	3050	0
+bin	3100	0
+bin	3150	0
+statistic RnisTest.iUpf.ppp[0].queue queueingTime:histogram
+field count 8
+field mean 0
+field stddev 0
+field min 0
+field max 0
+field sum 0
+field sqrsum 0
+bin	-inf	0
+bin	-0.5	0
+bin	-0.48	0
+bin	-0.46	0
+bin	-0.44	0
+bin	-0.42	0
+bin	-0.4	0
+bin	-0.38	0
+bin	-0.36	0
+bin	-0.33999999999999997	0
+bin	-0.32	0
+bin	-0.3	0
+bin	-0.28	0
+bin	-0.26	0
+bin	-0.24	0
+bin	-0.21999999999999997	0
+bin	-0.2	0
+bin	-0.18	0
+bin	-0.15999999999999998	0
+bin	-0.14	0
+bin	-0.12	0
+bin	-0.09999999999999998	0
+bin	-0.08000000000000002	0
+bin	-0.06	0
+bin	-0.03999999999999998	0
+bin	-0.020000000000000018	0
+bin	0	8
+bin	0.020000000000000018	0
+bin	0.040000000000000036	0
+bin	0.06000000000000005	0
+bin	0.07999999999999996	0
+bin	0.09999999999999998	0
+bin	0.12	0
+bin	0.14	0
+bin	0.16000000000000003	0
+bin	0.18000000000000005	0
+bin	0.20000000000000007	0
+bin	0.21999999999999997	0
+bin	0.24	0
+bin	0.26	0
+bin	0.28	0
+bin	0.30000000000000004	0
+bin	0.32000000000000006	0
+bin	0.33999999999999997	0
+bin	0.36	0
+bin	0.38	0
+bin	0.4	0
+bin	0.42000000000000004	0
+bin	0.44000000000000006	0
+bin	0.45999999999999996	0
+bin	0.48	0
+bin	0.5	0
+statistic RnisTest.iUpf.ppp[0].queue outgoingPacketLengths:histogram
+field count 8
+field mean 1241
+field stddev 840.6521278150672
+field min 672
+field max 2904
+field sum 9928
+field sqrsum 17267520
+bin	-inf	0
+bin	100	0
+bin	150	0
+bin	200	0
+bin	250	0
+bin	300	0
+bin	350	0
+bin	400	0
+bin	450	0
+bin	500	0
+bin	550	0
+bin	600	0
+bin	650	4
+bin	700	1
+bin	750	0
+bin	800	0
+bin	850	0
+bin	900	0
+bin	950	0
+bin	1000	0
+bin	1050	0
+bin	1100	0
+bin	1150	0
+bin	1200	0
+bin	1250	0
+bin	1300	0
+bin	1350	0
+bin	1400	0
+bin	1450	0
+bin	1500	0
+bin	1550	0
+bin	1600	0
+bin	1650	0
+bin	1700	1
+bin	1750	0
+bin	1800	0
+bin	1850	1
+bin	1900	0
+bin	1950	0
+bin	2000	0
+bin	2050	0
+bin	2100	0
+bin	2150	0
+bin	2200	0
+bin	2250	0
+bin	2300	0
+bin	2350	0
+bin	2400	0
+bin	2450	0
+bin	2500	0
+bin	2550	0
+bin	2600	0
+bin	2650	0
+bin	2700	0
+bin	2750	0
+bin	2800	0
+bin	2850	0
+bin	2900	1
+bin	2950	0
+bin	3000	0
+bin	3050	0
+bin	3100	0
+bin	3150	0
+bin	3200	0
+bin	3250	0
+bin	3300	0
+bin	3350	0
+bin	3400	0
+bin	3450	0
+bin	3500	0
+statistic RnisTest.iUpf.ppp[0].queue flowQueueingTime:histogram
+field count 0
+field mean nan
+field stddev nan
+field min nan
+field max nan
+field sum 0
+field sqrsum 0
+bin	-inf	0
+bin	0	0
+bin	1	0
+statistic RnisTest.iUpf.ppp[0].queue incomingPacketLengths:histogram
+field count 8
+field mean 1241
+field stddev 840.6521278150672
+field min 672
+field max 2904
+field sum 9928
+field sqrsum 17267520
+bin	-inf	0
+bin	100	0
+bin	150	0
+bin	200	0
+bin	250	0
+bin	300	0
+bin	350	0
+bin	400	0
+bin	450	0
+bin	500	0
+bin	550	0
+bin	600	0
+bin	650	4
+bin	700	1
+bin	750	0
+bin	800	0
+bin	850	0
+bin	900	0
+bin	950	0
+bin	1000	0
+bin	1050	0
+bin	1100	0
+bin	1150	0
+bin	1200	0
+bin	1250	0
+bin	1300	0
+bin	1350	0
+bin	1400	0
+bin	1450	0
+bin	1500	0
+bin	1550	0
+bin	1600	0
+bin	1650	0
+bin	1700	1
+bin	1750	0
+bin	1800	0
+bin	1850	1
+bin	1900	0
+bin	1950	0
+bin	2000	0
+bin	2050	0
+bin	2100	0
+bin	2150	0
+bin	2200	0
+bin	2250	0
+bin	2300	0
+bin	2350	0
+bin	2400	0
+bin	2450	0
+bin	2500	0
+bin	2550	0
+bin	2600	0
+bin	2650	0
+bin	2700	0
+bin	2750	0
+bin	2800	0
+bin	2850	0
+bin	2900	1
+bin	2950	0
+bin	3000	0
+bin	3050	0
+bin	3100	0
+bin	3150	0
+bin	3200	0
+bin	3250	0
+bin	3300	0
+bin	3350	0
+bin	3400	0
+bin	3450	0
+bin	3500	0
+statistic RnisTest.iUpf.ppp[1].queue queueingTime:histogram
+field count 39
+field mean 0
+field stddev 0
+field min 0
+field max 0
+field sum 0
+field sqrsum 0
+bin	-inf	0
+bin	-0.5	0
+bin	-0.48	0
+bin	-0.46	0
+bin	-0.44	0
+bin	-0.42	0
+bin	-0.4	0
+bin	-0.38	0
+bin	-0.36	0
+bin	-0.33999999999999997	0
+bin	-0.32	0
+bin	-0.3	0
+bin	-0.28	0
+bin	-0.26	0
+bin	-0.24	0
+bin	-0.21999999999999997	0
+bin	-0.2	0
+bin	-0.18	0
+bin	-0.15999999999999998	0
+bin	-0.14	0
+bin	-0.12	0
+bin	-0.09999999999999998	0
+bin	-0.08000000000000002	0
+bin	-0.06	0
+bin	-0.03999999999999998	0
+bin	-0.020000000000000018	0
+bin	0	39
+bin	0.020000000000000018	0
+bin	0.040000000000000036	0
+bin	0.06000000000000005	0
+bin	0.07999999999999996	0
+bin	0.09999999999999998	0
+bin	0.12	0
+bin	0.14	0
+bin	0.16000000000000003	0
+bin	0.18000000000000005	0
+bin	0.20000000000000007	0
+bin	0.21999999999999997	0
+bin	0.24	0
+bin	0.26	0
+bin	0.28	0
+bin	0.30000000000000004	0
+bin	0.32000000000000006	0
+bin	0.33999999999999997	0
+bin	0.36	0
+bin	0.38	0
+bin	0.4	0
+bin	0.42000000000000004	0
+bin	0.44000000000000006	0
+bin	0.45999999999999996	0
+bin	0.48	0
+bin	0.5	0
+statistic RnisTest.iUpf.ppp[1].queue outgoingPacketLengths:histogram
+field count 39
+field mean 4726.5641025641025
+field stddev 1853.274652222978
+field min 592
+field max 5640
+field sum 184336
+field sqrsum 1001791744
+bin	-inf	0
+bin	0	0
+bin	100	0
+bin	200	0
+bin	300	0
+bin	400	0
+bin	500	1
+bin	600	3
+bin	700	1
+bin	800	0
+bin	900	0
+bin	1000	0
+bin	1100	0
+bin	1200	0
+bin	1300	1
+bin	1400	1
+bin	1500	0
+bin	1600	0
+bin	1700	0
+bin	1800	0
+bin	1900	0
+bin	2000	0
+bin	2100	0
+bin	2200	0
+bin	2300	0
+bin	2400	0
+bin	2500	0
+bin	2600	0
+bin	2700	0
+bin	2800	0
+bin	2900	0
+bin	3000	0
+bin	3100	0
+bin	3200	0
+bin	3300	0
+bin	3400	0
+bin	3500	0
+bin	3600	0
+bin	3700	1
+bin	3800	0
+bin	3900	0
+bin	4000	0
+bin	4100	0
+bin	4200	0
+bin	4300	0
+bin	4400	0
+bin	4500	0
+bin	4600	0
+bin	4700	0
+bin	4800	0
+bin	4900	0
+bin	5000	0
+bin	5100	0
+bin	5200	0
+bin	5300	0
+bin	5400	0
+bin	5500	0
+bin	5600	31
+bin	5700	0
+bin	5800	0
+bin	5900	0
+bin	6000	0
+bin	6100	0
+bin	6200	0
+bin	6300	0
+bin	6400	0
+bin	6500	0
+bin	6600	0
+bin	6700	0
+bin	6800	0
+bin	6900	0
+bin	7000	0
+statistic RnisTest.iUpf.ppp[1].queue flowQueueingTime:histogram
+field count 0
+field mean nan
+field stddev nan
+field min nan
+field max nan
+field sum 0
+field sqrsum 0
+bin	-inf	0
+bin	0	0
+bin	1	0
+statistic RnisTest.iUpf.ppp[1].queue incomingPacketLengths:histogram
+field count 39
+field mean 4726.5641025641025
+field stddev 1853.274652222978
+field min 592
+field max 5640
+field sum 184336
+field sqrsum 1001791744
+bin	-inf	0
+bin	0	0
+bin	100	0
+bin	200	0
+bin	300	0
+bin	400	0
+bin	500	1
+bin	600	3
+bin	700	1
+bin	800	0
+bin	900	0
+bin	1000	0
+bin	1100	0
+bin	1200	0
+bin	1300	1
+bin	1400	1
+bin	1500	0
+bin	1600	0
+bin	1700	0
+bin	1800	0
+bin	1900	0
+bin	2000	0
+bin	2100	0
+bin	2200	0
+bin	2300	0
+bin	2400	0
+bin	2500	0
+bin	2600	0
+bin	2700	0
+bin	2800	0
+bin	2900	0
+bin	3000	0
+bin	3100	0
+bin	3200	0
+bin	3300	0
+bin	3400	0
+bin	3500	0
+bin	3600	0
+bin	3700	1
+bin	3800	0
+bin	3900	0
+bin	4000	0
+bin	4100	0
+bin	4200	0
+bin	4300	0
+bin	4400	0
+bin	4500	0
+bin	4600	0
+bin	4700	0
+bin	4800	0
+bin	4900	0
+bin	5000	0
+bin	5100	0
+bin	5200	0
+bin	5300	0
+bin	5400	0
+bin	5500	0
+bin	5600	31
+bin	5700	0
+bin	5800	0
+bin	5900	0
+bin	6000	0
+bin	6100	0
+bin	6200	0
+bin	6300	0
+bin	6400	0
+bin	6500	0
+bin	6600	0
+bin	6700	0
+bin	6800	0
+bin	6900	0
+bin	7000	0
+statistic RnisTest.iUpf.ppp[2].queue queueingTime:histogram
+field count 1
+field mean 0
+field stddev nan
+field min 0
+field max 0
+field sum 0
+field sqrsum 0
+bin	-inf	0
+bin	-0.5	0
+bin	-0.48	0
+bin	-0.46	0
+bin	-0.44	0
+bin	-0.42	0
+bin	-0.4	0
+bin	-0.38	0
+bin	-0.36	0
+bin	-0.33999999999999997	0
+bin	-0.32	0
+bin	-0.3	0
+bin	-0.28	0
+bin	-0.26	0
+bin	-0.24	0
+bin	-0.21999999999999997	0
+bin	-0.2	0
+bin	-0.18	0
+bin	-0.15999999999999998	0
+bin	-0.14	0
+bin	-0.12	0
+bin	-0.09999999999999998	0
+bin	-0.08000000000000002	0
+bin	-0.06	0
+bin	-0.03999999999999998	0
+bin	-0.020000000000000018	0
+bin	0	1
+bin	0.020000000000000018	0
+bin	0.040000000000000036	0
+bin	0.06000000000000005	0
+bin	0.07999999999999996	0
+bin	0.09999999999999998	0
+bin	0.12	0
+bin	0.14	0
+bin	0.16000000000000003	0
+bin	0.18000000000000005	0
+bin	0.20000000000000007	0
+bin	0.21999999999999997	0
+bin	0.24	0
+bin	0.26	0
+bin	0.28	0
+bin	0.30000000000000004	0
+bin	0.32000000000000006	0
+bin	0.33999999999999997	0
+bin	0.36	0
+bin	0.38	0
+bin	0.4	0
+bin	0.42000000000000004	0
+bin	0.44000000000000006	0
+bin	0.45999999999999996	0
+bin	0.48	0
+bin	0.5	0
+statistic RnisTest.iUpf.ppp[2].queue outgoingPacketLengths:histogram
+field count 1
+field mean 736
+field stddev nan
+field min 736
+field max 736
+field sum 736
+field sqrsum 541696
+bin	-inf	0
+bin	735	0
+bin	736	1
+bin	737	0
+statistic RnisTest.iUpf.ppp[2].queue flowQueueingTime:histogram
+field count 0
+field mean nan
+field stddev nan
+field min nan
+field max nan
+field sum 0
+field sqrsum 0
+bin	-inf	0
+bin	0	0
+bin	1	0
+statistic RnisTest.iUpf.ppp[2].queue incomingPacketLengths:histogram
+field count 1
+field mean 736
+field stddev nan
+field min 736
+field max 736
+field sum 736
+field sqrsum 541696
+bin	-inf	0
+bin	735	0
+bin	736	1
+bin	737	0
+statistic RnisTest.iUpf.dnPpp.queue queueingTime:histogram
+field count 0
+field mean nan
+field stddev nan
+field min nan
+field max nan
+field sum 0
+field sqrsum 0
+bin	-inf	0
+bin	0	0
+bin	1	0
+statistic RnisTest.iUpf.dnPpp.queue outgoingPacketLengths:histogram
+field count 0
+field mean nan
+field stddev nan
+field min nan
+field max nan
+field sum 0
+field sqrsum 0
+bin	-inf	0
+bin	0	0
+bin	1	0
+statistic RnisTest.iUpf.dnPpp.queue flowQueueingTime:histogram
+field count 0
+field mean nan
+field stddev nan
+field min nan
+field max nan
+field sum 0
+field sqrsum 0
+bin	-inf	0
+bin	0	0
+bin	1	0
+statistic RnisTest.iUpf.dnPpp.queue incomingPacketLengths:histogram
+field count 0
+field mean nan
+field stddev nan
+field min nan
+field max nan
+field sum 0
+field sqrsum 0
+bin	-inf	0
+bin	0	0
+bin	1	0
+statistic RnisTest.gNodeB1.pppIf.queue queueingTime:histogram
+field count 9
+field mean 8.08888888888889e-09
+field stddev 2.426666666666667e-08
+field min 0
+field max 7.28e-08
+field sum 7.28e-08
+field sqrsum 5.2998400000000005e-15
+bin	-inf	0
+bin	0	8
+bin	2.0000000000000005e-09	0
+bin	4.000000000000001e-09	0
+bin	6.000000000000002e-09	0
+bin	8.000000000000002e-09	0
+bin	1.0000000000000004e-08	0
+bin	1.2000000000000003e-08	0
+bin	1.4000000000000003e-08	0
+bin	1.6000000000000004e-08	0
+bin	1.8000000000000006e-08	0
+bin	2.0000000000000007e-08	0
+bin	2.2000000000000005e-08	0
+bin	2.4000000000000006e-08	0
+bin	2.6000000000000008e-08	0
+bin	2.8000000000000006e-08	0
+bin	3.000000000000001e-08	0
+bin	3.200000000000001e-08	0
+bin	3.4000000000000007e-08	0
+bin	3.600000000000001e-08	0
+bin	3.800000000000001e-08	0
+bin	4.0000000000000014e-08	0
+bin	4.200000000000001e-08	0
+bin	4.400000000000001e-08	0
+bin	4.6000000000000015e-08	0
+bin	4.800000000000001e-08	0
+bin	5.000000000000001e-08	0
+bin	5.2000000000000016e-08	0
+bin	5.4000000000000014e-08	0
+bin	5.600000000000001e-08	0
+bin	5.8000000000000016e-08	0
+bin	6.000000000000002e-08	0
+bin	6.200000000000001e-08	0
+bin	6.400000000000002e-08	0
+bin	6.600000000000002e-08	0
+bin	6.800000000000001e-08	0
+bin	7.000000000000002e-08	0
+bin	7.200000000000002e-08	1
+bin	7.400000000000001e-08	0
+bin	7.600000000000002e-08	0
+bin	7.800000000000002e-08	0
+bin	8.000000000000003e-08	0
+bin	8.200000000000002e-08	0
+bin	8.400000000000002e-08	0
+bin	8.600000000000003e-08	0
+bin	8.800000000000002e-08	0
+bin	9.000000000000003e-08	0
+bin	9.200000000000003e-08	0
+statistic RnisTest.gNodeB1.pppIf.queue outgoingPacketLengths:histogram
+field count 9
+field mean 1184.888888888889
+field stddev 804.1735578288502
+field min 672
+field max 2904
+field sum 10664
+field sqrsum 17809216
+bin	-inf	0
+bin	100	0
+bin	150	0
+bin	200	0
+bin	250	0
+bin	300	0
+bin	350	0
+bin	400	0
+bin	450	0
+bin	500	0
+bin	550	0
+bin	600	0
+bin	650	4
+bin	700	2
+bin	750	0
+bin	800	0
+bin	850	0
+bin	900	0
+bin	950	0
+bin	1000	0
+bin	1050	0
+bin	1100	0
+bin	1150	0
+bin	1200	0
+bin	1250	0
+bin	1300	0
+bin	1350	0
+bin	1400	0
+bin	1450	0
+bin	1500	0
+bin	1550	0
+bin	1600	0
+bin	1650	0
+bin	1700	1
+bin	1750	0
+bin	1800	0
+bin	1850	1
+bin	1900	0
+bin	1950	0
+bin	2000	0
+bin	2050	0
+bin	2100	0
+bin	2150	0
+bin	2200	0
+bin	2250	0
+bin	2300	0
+bin	2350	0
+bin	2400	0
+bin	2450	0
+bin	2500	0
+bin	2550	0
+bin	2600	0
+bin	2650	0
+bin	2700	0
+bin	2750	0
+bin	2800	0
+bin	2850	0
+bin	2900	1
+bin	2950	0
+bin	3000	0
+bin	3050	0
+bin	3100	0
+bin	3150	0
+bin	3200	0
+bin	3250	0
+bin	3300	0
+bin	3350	0
+bin	3400	0
+bin	3450	0
+bin	3500	0
+statistic RnisTest.gNodeB1.pppIf.queue flowQueueingTime:histogram
+field count 0
+field mean nan
+field stddev nan
+field min nan
+field max nan
+field sum 0
+field sqrsum 0
+bin	-inf	0
+bin	0	0
+bin	1	0
+statistic RnisTest.gNodeB1.pppIf.queue incomingPacketLengths:histogram
+field count 9
+field mean 1184.888888888889
+field stddev 804.1735578288502
+field min 672
+field max 2904
+field sum 10664
+field sqrsum 17809216
+bin	-inf	0
+bin	100	0
+bin	150	0
+bin	200	0
+bin	250	0
+bin	300	0
+bin	350	0
+bin	400	0
+bin	450	0
+bin	500	0
+bin	550	0
+bin	600	0
+bin	650	4
+bin	700	2
+bin	750	0
+bin	800	0
+bin	850	0
+bin	900	0
+bin	950	0
+bin	1000	0
+bin	1050	0
+bin	1100	0
+bin	1150	0
+bin	1200	0
+bin	1250	0
+bin	1300	0
+bin	1350	0
+bin	1400	0
+bin	1450	0
+bin	1500	0
+bin	1550	0
+bin	1600	0
+bin	1650	0
+bin	1700	1
+bin	1750	0
+bin	1800	0
+bin	1850	1
+bin	1900	0
+bin	1950	0
+bin	2000	0
+bin	2050	0
+bin	2100	0
+bin	2150	0
+bin	2200	0
+bin	2250	0
+bin	2300	0
+bin	2350	0
+bin	2400	0
+bin	2450	0
+bin	2500	0
+bin	2550	0
+bin	2600	0
+bin	2650	0
+bin	2700	0
+bin	2750	0
+bin	2800	0
+bin	2850	0
+bin	2900	1
+bin	2950	0
+bin	3000	0
+bin	3050	0
+bin	3100	0
+bin	3150	0
+bin	3200	0
+bin	3250	0
+bin	3300	0
+bin	3350	0
+bin	3400	0
+bin	3450	0
+bin	3500	0
+statistic RnisTest.gNodeB1.pppMEHostIf.queue queueingTime:histogram
+field count 0
+field mean nan
+field stddev nan
+field min nan
+field max nan
+field sum 0
+field sqrsum 0
+bin	-inf	0
+bin	0	0
+bin	1	0
+statistic RnisTest.gNodeB1.pppMEHostIf.queue outgoingPacketLengths:histogram
+field count 0
+field mean nan
+field stddev nan
+field min nan
+field max nan
+field sum 0
+field sqrsum 0
+bin	-inf	0
+bin	0	0
+bin	1	0
+statistic RnisTest.gNodeB1.pppMEHostIf.queue flowQueueingTime:histogram
+field count 0
+field mean nan
+field stddev nan
+field min nan
+field max nan
+field sum 0
+field sqrsum 0
+bin	-inf	0
+bin	0	0
+bin	1	0
+statistic RnisTest.gNodeB1.pppMEHostIf.queue incomingPacketLengths:histogram
+field count 0
+field mean nan
+field stddev nan
+field min nan
+field max nan
+field sum 0
+field sqrsum 0
+bin	-inf	0
+bin	0	0
+bin	1	0
+statistic RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].queue queueingTime:histogram
+field count 32
+field mean 0
+field stddev 0
+field min 0
+field max 0
+field sum 0
+field sqrsum 0
+bin	-inf	0
+bin	-0.5	0
+bin	-0.48	0
+bin	-0.46	0
+bin	-0.44	0
+bin	-0.42	0
+bin	-0.4	0
+bin	-0.38	0
+bin	-0.36	0
+bin	-0.33999999999999997	0
+bin	-0.32	0
+bin	-0.3	0
+bin	-0.28	0
+bin	-0.26	0
+bin	-0.24	0
+bin	-0.21999999999999997	0
+bin	-0.2	0
+bin	-0.18	0
+bin	-0.15999999999999998	0
+bin	-0.14	0
+bin	-0.12	0
+bin	-0.09999999999999998	0
+bin	-0.08000000000000002	0
+bin	-0.06	0
+bin	-0.03999999999999998	0
+bin	-0.020000000000000018	0
+bin	0	32
+bin	0.020000000000000018	0
+bin	0.040000000000000036	0
+bin	0.06000000000000005	0
+bin	0.07999999999999996	0
+bin	0.09999999999999998	0
+bin	0.12	0
+bin	0.14	0
+bin	0.16000000000000003	0
+bin	0.18000000000000005	0
+bin	0.20000000000000007	0
+bin	0.21999999999999997	0
+bin	0.24	0
+bin	0.26	0
+bin	0.28	0
+bin	0.30000000000000004	0
+bin	0.32000000000000006	0
+bin	0.33999999999999997	0
+bin	0.36	0
+bin	0.38	0
+bin	0.4	0
+bin	0.42000000000000004	0
+bin	0.44000000000000006	0
+bin	0.45999999999999996	0
+bin	0.48	0
+bin	0.5	0
+statistic RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].queue outgoingPacketLengths:histogram
+field count 32
+field mean 5117
+field stddev 889.9629568224337
+field min 240
+field max 5288
+field sum 163744
+field sqrsum 862431104
+bin	-inf	0
+bin	0	0
+bin	100	0
+bin	200	1
+bin	300	0
+bin	400	0
+bin	500	0
+bin	600	0
+bin	700	0
+bin	800	0
+bin	900	0
+bin	1000	0
+bin	1100	0
+bin	1200	0
+bin	1300	0
+bin	1400	0
+bin	1500	0
+bin	1600	0
+bin	1700	0
+bin	1800	0
+bin	1900	0
+bin	2000	0
+bin	2100	0
+bin	2200	0
+bin	2300	0
+bin	2400	0
+bin	2500	0
+bin	2600	0
+bin	2700	0
+bin	2800	0
+bin	2900	0
+bin	3000	0
+bin	3100	0
+bin	3200	0
+bin	3300	0
+bin	3400	0
+bin	3500	0
+bin	3600	0
+bin	3700	0
+bin	3800	0
+bin	3900	0
+bin	4000	0
+bin	4100	0
+bin	4200	0
+bin	4300	0
+bin	4400	0
+bin	4500	0
+bin	4600	0
+bin	4700	0
+bin	4800	0
+bin	4900	0
+bin	5000	0
+bin	5100	0
+bin	5200	31
+bin	5300	0
+bin	5400	0
+bin	5500	0
+bin	5600	0
+bin	5700	0
+bin	5800	0
+bin	5900	0
+bin	6000	0
+bin	6100	0
+bin	6200	0
+bin	6300	0
+bin	6400	0
+bin	6500	0
+bin	6600	0
+statistic RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].queue flowQueueingTime:histogram
+field count 0
+field mean nan
+field stddev nan
+field min nan
+field max nan
+field sum 0
+field sqrsum 0
+bin	-inf	0
+bin	0	0
+bin	1	0
+statistic RnisTest.mecHost.virtualisationInfrastructure.pppIf[0].queue incomingPacketLengths:histogram
+field count 32
+field mean 5117
+field stddev 889.9629568224337
+field min 240
+field max 5288
+field sum 163744
+field sqrsum 862431104
+bin	-inf	0
+bin	0	0
+bin	100	0
+bin	200	1
+bin	300	0
+bin	400	0
+bin	500	0
+bin	600	0
+bin	700	0
+bin	800	0
+bin	900	0
+bin	1000	0
+bin	1100	0
+bin	1200	0
+bin	1300	0
+bin	1400	0
+bin	1500	0
+bin	1600	0
+bin	1700	0
+bin	1800	0
+bin	1900	0
+bin	2000	0
+bin	2100	0
+bin	2200	0
+bin	2300	0
+bin	2400	0
+bin	2500	0
+bin	2600	0
+bin	2700	0
+bin	2800	0
+bin	2900	0
+bin	3000	0
+bin	3100	0
+bin	3200	0
+bin	3300	0
+bin	3400	0
+bin	3500	0
+bin	3600	0
+bin	3700	0
+bin	3800	0
+bin	3900	0
+bin	4000	0
+bin	4100	0
+bin	4200	0
+bin	4300	0
+bin	4400	0
+bin	4500	0
+bin	4600	0
+bin	4700	0
+bin	4800	0
+bin	4900	0
+bin	5000	0
+bin	5100	0
+bin	5200	31
+bin	5300	0
+bin	5400	0
+bin	5500	0
+bin	5600	0
+bin	5700	0
+bin	5800	0
+bin	5900	0
+bin	6000	0
+bin	6100	0
+bin	6200	0
+bin	6300	0
+bin	6400	0
+bin	6500	0
+bin	6600	0
+statistic RnisTest.mecHost.upf_mec.ppp[0].queue queueingTime:histogram
+field count 32
+field mean 0
+field stddev 0
+field min 0
+field max 0
+field sum 0
+field sqrsum 0
+bin	-inf	0
+bin	-0.5	0
+bin	-0.48	0
+bin	-0.46	0
+bin	-0.44	0
+bin	-0.42	0
+bin	-0.4	0
+bin	-0.38	0
+bin	-0.36	0
+bin	-0.33999999999999997	0
+bin	-0.32	0
+bin	-0.3	0
+bin	-0.28	0
+bin	-0.26	0
+bin	-0.24	0
+bin	-0.21999999999999997	0
+bin	-0.2	0
+bin	-0.18	0
+bin	-0.15999999999999998	0
+bin	-0.14	0
+bin	-0.12	0
+bin	-0.09999999999999998	0
+bin	-0.08000000000000002	0
+bin	-0.06	0
+bin	-0.03999999999999998	0
+bin	-0.020000000000000018	0
+bin	0	32
+bin	0.020000000000000018	0
+bin	0.040000000000000036	0
+bin	0.06000000000000005	0
+bin	0.07999999999999996	0
+bin	0.09999999999999998	0
+bin	0.12	0
+bin	0.14	0
+bin	0.16000000000000003	0
+bin	0.18000000000000005	0
+bin	0.20000000000000007	0
+bin	0.21999999999999997	0
+bin	0.24	0
+bin	0.26	0
+bin	0.28	0
+bin	0.30000000000000004	0
+bin	0.32000000000000006	0
+bin	0.33999999999999997	0
+bin	0.36	0
+bin	0.38	0
+bin	0.4	0
+bin	0.42000000000000004	0
+bin	0.44000000000000006	0
+bin	0.45999999999999996	0
+bin	0.48	0
+bin	0.5	0
+statistic RnisTest.mecHost.upf_mec.ppp[0].queue outgoingPacketLengths:histogram
+field count 32
+field mean 5469
+field stddev 889.9629568224337
+field min 592
+field max 5640
+field sum 175008
+field sqrsum 981671808
+bin	-inf	0
+bin	0	0
+bin	100	0
+bin	200	0
+bin	300	0
+bin	400	0
+bin	500	1
+bin	600	0
+bin	700	0
+bin	800	0
+bin	900	0
+bin	1000	0
+bin	1100	0
+bin	1200	0
+bin	1300	0
+bin	1400	0
+bin	1500	0
+bin	1600	0
+bin	1700	0
+bin	1800	0
+bin	1900	0
+bin	2000	0
+bin	2100	0
+bin	2200	0
+bin	2300	0
+bin	2400	0
+bin	2500	0
+bin	2600	0
+bin	2700	0
+bin	2800	0
+bin	2900	0
+bin	3000	0
+bin	3100	0
+bin	3200	0
+bin	3300	0
+bin	3400	0
+bin	3500	0
+bin	3600	0
+bin	3700	0
+bin	3800	0
+bin	3900	0
+bin	4000	0
+bin	4100	0
+bin	4200	0
+bin	4300	0
+bin	4400	0
+bin	4500	0
+bin	4600	0
+bin	4700	0
+bin	4800	0
+bin	4900	0
+bin	5000	0
+bin	5100	0
+bin	5200	0
+bin	5300	0
+bin	5400	0
+bin	5500	0
+bin	5600	31
+bin	5700	0
+bin	5800	0
+bin	5900	0
+bin	6000	0
+bin	6100	0
+bin	6200	0
+bin	6300	0
+bin	6400	0
+bin	6500	0
+bin	6600	0
+bin	6700	0
+bin	6800	0
+bin	6900	0
+bin	7000	0
+statistic RnisTest.mecHost.upf_mec.ppp[0].queue flowQueueingTime:histogram
+field count 0
+field mean nan
+field stddev nan
+field min nan
+field max nan
+field sum 0
+field sqrsum 0
+bin	-inf	0
+bin	0	0
+bin	1	0
+statistic RnisTest.mecHost.upf_mec.ppp[0].queue incomingPacketLengths:histogram
+field count 32
+field mean 5469
+field stddev 889.9629568224337
+field min 592
+field max 5640
+field sum 175008
+field sqrsum 981671808
+bin	-inf	0
+bin	0	0
+bin	100	0
+bin	200	0
+bin	300	0
+bin	400	0
+bin	500	1
+bin	600	0
+bin	700	0
+bin	800	0
+bin	900	0
+bin	1000	0
+bin	1100	0
+bin	1200	0
+bin	1300	0
+bin	1400	0
+bin	1500	0
+bin	1600	0
+bin	1700	0
+bin	1800	0
+bin	1900	0
+bin	2000	0
+bin	2100	0
+bin	2200	0
+bin	2300	0
+bin	2400	0
+bin	2500	0
+bin	2600	0
+bin	2700	0
+bin	2800	0
+bin	2900	0
+bin	3000	0
+bin	3100	0
+bin	3200	0
+bin	3300	0
+bin	3400	0
+bin	3500	0
+bin	3600	0
+bin	3700	0
+bin	3800	0
+bin	3900	0
+bin	4000	0
+bin	4100	0
+bin	4200	0
+bin	4300	0
+bin	4400	0
+bin	4500	0
+bin	4600	0
+bin	4700	0
+bin	4800	0
+bin	4900	0
+bin	5000	0
+bin	5100	0
+bin	5200	0
+bin	5300	0
+bin	5400	0
+bin	5500	0
+bin	5600	31
+bin	5700	0
+bin	5800	0
+bin	5900	0
+bin	6000	0
+bin	6100	0
+bin	6200	0
+bin	6300	0
+bin	6400	0
+bin	6500	0
+bin	6600	0
+bin	6700	0
+bin	6800	0
+bin	6900	0
+bin	7000	0
+statistic RnisTest.mecHost.upf_mec.dnPpp.queue queueingTime:histogram
+field count 1
+field mean 0
+field stddev nan
+field min 0
+field max 0
+field sum 0
+field sqrsum 0
+bin	-inf	0
+bin	-0.5	0
+bin	-0.48	0
+bin	-0.46	0
+bin	-0.44	0
+bin	-0.42	0
+bin	-0.4	0
+bin	-0.38	0
+bin	-0.36	0
+bin	-0.33999999999999997	0
+bin	-0.32	0
+bin	-0.3	0
+bin	-0.28	0
+bin	-0.26	0
+bin	-0.24	0
+bin	-0.21999999999999997	0
+bin	-0.2	0
+bin	-0.18	0
+bin	-0.15999999999999998	0
+bin	-0.14	0
+bin	-0.12	0
+bin	-0.09999999999999998	0
+bin	-0.08000000000000002	0
+bin	-0.06	0
+bin	-0.03999999999999998	0
+bin	-0.020000000000000018	0
+bin	0	1
+bin	0.020000000000000018	0
+bin	0.040000000000000036	0
+bin	0.06000000000000005	0
+bin	0.07999999999999996	0
+bin	0.09999999999999998	0
+bin	0.12	0
+bin	0.14	0
+bin	0.16000000000000003	0
+bin	0.18000000000000005	0
+bin	0.20000000000000007	0
+bin	0.21999999999999997	0
+bin	0.24	0
+bin	0.26	0
+bin	0.28	0
+bin	0.30000000000000004	0
+bin	0.32000000000000006	0
+bin	0.33999999999999997	0
+bin	0.36	0
+bin	0.38	0
+bin	0.4	0
+bin	0.42000000000000004	0
+bin	0.44000000000000006	0
+bin	0.45999999999999996	0
+bin	0.48	0
+bin	0.5	0
+statistic RnisTest.mecHost.upf_mec.dnPpp.queue outgoingPacketLengths:histogram
+field count 1
+field mean 384
+field stddev nan
+field min 384
+field max 384
+field sum 384
+field sqrsum 147456
+bin	-inf	0
+bin	383	0
+bin	384	1
+bin	385	0
+statistic RnisTest.mecHost.upf_mec.dnPpp.queue flowQueueingTime:histogram
+field count 0
+field mean nan
+field stddev nan
+field min nan
+field max nan
+field sum 0
+field sqrsum 0
+bin	-inf	0
+bin	0	0
+bin	1	0
+statistic RnisTest.mecHost.upf_mec.dnPpp.queue incomingPacketLengths:histogram
+field count 1
+field mean 384
+field stddev nan
+field min 384
+field max 384
+field sum 384
+field sqrsum 147456
+bin	-inf	0
+bin	383	0
+bin	384	1
+bin	385	0
+statistic RnisTest.ualcmp.pppIf.queue queueingTime:histogram
+field count 7
+field mean 0
+field stddev 0
+field min 0
+field max 0
+field sum 0
+field sqrsum 0
+bin	-inf	0
+bin	-0.5	0
+bin	-0.48	0
+bin	-0.46	0
+bin	-0.44	0
+bin	-0.42	0
+bin	-0.4	0
+bin	-0.38	0
+bin	-0.36	0
+bin	-0.33999999999999997	0
+bin	-0.32	0
+bin	-0.3	0
+bin	-0.28	0
+bin	-0.26	0
+bin	-0.24	0
+bin	-0.21999999999999997	0
+bin	-0.2	0
+bin	-0.18	0
+bin	-0.15999999999999998	0
+bin	-0.14	0
+bin	-0.12	0
+bin	-0.09999999999999998	0
+bin	-0.08000000000000002	0
+bin	-0.06	0
+bin	-0.03999999999999998	0
+bin	-0.020000000000000018	0
+bin	0	7
+bin	0.020000000000000018	0
+bin	0.040000000000000036	0
+bin	0.06000000000000005	0
+bin	0.07999999999999996	0
+bin	0.09999999999999998	0
+bin	0.12	0
+bin	0.14	0
+bin	0.16000000000000003	0
+bin	0.18000000000000005	0
+bin	0.20000000000000007	0
+bin	0.21999999999999997	0
+bin	0.24	0
+bin	0.26	0
+bin	0.28	0
+bin	0.30000000000000004	0
+bin	0.32000000000000006	0
+bin	0.33999999999999997	0
+bin	0.36	0
+bin	0.38	0
+bin	0.4	0
+bin	0.42000000000000004	0
+bin	0.44000000000000006	0
+bin	0.45999999999999996	0
+bin	0.48	0
+bin	0.5	0
+statistic RnisTest.ualcmp.pppIf.queue outgoingPacketLengths:histogram
+field count 7
+field mean 980.5714285714286
+field stddev 1132.0858119923091
+field min 320
+field max 3432
+field sum 6864
+field sqrsum 14420352
+bin	-inf	0
+bin	0	0
+bin	50	0
+bin	100	0
+bin	150	0
+bin	200	0
+bin	250	0
+bin	300	3
+bin	350	1
+bin	400	0
+bin	450	0
+bin	500	0
+bin	550	0
+bin	600	0
+bin	650	0
+bin	700	0
+bin	750	0
+bin	800	0
+bin	850	0
+bin	900	0
+bin	950	1
+bin	1000	0
+bin	1050	0
+bin	1100	1
+bin	1150	0
+bin	1200	0
+bin	1250	0
+bin	1300	0
+bin	1350	0
+bin	1400	0
+bin	1450	0
+bin	1500	0
+bin	1550	0
+bin	1600	0
+bin	1650	0
+bin	1700	0
+bin	1750	0
+bin	1800	0
+bin	1850	0
+bin	1900	0
+bin	1950	0
+bin	2000	0
+bin	2050	0
+bin	2100	0
+bin	2150	0
+bin	2200	0
+bin	2250	0
+bin	2300	0
+bin	2350	0
+bin	2400	0
+bin	2450	0
+bin	2500	0
+bin	2550	0
+bin	2600	0
+bin	2650	0
+bin	2700	0
+bin	2750	0
+bin	2800	0
+bin	2850	0
+bin	2900	0
+bin	2950	0
+bin	3000	0
+bin	3050	0
+bin	3100	0
+bin	3150	0
+bin	3200	0
+bin	3250	0
+bin	3300	0
+bin	3350	0
+bin	3400	1
+bin	3450	0
+bin	3500	0
+bin	3550	0
+bin	3600	0
+bin	3650	0
+bin	3700	0
+bin	3750	0
+bin	3800	0
+bin	3850	0
+bin	3900	0
+bin	3950	0
+bin	4000	0
+bin	4050	0
+bin	4100	0
+bin	4150	0
+bin	4200	0
+bin	4250	0
+statistic RnisTest.ualcmp.pppIf.queue flowQueueingTime:histogram
+field count 0
+field mean nan
+field stddev nan
+field min nan
+field max nan
+field sum 0
+field sqrsum 0
+bin	-inf	0
+bin	0	0
+bin	1	0
+statistic RnisTest.ualcmp.pppIf.queue incomingPacketLengths:histogram
+field count 7
+field mean 980.5714285714286
+field stddev 1132.0858119923091
+field min 320
+field max 3432
+field sum 6864
+field sqrsum 14420352
+bin	-inf	0
+bin	0	0
+bin	50	0
+bin	100	0
+bin	150	0
+bin	200	0
+bin	250	0
+bin	300	3
+bin	350	1
+bin	400	0
+bin	450	0
+bin	500	0
+bin	550	0
+bin	600	0
+bin	650	0
+bin	700	0
+bin	750	0
+bin	800	0
+bin	850	0
+bin	900	0
+bin	950	1
+bin	1000	0
+bin	1050	0
+bin	1100	1
+bin	1150	0
+bin	1200	0
+bin	1250	0
+bin	1300	0
+bin	1350	0
+bin	1400	0
+bin	1450	0
+bin	1500	0
+bin	1550	0
+bin	1600	0
+bin	1650	0
+bin	1700	0
+bin	1750	0
+bin	1800	0
+bin	1850	0
+bin	1900	0
+bin	1950	0
+bin	2000	0
+bin	2050	0
+bin	2100	0
+bin	2150	0
+bin	2200	0
+bin	2250	0
+bin	2300	0
+bin	2350	0
+bin	2400	0
+bin	2450	0
+bin	2500	0
+bin	2550	0
+bin	2600	0
+bin	2650	0
+bin	2700	0
+bin	2750	0
+bin	2800	0
+bin	2850	0
+bin	2900	0
+bin	2950	0
+bin	3000	0
+bin	3050	0
+bin	3100	0
+bin	3150	0
+bin	3200	0
+bin	3250	0
+bin	3300	0
+bin	3350	0
+bin	3400	1
+bin	3450	0
+bin	3500	0
+bin	3550	0
+bin	3600	0
+bin	3650	0
+bin	3700	0
+bin	3750	0
+bin	3800	0
+bin	3850	0
+bin	3900	0
+bin	3950	0
+bin	4000	0
+bin	4050	0
+bin	4100	0
+bin	4150	0
+bin	4200	0
+bin	4250	0
 scalar RnisTest.upf.lo[0].lo rcvdPkFromHl:vector(packetBytes):count 0
 scalar RnisTest.upf.lo[0].lo rcvdPkFromHl:vector(packetBytes):sum 0
 scalar RnisTest.upf.lo[0].lo rcvdPkFromHl:vector(packetBytes):sumweights 0
